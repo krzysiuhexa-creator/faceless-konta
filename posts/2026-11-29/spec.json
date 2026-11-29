@@ -1,0 +1,830 @@
+{
+ "date": "2026-11-29",
+ "posts": [
+  {
+   "type": "ukryta_carousel",
+   "slug": "blad-informacja",
+   "time": "08:00",
+   "genre": "karta",
+   "name": "UKRYTA LEKCJA",
+   "accent": "#F5C542",
+   "music": [
+    "Ólafur Arnalds – Near Light",
+    "Ludovico Einaudi – Nuvole Bianche"
+   ],
+   "caption": "Błąd to informacja, nie wyrok.\n\nKiedy coś nie wychodzi, umysł lubi wyciągać wnioski o nas samych: „nie nadaję się”, „zawsze tak mam”. A przecież błąd mówi tylko o tym, co nie zadziałało tym razem.\n\nMożna go potraktować jak wskazówkę: co zmienić, czego spróbować inaczej. Resztę, czyli wstyd i obwinianie się, wolno zostawić za sobą.\n\nZapisz na dzień, w którym znowu coś pójdzie nie tak.\n\n#ukrytalekcja #psychologia #rozwojosobisty #bledy #mindset",
+   "slides": [
+    {
+     "img": "ukryta/img/kartki.jpg",
+     "pos": "center 50%",
+     "fs": 72,
+     "text": [
+      "Błąd to informacja, <em>nie wyrok.</em>",
+      "Weź z niego lekcję. Resztę zostaw za sobą."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "black-friday-wynik",
+   "time": "08:30",
+   "pl": {
+    "tag": "BIZNES",
+    "date": "29.11.2026",
+    "src": "Źródła: Adobe Analytics, Reuters, Fox Business",
+    "caption": "Rekordowy Black Friday w sieci 🛒\n\nW piątek 27.11 Amerykanie wydali online 13,1 mld $, o 11,1% więcej niż rok temu (11,8 mld $), wynika z danych Adobe Analytics. To więcej, niż Adobe prognozowało (ok. 12,9 mld $). W sklepach stacjonarnych było za to o 2,2% mniej wizyt niż rok temu (dane PassBy). Na Cyber Monday 30.11 Adobe szacuje 15,1 mld $.\n\nPrzesuń 👉\n\nŹródła: Adobe Analytics, Reuters, Fox Business\nInformacja, nie porada inwestycyjna.\n\n#blackfriday #cybermonday #ecommerce #zakupy #biznes",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "BLACK FRIDAY USA",
+      "title": "Rekord zakupów online w Black Friday",
+      "big": "13,1&nbsp;mld&nbsp;$",
+      "big_label": "wydatki online w USA, 27.11 (Adobe)",
+      "down": false
+     },
+     {
+      "kind": "bars",
+      "title": "Black Friday online",
+      "a_label": "2025",
+      "a_value": "11,8 mld $",
+      "a": 11.8,
+      "b_label": "2026",
+      "b_value": "13,1 mld $",
+      "b": 13.1,
+      "note": "Wzrost o 11,1% rok do roku."
+     },
+     {
+      "kind": "bullets",
+      "title": "Co jeszcze",
+      "items": [
+       "Prognoza Adobe była niższa: <b>12,9&nbsp;mld&nbsp;$</b>",
+       "Wizyty w sklepach: <b>−2,2%</b> rok do roku (PassBy)",
+       "To prawie 930 mln wizyt w sklepach"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Co dalej",
+      "items": [
+       "Cyber Monday 30.11: Adobe szacuje <b>15,1&nbsp;mld&nbsp;$</b>",
+       "To byłby pierwszy dzień powyżej 15&nbsp;mld&nbsp;$ online"
+      ],
+      "stat": "47,5&nbsp;mld&nbsp;$",
+      "stat_label": "prognoza Adobe na 5 dni: od Święta Dziękczynienia do Cyber Monday"
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Klienci coraz częściej kupują w sieci, a rzadziej chodzą do sklepów. To sygnał, gdzie <b>przenoszą się pieniądze</b> w handlu."
+     }
+    ]
+   },
+   "en": {
+    "tag": "BUSINESS",
+    "date": "Nov 29, 2026",
+    "src": "Sources: Adobe Analytics, Reuters, Fox Business",
+    "caption": "A record Black Friday online 🛒\n\nOn Friday, Nov 27, Americans spent $13.1B online, up 11.1% from last year ($11.8B), according to Adobe Analytics. That beat Adobe's own forecast (about $12.9B). Store visits, meanwhile, fell 2.2% year over year (PassBy data). For Cyber Monday, Nov 30, Adobe expects $15.1B.\n\nSwipe 👉\n\nSources: Adobe Analytics, Reuters, Fox Business\nInformation, not financial advice.\n\n#blackfriday #cybermonday #ecommerce #shopping #business",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "BLACK FRIDAY USA",
+      "title": "Record online spending on Black Friday",
+      "big": "$13.1B",
+      "big_label": "US online spending, Nov 27 (Adobe)",
+      "down": false
+     },
+     {
+      "kind": "bars",
+      "title": "Black Friday online",
+      "a_label": "2025",
+      "a_value": "$11.8B",
+      "a": 11.8,
+      "b_label": "2026",
+      "b_value": "$13.1B",
+      "b": 13.1,
+      "note": "Up 11.1% year over year."
+     },
+     {
+      "kind": "bullets",
+      "title": "What else",
+      "items": [
+       "Adobe's forecast was lower: <b>$12.9B</b>",
+       "Store visits: <b>−2.2%</b> year over year (PassBy)",
+       "That's almost 930M store visits"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "What's next",
+      "items": [
+       "Cyber Monday, Nov 30: Adobe expects <b>$15.1B</b>",
+       "The first day ever above $15B online"
+      ],
+      "stat": "$47.5B",
+      "stat_label": "Adobe forecast for 5 days, Thanksgiving to Cyber Monday"
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "Shoppers buy online more and visit stores less. It shows where <b>the money is moving</b> in retail."
+     }
+    ]
+   }
+  },
+  {
+   "type": "bangla_carousel",
+   "slug": "malinin-rekord",
+   "time": "09:30",
+   "accent": "#FF4FA0",
+   "src": "NBC Sports / U.S. Figure Skating / Reuters",
+   "caption": "Rekord świata na lodzie ⛸️🔥\n\nIlia Malinin z USA dostał w piątek 27.11 na zawodach NHK Trophy w Tokio 114,81 pkt w programie krótkim. To najwyższy wynik w historii, poprzedni rekord należał do Nathana Chena z igrzysk 2022. W sobotę 28.11 Malinin wygrał całe zawody z wynikiem 305,31 pkt.\n\nUmiesz chociaż ustać na łyżwach? 👇\n\nŹródła: NBC Sports, U.S. Figure Skating, Reuters\n\n#lyzwiarstwo #malinin #rekordswiata #sport #niewiemalebangla",
+   "slides": [
+    {
+     "kind": "cover",
+     "title": "Rekord świata na lodzie!",
+     "sub": "Ilia Malinin i program krótki w Tokio",
+     "emoji": "⛸️",
+     "big": "114,81",
+     "tags": [
+      [
+       "🇺🇸",
+       "Ilia Malinin"
+      ],
+      [
+       "🇯🇵",
+       "NHK Trophy"
+      ],
+      [
+       "🏆",
+       "rekord świata"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "Co się stało?",
+     "rows": [
+      [
+       "⛸️",
+       "27.11 Malinin dostał <b>114,81 pkt</b> w programie krótkim"
+      ],
+      [
+       "📈",
+       "Najwyższy wynik w historii. Poprzedni rekord: Nathan Chen, igrzyska 2022"
+      ],
+      [
+       "🌀",
+       "Skoczył m.in. poczwórnego flipa i <b>poczwórnego lutza</b> z potrójnym toe loopem"
+      ],
+      [
+       "🥇",
+       "28.11 wygrał całe zawody: <b>305,31 pkt</b>"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "Bonus",
+     "rows": [
+      [
+       "🇫🇷",
+       "Drugi był Kevin Aymoz: 270,49 pkt, prawie <b>35 pkt</b> mniej"
+      ],
+      [
+       "💯",
+       "Za samą kombinację skoków dostał <b>20,88 pkt</b>"
+      ]
+     ],
+     "cta": "Wyślij to komuś, kto wywraca się na lodowisku",
+     "cta_small": "Malinin też kiedyś zaczynał (chyba)"
+    }
+   ]
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "openai-apple-pozew",
+   "time": "12:00",
+   "review": true,
+   "pl": {
+    "tag": "AI",
+    "date": "29.11.2026",
+    "src": "Źródła: CBS News, AFP",
+    "caption": "OpenAI odpowiada Apple pozwem ⚖️\n\nW piątek 27.11 OpenAI złożyło w sądzie federalnym w San Jose pozew wzajemny przeciw Apple. Zarzuca Apple m.in. przejęcie tajemnic handlowych OpenAI przez byłego pracownika i naciski na wspólnych dostawców, żeby utrudnić OpenAI wejście na rynek urządzeń. To odpowiedź na pozew, który Apple złożyło latem 2026 r. przeciw OpenAI i dwóm swoim byłym pracownikom. Apple nazywa pozew OpenAI próbą odwrócenia uwagi. To zarzuty stron, sprawę rozstrzygnie sąd.\n\nPrzesuń 👉\n\nŹródła: CBS News, AFP\nInformacja, nie porada inwestycyjna.\n\n#openai #apple #ai #technologia #biznes",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "OPENAI vs APPLE",
+      "title": "OpenAI składa pozew wzajemny przeciw Apple",
+      "big": "27.11",
+      "big_label": "pozew wzajemny w sądzie w San Jose",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Co się stało",
+      "items": [
+       "27.11 pozew wzajemny w sądzie w <b>San Jose</b>",
+       "Zarzut: przejęcie tajemnic handlowych OpenAI",
+       "Zarzut: naciski Apple na wspólnych dostawców"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Tło sporu",
+      "items": [
+       "Latem 2026 Apple pozwało OpenAI i dwóch swoich byłych pracowników",
+       "Apple zarzuca kradzież tajemnic o sprzęcie",
+       "Apple: pozew OpenAI to <b>próba odwrócenia uwagi</b>"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Spór dotyczy rynku urządzeń z AI, na który chce wejść OpenAI. To <b>zarzuty, nie wyrok</b>: rozstrzygnie sąd."
+     }
+    ]
+   },
+   "en": {
+    "tag": "AI",
+    "date": "Nov 29, 2026",
+    "src": "Sources: CBS News, AFP",
+    "caption": "OpenAI hits back at Apple with a lawsuit ⚖️\n\nOn Friday, Nov 27, OpenAI filed a countersuit against Apple in federal court in San Jose. It accuses Apple of, among other things, obtaining OpenAI trade secrets through a former employee and pressuring shared suppliers to make it harder for OpenAI to enter the device market. It responds to the suit Apple filed in summer 2026 against OpenAI and two former Apple employees. Apple calls OpenAI's filing an attempt to distract. These are claims by the parties; the court will decide.\n\nSwipe 👉\n\nSources: CBS News, AFP\nInformation, not financial advice.\n\n#openai #apple #ai #tech #business",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "OPENAI vs APPLE",
+      "title": "OpenAI files a countersuit against Apple",
+      "big": "Nov 27",
+      "big_label": "countersuit filed in San Jose",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "What happened",
+      "items": [
+       "Nov 27: countersuit filed in <b>San Jose</b>",
+       "Claim: Apple obtained OpenAI trade secrets",
+       "Claim: Apple pressured shared suppliers"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Background",
+      "items": [
+       "In summer 2026 Apple sued OpenAI and two ex-Apple employees",
+       "Apple alleges theft of hardware secrets",
+       "Apple: the countersuit is <b>an attempt to distract</b>"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "The fight is about the AI device market OpenAI wants to enter. These are <b>claims, not a ruling</b>: the court will decide."
+     }
+    ]
+   }
+  },
+  {
+   "type": "ukryta_carousel",
+   "slug": "asch-linie",
+   "time": "12:30",
+   "genre": "historia",
+   "name": "UKRYTA LEKCJA",
+   "accent": "#F5C542",
+   "music": [
+    "Max Richter – November",
+    "Ólafur Arnalds – Saman"
+   ],
+   "caption": "Najsłynniejsze badanie o uleganiu tłumowi opowiada się zwykle tylko do połowy.\n\nW latach 50. Solomon Asch prosił ludzi, żeby porównali długość linii. W pojedynkę prawie nikt się nie mylił. Ale w grupie podstawionych osób, które zgodnie podawały złą odpowiedź, około 75% badanych przynajmniej raz poszło za większością. Ta liczba trafiła do podręczników.\n\nRzadziej mówi się o reszcie: dwie na trzy odpowiedzi były zgodne z tym, co badani widzieli na własne oczy. Około jednej czwartej nie uległo ani razu, a gdy w grupie pojawiał się choć jeden sojusznik, presja wyraźnie słabła.\n\nPresja grupy jest prawdziwa. Ale nasza zdolność do zostania przy swoim też.\n\nŹródła: S. Asch, „Opinions and Social Pressure”, Scientific American (1955); R. Griggs, Teaching of Psychology (2015), za BPS Research Digest; T. Harford (2015); J. Jetten, M. Hornsey, The Psychologist (2014)\n\n#ukrytalekcja #psychologia #asch #wlasnezdanie #rozwojosobisty",
+   "slides": [
+    {
+     "img": "ukryta/img/asch-sala.jpg",
+     "pos": "center 40%",
+     "fs": 66,
+     "text": [
+      "W latach 50. ludzie mieli tylko porównać długość linii.",
+      "Wynik tego badania <em>do dziś opowiada się źle.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/asch-sala.jpg",
+     "pos": "50% 30%",
+     "zoom": 1.6,
+     "dark": 0.35,
+     "text": [
+      "Psycholog Solomon Asch pokazywał linię wzorcową i trzy inne.",
+      "Pytanie: która jest taka sama?"
+     ]
+    },
+    {
+     "img": "ukryta/img/asch-sala.jpg",
+     "pos": "55% 35%",
+     "zoom": 2.2,
+     "dark": 0.5,
+     "fs": 56,
+     "big": "<1%",
+     "label": "błędów, gdy ktoś odpowiadał sam",
+     "text": [
+      "Zadanie było banalnie proste."
+     ]
+    },
+    {
+     "img": "ukryta/img/asch-chlopak.jpg",
+     "pos": "center 40%",
+     "dark": 0.35,
+     "text": [
+      "Ale w sali siedziało kilka osób.",
+      "Wszystkie oprócz jednej <em>były podstawione.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/asch-chlopak.jpg",
+     "pos": "70% 45%",
+     "zoom": 1.9,
+     "dark": 0.4,
+     "text": [
+      "W 12 z 18 prób grupa zgodnie podawała złą odpowiedź.",
+      "Badany mówił jako jeden z ostatnich."
+     ]
+    },
+    {
+     "img": "ukryta/img/asch-sala.jpg",
+     "pos": "40% 75%",
+     "zoom": 2.0,
+     "dark": 0.5,
+     "fs": 56,
+     "big": "75%",
+     "label": "badanych choć raz poszło za grupą",
+     "text": [
+      "Tę liczbę cytuje się od dekad."
+     ]
+    },
+    {
+     "img": "ukryta/img/asch-ulica.jpg",
+     "pos": "center 50%",
+     "dark": 0.4,
+     "text": [
+      "Mało kto dodaje resztę.",
+      "<em>2 na 3 odpowiedzi</em> były zgodne z tym, co badani widzieli."
+     ]
+    },
+    {
+     "img": "ukryta/img/asch-ulica.jpg",
+     "pos": "50% 30%",
+     "zoom": 1.7,
+     "dark": 0.5,
+     "fs": 56,
+     "big": "1 na 4",
+     "label": "badanych ani razu nie uległo",
+     "text": [
+      "A jeden sojusznik w grupie wyraźnie osłabiał presję."
+     ]
+    },
+    {
+     "img": "ukryta/img/asch-chlopak.jpg",
+     "pos": "40% 70%",
+     "zoom": 1.6,
+     "dark": 0.5,
+     "fs": 58,
+     "text": [
+      "W 2015 r. sprawdzono 20 podręczników psychologii.",
+      "Tylko jeden podawał, ilu badanych <em>zostało przy swoim.</em>"
+     ]
+    },
+    {
+     "noimg": true,
+     "fs": 60,
+     "text": [
+      "Presja grupy działa. Ale ludzie częściej, niż sądzimy, zostają przy swoim.",
+      "<em>Wyślij to komuś, kto boi się mieć własne zdanie.</em>"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bangla_carousel",
+   "slug": "zolw-jonathan",
+   "time": "13:00",
+   "accent": "#7CFF4F",
+   "src": "Uniwersytet Cambridge (ScienceDaily) / ZME Science",
+   "caption": "Ten żółw ma 194 lata 🐢\n\nJonathan, żółw olbrzymi z Aldabry, to najstarsze znane żyjące zwierzę lądowe. Mieszka na Wyspie Świętej Heleny, dokąd przypłynął z Seszeli w 1882 r. Naukowcy m.in. z Cambridge zbadali jego DNA i znaleźli 287 wariantów genów, których nie miały inne badane żółwie. Wiążą się m.in. z naprawą DNA i stanami zapalnymi. Badacze zaznaczają jednak, że to nie dowód, że właśnie to wydłużyło mu życie.\n\nIle lat ma najstarsze zwierzę, jakie znasz? 👇\n\nŹródła: Uniwersytet Cambridge (ScienceDaily), ZME Science, Science Advances\n\n#zolw #ciekawostki #nauka #zwierzeta #niewiemalebangla",
+   "slides": [
+    {
+     "kind": "cover",
+     "title": "Ten żółw ma 194 lata",
+     "sub": "Naukowcy zajrzeli mu do DNA",
+     "emoji": "🐢",
+     "big": "194 lata",
+     "tags": [
+      [
+       "🏝️",
+       "Święta Helena"
+      ],
+      [
+       "🧬",
+       "DNA"
+      ],
+      [
+       "🏆",
+       "najstarszy"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "Kto to?",
+     "rows": [
+      [
+       "🐢",
+       "<b>Jonathan</b>, żółw olbrzymi z Aldabry"
+      ],
+      [
+       "🏆",
+       "Najstarsze znane żyjące zwierzę lądowe"
+      ],
+      [
+       "🏝️",
+       "Mieszka na <b>Wyspie Świętej Heleny</b>"
+      ],
+      [
+       "⛵",
+       "Przypłynął tam z Seszeli w <b>1882</b> r., już jako dorosły"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "Co znaleźli?",
+     "rows": [
+      [
+       "🧬",
+       "<b>287 wariantów genów</b>, których nie miały inne badane żółwie"
+      ],
+      [
+       "🛠️",
+       "Wiążą się m.in. z naprawą DNA i stanami zapalnymi"
+      ],
+      [
+       "⏳",
+       "Jego geny działają jak u dużo młodszych żółwi"
+      ]
+     ],
+     "cta": "Wyślij to komuś, kto mówi, że jest już stary",
+     "cta_small": "Przy Jonathanie to młodzik (chyba)"
+    }
+   ]
+  },
+  {
+   "type": "mm_numbers",
+   "slug": "btc",
+   "time": "15:30",
+   "pl": {
+    "tag": "KRYPTO",
+    "date": "29.11.2026",
+    "kicker": "BITCOIN W LICZBACH",
+    "mood": "down",
+    "value": "≈59&#8239;200&nbsp;$",
+    "value_label": "stan na 29.11, ok. 5:00",
+    "chart": {
+     "points": [
+      90852,
+      77435,
+      59215
+     ],
+     "labels": [
+      "rok temu",
+      "31.10",
+      "dziś"
+     ]
+    },
+    "rows": [
+     [
+      "vs 24 h temu",
+      "≈ −1,2%",
+      "dn"
+     ],
+     [
+      "listopad (od 31.10)",
+      "≈ −23%",
+      "dn"
+     ],
+     [
+      "vs rok temu",
+      "≈ −35%",
+      "dn"
+     ],
+     [
+      "Ethereum",
+      "≈1&#8239;650 $",
+      ""
+     ]
+    ],
+    "src": "Źródła: CoinDesk, CoinMarketCap, Yahoo Finance",
+    "caption": "Bitcoin w liczbach 🪙\n\nW niedzielę 29.11 rano bitcoin kosztował ok. 59,2 tys. $, ok. 1,2% mniej niż dobę wcześniej. Od końca października (ok. 77,4 tys. $) stracił ok. 23%, a rok temu kosztował ok. 90,9 tys. $. Według Yahoo Finance i 24/7 Wall St to może być najgorszy miesiąc bitcoina od czerwca 2022 r. Ethereum: ok. 1650 $.\n\nJak oceniasz ten miesiąc na krypto? 👇\n\nŹródła: CoinDesk, CoinMarketCap, Yahoo Finance, 24/7 Wall St\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #btc #ethereum #krypto #rynki"
+   },
+   "en": {
+    "tag": "CRYPTO",
+    "date": "Nov 29, 2026",
+    "kicker": "BITCOIN IN NUMBERS",
+    "mood": "down",
+    "value": "≈$59,200",
+    "value_label": "as of Nov 29, ~5:00 CET",
+    "chart": {
+     "points": [
+      90852,
+      77435,
+      59215
+     ],
+     "labels": [
+      "a year ago",
+      "Oct 31",
+      "today"
+     ]
+    },
+    "rows": [
+     [
+      "vs 24h ago",
+      "≈ −1.2%",
+      "dn"
+     ],
+     [
+      "November (since Oct 31)",
+      "≈ −23%",
+      "dn"
+     ],
+     [
+      "vs a year ago",
+      "≈ −35%",
+      "dn"
+     ],
+     [
+      "Ethereum",
+      "≈$1,650",
+      ""
+     ]
+    ],
+    "src": "Sources: CoinDesk, CoinMarketCap, Yahoo Finance",
+    "caption": "Bitcoin in numbers 🪙\n\nOn Sunday morning, Nov 29, bitcoin traded around $59.2K, about 1.2% lower than a day earlier. Since the end of October (about $77.4K) it has lost about 23%, and a year ago it was around $90.9K. According to Yahoo Finance and 24/7 Wall St, this could be bitcoin's worst month since June 2022. Ethereum: about $1,650.\n\nHow do you rate this month in crypto? 👇\n\nSources: CoinDesk, CoinMarketCap, Yahoo Finance, 24/7 Wall St\nInformation, not financial advice.\n\n#bitcoin #btc #ethereum #crypto #markets"
+   }
+  },
+  {
+   "type": "ukryta_carousel",
+   "slug": "w-trakcie",
+   "time": "16:30",
+   "genre": "karta",
+   "name": "UKRYTA LEKCJA",
+   "accent": "#F5C542",
+   "music": [
+    "Brian Eno – By This River",
+    "Yiruma – River Flows in You"
+   ],
+   "caption": "Jeszcze nie umiesz. To nie to samo co nie potrafisz.\n\nUcząc się czegoś nowego, prędzej czy później trafiamy na moment, w którym wszystko idzie krzywo. Łatwo wtedy uznać, że to po prostu „nie dla nas”.\n\nA to zwykle tylko środek drogi. Etap, przez który przechodzi każdy, kto kiedyś coś opanował. Słowo „jeszcze” robi tu całą różnicę.\n\nZapisz na dzień, w którym znowu zechcesz się poddać.\n\n#ukrytalekcja #psychologia #rozwojosobisty #nauka #cierpliwosc",
+   "slides": [
+    {
+     "img": "ukryta/img/glina.jpg",
+     "pos": "center 50%",
+     "fs": 68,
+     "text": [
+      "„Jeszcze nie umiesz” to nie to samo co <em>„nie potrafisz”.</em>",
+      "Jesteś po prostu w trakcie."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bangla_carousel",
+   "slug": "fortnite-zlote-skiny",
+   "time": "17:00",
+   "accent": "#FFD21F",
+   "src": "GamesRadar+ / VICE / Beebom",
+   "caption": "Złoty skin dla każdego 🪙🎮\n\nFortnite szykuje na 5 grudnia wydarzenie na żywo „Out of Time”, finał rozdziału 7. Każdy, kto weźmie w nim udział, dostanie losowy złoty skin z serii Solid Gold, którego jeszcze nie ma. Normalnie szansa na taki skin to 1 na 1 562 500, a od 28.11 trwa „Golden Week” z podwojoną szansą.\n\nWbijasz 5 grudnia? 👇\n\nŹródła: GamesRadar+, VICE, Beebom\n\n#fortnite #gry #gaming #epicgames #niewiemalebangla",
+   "slides": [
+    {
+     "kind": "cover",
+     "title": "Fortnite rozda złote skiny wszystkim",
+     "sub": "Wystarczy być na wydarzeniu 5 grudnia",
+     "emoji": "🪙",
+     "big": "5.12",
+     "tags": [
+      [
+       "🎮",
+       "Out of Time"
+      ],
+      [
+       "🎲",
+       "losowy skin"
+      ],
+      [
+       "✨",
+       "Solid Gold"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "O co chodzi?",
+     "rows": [
+      [
+       "📅",
+       "<b>5.12</b> w Fortnite jest wydarzenie na żywo „Out of Time”"
+      ],
+      [
+       "🪙",
+       "Każdy uczestnik dostanie losowy złoty skin <b>Solid Gold</b>"
+      ],
+      [
+       "🎭",
+       "W puli jest m.in. złota Hatsune Miku i złoty Captain X"
+      ],
+      [
+       "🕵️",
+       "Finał rozdziału 7: wyjdzie na jaw, kto jest pod maską Captaina X"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "Bonus",
+     "rows": [
+      [
+       "🎲",
+       "Normalnie szansa na taki skin to <b>1 na 1&nbsp;562&nbsp;500</b>"
+      ],
+      [
+       "⏱️",
+       "Od 28.11 trwa „Golden Week” z podwojoną szansą"
+      ]
+     ],
+     "cta": "Wyślij to ziomkowi, który nigdy nic nie wylosował",
+     "cta_small": "5 grudnia jego pech się skończy (chyba)"
+    }
+   ]
+  },
+  {
+   "type": "bangla_carousel",
+   "slug": "smieciarki-wiersze",
+   "time": "20:30",
+   "accent": "#3EE6C1",
+   "src": "Tzum / Positive News",
+   "caption": "Śmieciarki z poezją 🚛📜\n\nW Rotterdamie od 1988 r. na śmieciarkach drukuje się wersy wierszy. Wymyśliła to Poetry International, organizator rotterdamskiego festiwalu poezji, a przez lata na pojazdach pojawiły się setki wersów. W październiku ten zwyczaj wpisano na holenderską listę niematerialnego dziedzictwa kulturowego.\n\nJaki wers dałbyś na śmieciarkę? 👇\n\nŹródła: Tzum, Positive News\n\n#rotterdam #holandia #poezja #ciekawostki #niewiemalebangla",
+   "slides": [
+    {
+     "kind": "cover",
+     "title": "W Rotterdamie śmieciarki wożą wiersze",
+     "sub": "I to już oficjalne dziedzictwo Holandii",
+     "emoji": "🚛",
+     "big": "od 1988",
+     "tags": [
+      [
+       "📜",
+       "poezja"
+      ],
+      [
+       "🚛",
+       "śmieciarki"
+      ],
+      [
+       "🇳🇱",
+       "Holandia"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "Jak to?",
+     "rows": [
+      [
+       "🚛",
+       "Od <b>1988</b> r. na rotterdamskich śmieciarkach drukuje się wersy wierszy"
+      ],
+      [
+       "🎤",
+       "Pomysł: Poetry International, organizator festiwalu poezji"
+      ],
+      [
+       "📜",
+       "Przez lata pojawiły się <b>setki</b> wersów"
+      ],
+      [
+       "🏛️",
+       "Zwyczaj trafił na holenderską listę <b>niematerialnego dziedzictwa</b>"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "Bonus",
+     "rows": [
+      [
+       "🗑️",
+       "Wynosisz śmieci, a dostajesz <b>wiersz gratis</b>"
+      ]
+     ],
+     "cta": "Wyślij to komuś, kto pisze wiersze do szuflady",
+     "cta_small": "Może trafi na śmieciarkę (chyba)"
+    }
+   ]
+  },
+  {
+   "type": "ukryta_carousel",
+   "slug": "starzec-i-kon",
+   "time": "21:00",
+   "genre": "przypowiesc",
+   "name": "UKRYTA LEKCJA",
+   "accent": "#F5C542",
+   "music": [
+    "Ludovico Einaudi – Experience",
+    "Joe Hisaishi – One Summer's Day"
+   ],
+   "caption": "Przypowieść.\n\nTa stara chińska opowieść o starcu i koniu ma ponad dwa tysiące lat, a wciąż trafia w to samo miejsce: w naszą potrzebę, żeby od razu ocenić, czy coś jest dobre, czy złe.\n\nOcena przychodzi szybko, bo daje poczucie kontroli. Tylko że w dniu, w którym coś się dzieje, widzimy zwykle mały fragment całości. To, co dziś boli, za rok może okazać się zakrętem w dobrą stronę. I odwrotnie.\n\nStarzec nie udawał, że nic nie czuje. Po prostu nie zamykał historii, zanim się skończyła.\n\n#ukrytalekcja #przypowiesc #psychologia #spokoj #rozwojosobisty",
+   "slides": [
+    {
+     "img": "ukryta/img/starzec.jpg",
+     "pos": "center 40%",
+     "fs": 70,
+     "text": [
+      "Starcowi uciekł koń. Jedyne, co miał.",
+      "Jego odpowiedź <em>zaskoczyła całą wioskę.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/starzec.jpg",
+     "pos": "40% 70%",
+     "zoom": 1.6,
+     "dark": 0.35,
+     "text": [
+      "Sąsiedzi przyszli mu współczuć.",
+      "„Kto wie, czy to nieszczęście?” – odpowiedział."
+     ]
+    },
+    {
+     "img": "ukryta/img/konie.jpg",
+     "pos": "center 50%",
+     "dark": 0.3,
+     "text": [
+      "Po jakimś czasie koń wrócił.",
+      "I przyprowadził ze sobą <em>dzikie konie.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/konie.jpg",
+     "pos": "30% 60%",
+     "zoom": 1.8,
+     "dark": 0.4,
+     "text": [
+      "Sąsiedzi gratulowali.",
+      "„Kto wie, czy to szczęście?” – powiedział starzec."
+     ]
+    },
+    {
+     "img": "ukryta/img/kula.jpg",
+     "pos": "center 45%",
+     "dark": 0.35,
+     "text": [
+      "Jego syn próbował ujeździć jednego z koni.",
+      "Spadł i <em>złamał nogę.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/kula.jpg",
+     "pos": "50% 75%",
+     "zoom": 1.7,
+     "dark": 0.45,
+     "text": [
+      "Sąsiedzi znów przyszli ze współczuciem.",
+      "Starzec znów nie oceniał."
+     ]
+    },
+    {
+     "img": "ukryta/img/starzec.jpg",
+     "pos": "30% 75%",
+     "zoom": 2.0,
+     "dark": 0.4,
+     "text": [
+      "Wkrótce do wioski przyszedł pobór do wojska.",
+      "Syn ze złamaną nogą <em>został w domu.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/konie.jpg",
+     "pos": "70% 30%",
+     "zoom": 2.2,
+     "dark": 0.5,
+     "text": [
+      "Strata i zysk zamieniły się miejscami.",
+      "Nie pierwszy i nie ostatni raz."
+     ]
+    },
+    {
+     "noimg": true,
+     "fs": 62,
+     "text": [
+      "Nie wszystko da się ocenić w dniu, w którym się dzieje.",
+      "<em>Wyślij to komuś, kto przeżywa teraz gorszy czas.</em>"
+     ]
+    }
+   ]
+  }
+ ]
+}
