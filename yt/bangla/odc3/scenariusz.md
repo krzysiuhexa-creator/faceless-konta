@@ -1,6 +1,6 @@
 # Nie wiem, ale bangla – „Dziwne historie” #3: armia, która wypowiedziała wojnę ptakom
 
-Status: **czeka na nagranie** (tryb automatu, okno na weto 48 h). 33 fragmenty, 608 słów (3870 znaków), czyli ok. 4.1 min lektora (głos: „Oscar – Energetic, Direct”, Eleven v4).
+Status: **czeka na nagranie** (tryb automatu, okno na weto 48 h). 33 fragmenty, 609 słów (3876 znaków), czyli ok. 4.1 min lektora (głos: „Oscar – Energetic, Direct”, Eleven v4).
 
 **Tytuł (polecam pierwszy):**
 1. Australia wypowiedziała wojnę ptakom. I przegrała.
@@ -25,7 +25,7 @@ Status: **czeka na nagranie** (tryb automatu, okno na weto 48 h). 33 fragmenty, 
 **F03.** I wiesz, jak to się skończyło? Ptaki wygrały. Bez broni, bez planu i bez latania.
 *Plansza:* tablica wyników „ARMIA 0 : 1 EMU”, emu z pucharem, naklejka „(chyba)”
 
-**F04.** Dziś Wielka Wojna z Emu. Jedyna wojna, w której armia przegrała z ptakami, które nawet nie umieją latać.
+**F04.** Dziś Wielka Wojna z Emu. Wojna, w której armia przegrała z ptakami, które nawet nie umieją latać.
 *Plansza:* nagłówek „WIELKA WOJNA Z EMU”, emu macha krótkimi skrzydełkami, napis „0 m lotu”
 
 ### 2. Co to w ogóle jest emu
@@ -102,13 +102,13 @@ Status: **czeka na nagranie** (tryb automatu, okno na weto 48 h). 33 fragmenty, 
 **F27.** I teraz najlepsze. Po latach gazeta przytacza słowa majora. Gdybyśmy mieli dywizję, która przyjmuje tyle kul co te ptaki, stawiłaby czoła każdej armii świata.
 *Plansza:* stara gazeta „1953”, cytat pisany maszyną, emu w pozie generała
 
-**F28.** I dalej: one idą na karabiny maszynowe niezniszczalne jak czołgi.
+**F28.** I dalej: one idą na karabiny maszynowe, niezniszczalne jak czołgi.
 *Plansza:* emu z pancerzem czołgu, gąsienice zamiast nóg
 
 **F29.** Czyli dowódca, który miał pokonać ptaki, skończył na tym, że je chwalił. Szacunek dla przeciwnika. Albo po prostu szczerość.
 *Plansza:* major-ikonka salutuje emu, emu odsalutowuje skrzydełkiem
 
-**F30.** A co w końcu zadziałało? Nie armia. Nagrody dla farmerów. W 1934 roku w ciągu pół roku wypłacono ich ponad pięćdziesiąt siedem tysięcy.
+**F30.** A co było dalej? Zamiast armii nagrody dla farmerów za każdego ptaka. W 1934 roku w ciągu pół roku wypłacono ich ponad pięćdziesiąt siedem tysięcy.
 *Plansza:* plik kwitów „NAGRODA”, licznik „57 000+”, kalendarz „1934, 6 miesięcy”
 
 **F31.** A emu? Dziś emu razem z kangurem trzyma herb Australii.
