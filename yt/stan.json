@@ -5,7 +5,14 @@
     "glos": "klon „yooyo”, Eleven v4",
     "sloty_odcinka": "czwartek lub niedziela 18:00",
     "sloty_shortsow": "17:30",
-    "oczekuje": null,
+    "oczekuje": {
+      "odc": 3,
+      "fragmenty": 32,
+      "tytul": "dlaczego innym dajesz świetne rady, a sobie żadnych",
+      "scenariusz": "yt/ukryta-lekcja/odc3/scenariusz.md",
+      "lektor": "yt/ukryta-lekcja/odc3/lektor.txt",
+      "od": "2026-11-30"
+    },
     "odcinki": [
       {
         "odc": 1,
@@ -40,7 +47,14 @@
     "glos": "„Oscar – Energetic, Direct”, Eleven v4",
     "sloty_odcinka": "sobota lub wtorek 18:00",
     "sloty_shortsow": "19:00",
-    "oczekuje": null,
+    "oczekuje": {
+      "odc": 3,
+      "fragmenty": 33,
+      "tytul": "Australia wypowiedziała wojnę ptakom. I przegrała.",
+      "scenariusz": "yt/bangla/odc3/scenariusz.md",
+      "lektor": "yt/bangla/odc3/lektor.txt",
+      "od": "2026-11-30"
+    },
     "odcinki": [
       {
         "odc": 1,
