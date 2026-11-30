@@ -36,8 +36,32 @@ def stroke(d, fc, amp):
 def tap(amp=1.0):
     n = int(0.03 * SR); return filt(rng.standard_normal(n), 700, 3500) * np.exp(-np.arange(n) / (0.006 * SR)) * amp
 
+# Decyzja Krzysia 30.11.2026: dźwięki kredy (pisanie, rysowanie, ścieranie) tylko w ważnych momentach,
+# nie przy każdym elemencie. Ważne = duży napis (size >= 100, np. słowo-klucz, żółte zdanie), metafora
+# rysowana >= 1.5 s, ścieranie gąbką (najwyżej 1 na planszę i nie częściej niż co 30 s). Pozostałe pisanie/rysowanie gra tylko po >= 15 s ciszy kredowej; pozostałe ścieranie nie gra wcale.
+# Ważne też nie częściej niż co 3 s. Dźwięk pisania max 1.0 s, nawet gdy napis pisze się dłużej.
+CHALK = ("write", "draw", "erase", "rub")
+def chalk_ok(e, board_erased, t):
+    k = e[0]
+    if k == "write": return e[4] >= 100
+    if k == "draw": return e[2] >= 1.5
+    if k == "erase": return not board_erased and t - last_erase >= 30.0
+    return False
+EVENTS = []; last_chalk = -99.0; last_erase = -99.0
 for b in boards:
-    for e in b.events():
+    erased = False
+    for e in sorted(b.events(), key=lambda e: e[1]):
+        if e[0] in CHALK:
+            t = max(0.0, e[1]); imp = chalk_ok(e, erased, t)
+            if not imp and e[0] in ("erase", "rub"): continue  # ścieranie tylko jako ważny moment
+            if t - last_chalk < (3.0 if imp else 15.0): continue
+            if e[0] == "erase": erased = True; last_erase = t
+            if e[0] == "write": e = (e[0], e[1], min(e[2], 1.0)) + tuple(e[3:])
+            last_chalk = t
+        EVENTS.append(e)
+print("efekty kredy:", sum(1 for e in EVENTS if e[0] in CHALK), "z", sum(1 for b in boards for e in b.events() if e[0] in CHALK))
+
+for e in EVENTS:
         kind, t = e[0], max(0.0, e[1])
         if kind == "write":
             du, x, size = e[2], e[3], e[4]; big = size >= 100; g = 0.20 if size < 50 else (0.30 if big else 0.25); tt, cnt = t, 0

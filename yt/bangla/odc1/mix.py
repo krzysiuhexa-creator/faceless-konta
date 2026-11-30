@@ -105,10 +105,13 @@ def build_sfx(boards, N):
         i = int(t * SR); p = 0.18 + 0.64 * min(max(x / 1920, 0), 1); n = min(len(sig), N - i)
         if n <= 0 or i < 0: return
         sfx[i:i + n, 0] += sig[:n] * g * math.cos(p * math.pi / 2); sfx[i:i + n, 1] += sig[:n] * g * math.sin(p * math.pi / 2)
-    used = {}
+    used = {}; last_marker = -99.0  # decyzja Krzysia 30.11.2026: dźwięk pisania markerem najwyżej co 10 s
     for b in boards:
-        for e in b.events():
+        for e in sorted(b.events(), key=lambda e: e[1]):
             kind, t, x = e[0], max(0.0, e[1]), e[2] if len(e) > 2 else 960
+            if kind == "marker":
+                if t - last_marker < 10.0: continue
+                last_marker = t
             key = (kind, round(t, 1))
             if kind in ("pop", "swish") and used.get(key): continue  # bez stłoczonych duplikatów
             used[key] = 1
