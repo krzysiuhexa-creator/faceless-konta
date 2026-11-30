@@ -1,0 +1,620 @@
+{
+ "date": "2026-11-30",
+ "posts": [
+  {
+   "type": "mm_carousel",
+   "slug": "tydzien-decyzji",
+   "time": "08:30",
+   "pl": {
+    "tag": "RYNKI",
+    "date": "30.11.2026",
+    "src": "Źródła: Reuters, CME FedWatch, Bithub, Finwire",
+    "caption": "Ten tydzień może poruszyć rynkami 📅\n\nDziś GUS podaje szybki szacunek inflacji za listopad (w październiku 3,5% r/r). W środę 2.12 decyzja RPP: stopa referencyjna to 3,75%, a ekonomiści spodziewają się jej utrzymania. W piątek 4.12 dane z rynku pracy USA: prognoza to ok. 90 tys. nowych miejsc pracy (w październiku 165 tys.). A rynki wyceniają na prawie 100% podwyżkę stóp przez Fed na posiedzeniu 8–9.12 (CME FedWatch).\n\nPrzesuń 👉\n\nŹródła: Reuters, CME FedWatch, Bithub, Finwire\nInformacja, nie porada inwestycyjna.\n\n#rynki #fed #inflacja #rpp #gospodarka",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "TYDZIEŃ NA RYNKACH",
+      "title": "Inflacja, RPP i rynek pracy USA w jednym tygodniu",
+      "big": "≈99%",
+      "big_label": "szansa na podwyżkę stóp Fed 8–9.12 wg rynku (CME)",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Kalendarz",
+      "items": [
+       "Pon 30.11: szybki szacunek inflacji w Polsce (GUS)",
+       "Śr 2.12: decyzja RPP, stopa dziś <b>3,75%</b>",
+       "Pt 4.12: dane z rynku pracy USA",
+       "8–9.12: posiedzenie Fed"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Czego oczekują ekonomiści",
+      "items": [
+       "Inflacja w październiku: <b>3,5%</b> r/r",
+       "RPP: stopy <b>bez zmian</b>",
+       "USA: ok. <b>+90&nbsp;tys.</b> miejsc pracy (październik: +165&nbsp;tys.)"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Stopy procentowe decydują o cenie pieniądza. Dlatego te dane mogą <b>poruszyć giełdą, złotym i krypto</b>."
+     }
+    ]
+   },
+   "en": {
+    "tag": "MARKETS",
+    "date": "Nov 30, 2026",
+    "src": "Sources: Reuters, CME FedWatch, Bithub, Finwire",
+    "caption": "A week that could move markets 📅\n\nToday Poland's statistics office publishes its flash November inflation estimate (October: 3.5% y/y). On Wednesday, Dec 2, Poland's central bank decides on rates: the reference rate is 3.75% and economists expect no change. On Friday, Dec 4, the US jobs report is due: forecasts point to about 90K new jobs (October: 165K). And markets price in an almost 100% chance of a Fed rate hike at the Dec 8–9 meeting (CME FedWatch).\n\nSwipe 👉\n\nSources: Reuters, CME FedWatch, Bithub, Finwire\nInformation, not financial advice.\n\n#markets #fed #inflation #jobsreport #economy",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WEEK AHEAD",
+      "title": "Inflation, rates and US jobs in one week",
+      "big": "≈99%",
+      "big_label": "odds of a Fed hike on Dec 8–9, market pricing (CME)",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Calendar",
+      "items": [
+       "Mon, Nov 30: Poland flash inflation",
+       "Wed, Dec 2: Poland rate decision, now <b>3.75%</b>",
+       "Fri, Dec 4: US jobs report",
+       "Dec 8–9: Fed meeting"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "What economists expect",
+      "items": [
+       "Poland inflation in October: <b>3.5%</b> y/y",
+       "Polish rates: <b>no change</b>",
+       "US: about <b>+90K</b> jobs (October: +165K)"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "Interest rates set the price of money. That's why this data can <b>move stocks, currencies and crypto</b>."
+     }
+    ]
+   }
+  },
+  {
+   "type": "bangla_carousel",
+   "slug": "cygnus-iss",
+   "time": "09:30",
+   "accent": "#FFD21F",
+   "src": "Space.com / WESH",
+   "caption": "Kosmiczny kurier już w drodze 🚀📦\n\nW niedzielę 29.11 z Florydy wystartowała rakieta Falcon 9 firmy SpaceX. Wiezie na Międzynarodową Stację Kosmiczną statek Cygnus XL z ok. 5 tonami ładunku: eksperymentami, sprzętem i zapasami. Jest wśród nich system do uprawy roślin w kosmosie. Statek nazwano na cześć Jima Lovella, dowódcy misji Apollo 13. Przy stacji ma być we wtorek 1.12.\n\nTwoja paczka też tyle leci? 👇\n\nŹródła: Space.com, WESH\n\n#kosmos #iss #spacex #nauka #niewiemalebangla",
+   "slides": [
+    {
+     "kind": "cover",
+     "title": "Kurier leci na stację kosmiczną",
+     "sub": "Ponad 5 ton paczek dla astronautów",
+     "emoji": "🚀",
+     "big": "≈5 t",
+     "tags": [
+      [
+       "🚀",
+       "Falcon 9"
+      ],
+      [
+       "📦",
+       "Cygnus XL"
+      ],
+      [
+       "🛰️",
+       "ISS"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "Co się stało?",
+     "rows": [
+      [
+       "📅",
+       "29.11 z Florydy wystartowała rakieta <b>Falcon 9</b> (SpaceX)"
+      ],
+      [
+       "📦",
+       "Leci statek Cygnus XL z ok. <b>5 tonami</b> ładunku"
+      ],
+      [
+       "🌱",
+       "Na pokładzie m.in. system do <b>uprawy roślin</b> w kosmosie"
+      ],
+      [
+       "🎖️",
+       "Statek nazwano na cześć Jima Lovella, dowódcy Apollo 13"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "Co dalej?",
+     "rows": [
+      [
+       "🦾",
+       "1.12 ramię robota złapie statek przy stacji"
+      ],
+      [
+       "🛬",
+       "Pierwszy stopień rakiety wylądował po ok. <b>7,5 min</b>"
+      ],
+      [
+       "🔥",
+       "W maju 2027 Cygnus spłonie w atmosferze razem ze śmieciami"
+      ]
+     ],
+     "cta": "Wyślij to komuś, kto czeka na paczkę",
+     "cta_small": "Paczkomat na orbicie (chyba)"
+    }
+   ]
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "chiny-pmi",
+   "time": "12:00",
+   "pl": {
+    "tag": "GOSPODARKA",
+    "date": "30.11.2026",
+    "mood": "down",
+    "src": "Źródła: NBS/Xinhua, Reuters, ING",
+    "caption": "Chińskie fabryki wciąż na minusie 🏭\n\nOficjalny wskaźnik PMI dla przemysłu Chin wyniósł w listopadzie 49,4 pkt, wobec 49,3 w październiku. To tyle, ile prognozowali analitycy. Wynik poniżej 50 oznacza, że aktywność spada. Według Reutersa to czwarty taki miesiąc w ciągu ostatnich pięciu. Wskaźnik dla usług i budownictwa nie zmienił się: 49,7 pkt.\n\nPrzesuń 👉\n\nŹródła: NBS/Xinhua, Reuters, ING\nInformacja, nie porada inwestycyjna.\n\n#chiny #gospodarka #pmi #przemysl #rynki",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "CHINY",
+      "title": "Fabryki w Chinach wciąż poniżej 50 pkt",
+      "big": "49,4",
+      "big_label": "PMI przemysłu, listopad (NBS)",
+      "down": true
+     },
+     {
+      "kind": "bars",
+      "title": "PMI przemysłu Chin",
+      "a_label": "październik",
+      "a_value": "49,3",
+      "a": 49.3,
+      "b_label": "listopad",
+      "b_value": "49,4",
+      "b": 49.4,
+      "note": "Poniżej 50 pkt oznacza, że aktywność spada."
+     },
+     {
+      "kind": "bullets",
+      "title": "Co jeszcze",
+      "items": [
+       "Wynik zgodny z prognozą analityków: <b>49,4</b>",
+       "Usługi i budownictwo: <b>49,7</b>, bez zmian",
+       "Według Reutersa to 4. spadek w ciągu 5 miesięcy"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Chiny to największa fabryka świata. Słabszy przemysł tam to sygnał dla <b>surowców, eksportu i rynków</b>."
+     }
+    ]
+   },
+   "en": {
+    "tag": "ECONOMY",
+    "date": "Nov 30, 2026",
+    "mood": "down",
+    "src": "Sources: NBS/Xinhua, Reuters, ING",
+    "caption": "China's factories are still shrinking 🏭\n\nChina's official manufacturing PMI came in at 49.4 in November, up from 49.3 in October and in line with analysts' forecasts. A reading below 50 means activity is contracting. According to Reuters, it's the fourth such month in the last five. The non-manufacturing PMI (services and construction) was unchanged at 49.7.\n\nSwipe 👉\n\nSources: NBS/Xinhua, Reuters, ING\nInformation, not financial advice.\n\n#china #economy #pmi #manufacturing #markets",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "CHINA",
+      "title": "China's factories stay below 50",
+      "big": "49.4",
+      "big_label": "manufacturing PMI, November (NBS)",
+      "down": true
+     },
+     {
+      "kind": "bars",
+      "title": "China manufacturing PMI",
+      "a_label": "October",
+      "a_value": "49.3",
+      "a": 49.3,
+      "b_label": "November",
+      "b_value": "49.4",
+      "b": 49.4,
+      "note": "Below 50 means activity is contracting."
+     },
+     {
+      "kind": "bullets",
+      "title": "What else",
+      "items": [
+       "In line with analysts' forecast: <b>49.4</b>",
+       "Services and construction: <b>49.7</b>, unchanged",
+       "Per Reuters, the 4th contraction in 5 months"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "China is the world's biggest factory. Weaker industry there is a signal for <b>commodities, trade and markets</b>."
+     }
+    ]
+   }
+  },
+  {
+   "type": "bangla_carousel",
+   "slug": "platek-sniegu",
+   "time": "13:00",
+   "accent": "#3EE6C1",
+   "src": "Guinness World Records / NPR",
+   "caption": "Płatek śniegu wielkości talerza? ❄️😳\n\nWedług Księgi Rekordów Guinnessa największy zgłoszony płatek śniegu miał 38 cm szerokości i 20 cm grubości. Miał spaść w 1887 r. w Montanie (USA), a świadek opisał płatki jako „większe niż miski”. Zdjęcia nie ma, więc to tylko zgłoszony rekord. Za to największy sfotografowany pojedynczy kryształ śniegu ma ok. 1 cm (Kanada, 2003).\n\nU ciebie już sypie? 👇\n\nŹródła: Guinness World Records, NPR\n\n#snieg #zima #ciekawostki #nauka #niewiemalebangla",
+   "slides": [
+    {
+     "kind": "cover",
+     "title": "Płatek śniegu wielkości talerza?",
+     "sub": "Zgłoszony rekord: 38 cm szerokości",
+     "emoji": "❄️",
+     "big": "38 cm"
+    },
+    {
+     "kind": "rows",
+     "title": "Skąd to wiadomo?",
+     "rows": [
+      [
+       "📜",
+       "Rok 1887, Montana (USA). Świadek opisał płatki „większe niż miski”"
+      ],
+      [
+       "📏",
+       "Według relacji: <b>38 cm</b> szerokości i 20 cm grubości"
+      ],
+      [
+       "📷",
+       "Zdjęcia brak, więc to tylko <b>zgłoszony</b> rekord (Guinness)"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "A pojedynczy kryształ?",
+     "rows": [
+      [
+       "🔬",
+       "Płatek to zlepek wielu kryształków lodu"
+      ],
+      [
+       "⬡",
+       "Każdy kryształ ma budowę <b>sześciokątną</b>"
+      ],
+      [
+       "🏆",
+       "Największy sfotografowany kryształ: ok. <b>1 cm</b> (Kanada, 2003)"
+      ]
+     ],
+     "cta": "Wyślij to komuś, kto dziś odśnieżał auto",
+     "cta_small": "Ten z 1887 r. zasłoniłby całą szybę (chyba)"
+    }
+   ]
+  },
+  {
+   "type": "mm_numbers",
+   "slug": "btc",
+   "time": "15:30",
+   "pl": {
+    "tag": "KRYPTO",
+    "date": "30.11.2026",
+    "kicker": "BITCOIN W LICZBACH",
+    "mood": "down",
+    "value": "≈60&#8239;000&nbsp;$",
+    "value_label": "stan na 30.11, ok. 4:00",
+    "chart": {
+     "points": [
+      90852,
+      77500,
+      60000
+     ],
+     "labels": [
+      "rok temu",
+      "31.10",
+      "dziś"
+     ]
+    },
+    "rows": [
+     [
+      "vs 24 h temu",
+      "≈ +1,5%",
+      "upc"
+     ],
+     [
+      "listopad (od 31.10)",
+      "≈ −22,6%",
+      "dn"
+     ],
+     [
+      "vs rok temu",
+      "≈ −1/3",
+      "dn"
+     ],
+     [
+      "Ethereum",
+      "≈1&#8239;660 $",
+      ""
+     ]
+    ],
+    "src": "Źródła: CoinGecko, Trading Economics, Phemex",
+    "caption": "Bitcoin w liczbach 🪙\n\nW poniedziałek 30.11 ok. 4:00 bitcoin kosztował ok. 60 tys. $, ok. 1,5% więcej niż dobę wcześniej. Ale w całym listopadzie stracił ok. 22,6% (z ok. 77,5 tys. $ na koniec października). Według danych Coinbase cytowanych przez Phemex to najgorszy miesiąc bitcoina od czerwca 2022 r. Rok temu kosztował ok. 91 tys. $. Ethereum: ok. 1660 $.\n\nJak oceniasz ten miesiąc na krypto? 👇\n\nŹródła: CoinGecko, Trading Economics, Phemex, TokenPost\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #btc #ethereum #krypto #rynki"
+   },
+   "en": {
+    "tag": "CRYPTO",
+    "date": "Nov 30, 2026",
+    "kicker": "BITCOIN BY THE NUMBERS",
+    "mood": "down",
+    "value": "≈$60,000",
+    "value_label": "as of Nov 30, ~4:00 CET",
+    "chart": {
+     "points": [
+      90852,
+      77500,
+      60000
+     ],
+     "labels": [
+      "a year ago",
+      "Oct 31",
+      "today"
+     ]
+    },
+    "rows": [
+     [
+      "vs 24h ago",
+      "≈ +1.5%",
+      "upc"
+     ],
+     [
+      "November (since Oct 31)",
+      "≈ −22.6%",
+      "dn"
+     ],
+     [
+      "vs a year ago",
+      "≈ −1/3",
+      "dn"
+     ],
+     [
+      "Ethereum",
+      "≈$1,660",
+      ""
+     ]
+    ],
+    "src": "Sources: CoinGecko, Trading Economics, Phemex",
+    "caption": "Bitcoin by the numbers 🪙\n\nOn Monday, Nov 30, around 4:00 CET, bitcoin traded at about $60K, up roughly 1.5% from a day earlier. But over November it lost about 22.6% (from about $77.5K at the end of October). According to Coinbase data cited by Phemex, it's bitcoin's worst month since June 2022. A year ago it was around $91K. Ethereum: about $1,660.\n\nHow would you rate this month in crypto? 👇\n\nSources: CoinGecko, Trading Economics, Phemex, TokenPost\nInformation, not financial advice.\n\n#bitcoin #btc #ethereum #crypto #markets"
+   }
+  },
+  {
+   "type": "bangla_carousel",
+   "slug": "slowa-roku",
+   "time": "17:00",
+   "accent": "#FF4FA0",
+   "src": "AP / Irish Times / Euronews / Axios / TIME",
+   "caption": "Słowa roku 2026 już są 📖🤖\n\nCollins wybrał „mogging” (przyćmić kogoś), Cambridge – „human”, bo w erze AI coraz częściej pytamy, co znaczy być człowiekiem. Dictionary.com postawił na „maxxing”, czyli podkręcanie czegoś na maksa. Oxford ma w finale cztery słowa: doomerism, microdrama, post-literate i slopaganda. Zwycięzcę ogłosi jutro, 1.12.\n\nKtóre wygra u Oxfordu? Obstawiaj 👇\n\nŹródła: AP, Irish Times, Euronews, Axios, TIME, IOL\n\n#slowoeroku #jezyk #internet #ai #niewiemalebangla",
+   "slides": [
+    {
+     "kind": "cover",
+     "title": "Mamy słowa roku 2026!",
+     "sub": "I prawie wszystkie są o internecie i AI",
+     "emoji": "📖",
+     "tags": [
+      [
+       "📕",
+       "Collins"
+      ],
+      [
+       "🎓",
+       "Cambridge"
+      ],
+      [
+       "🇺🇸",
+       "Dictionary.com"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "Kto co wybrał?",
+     "rows": [
+      [
+       "📕",
+       "Collins: <b>„mogging”</b>, czyli przyćmić kogoś"
+      ],
+      [
+       "🎓",
+       "Cambridge: <b>„human”</b>, bo w erze AI pytamy, co znaczy być człowiekiem"
+      ],
+      [
+       "📱",
+       "Dictionary.com: <b>„maxxing”</b>, czyli podkręcanie czegoś na maksa"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "Jutro Oxford",
+     "rows": [
+      [
+       "🗳️",
+       "W finale: doomerism, microdrama, post-literate, slopaganda"
+      ],
+      [
+       "📅",
+       "Zwycięzcę Oxford ogłosi <b>1.12</b>"
+      ]
+     ],
+     "cta": "Obstawiaj w komentarzu, które wygra 👇",
+     "cta_small": "My stawiamy na „bangla” (chyba)"
+    }
+   ]
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "opec-2027",
+   "time": "19:30",
+   "review": true,
+   "pl": {
+    "tag": "ROPA",
+    "date": "30.11.2026",
+    "src": "Źródła: Reuters, The National, Forbes, FXEmpire",
+    "caption": "OPEC+ odkłada decyzję o limitach na 2027 r. 🛢️\n\nNa spotkaniu online w niedzielę 29.11 grupa OPEC+ zostawiła limity wydobycia bez zmian na I kwartał 2027 r. Decyzję o kwotach na cały 2027 r. odłożono, a przegląd mocy wydobywczych członków przedłużono do końca marca 2027. Spór dotyczy m.in. Iraku: wstępna ocena to 4,9 mln baryłek dziennie, a Irak twierdzi, że może wydobywać 5,2 mln.\n\nPrzesuń 👉\n\nŹródła: Reuters, The National, Forbes, FXEmpire\nInformacja, nie porada inwestycyjna.\n\n#ropa #opec #surowce #gospodarka #rynki",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "OPEC+",
+      "title": "OPEC+ odkłada decyzję o limitach na 2027",
+      "big": "bez zmian",
+      "big_label": "limity wydobycia na I kwartał 2027",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Co się stało",
+      "items": [
+       "29.11: spotkanie online OPEC+",
+       "Limity na I kw. 2027 <b>bez zmian</b>",
+       "Przegląd mocy wydobywczych potrwa do końca marca 2027",
+       "Kwoty na 2027: najpóźniej w czerwcu"
+      ]
+     },
+     {
+      "kind": "bars",
+      "title": "Moce Iraku (mln baryłek dziennie)",
+      "a_label": "ocena OPEC+",
+      "a_value": "4,9",
+      "a": 4.9,
+      "b_label": "według Iraku",
+      "b_value": "5,2",
+      "b": 5.2,
+      "note": "Irak kwestionuje wstępną ocenę."
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Od oceny mocy zależą przyszłe kwoty, a od kwot to, <b>ile ropy trafi na rynek</b>."
+     }
+    ]
+   },
+   "en": {
+    "tag": "OIL",
+    "date": "Nov 30, 2026",
+    "src": "Sources: Reuters, The National, Forbes, FXEmpire",
+    "caption": "OPEC+ delays its 2027 quota decision 🛢️\n\nAt an online meeting on Sunday, Nov 29, OPEC+ kept output limits unchanged for Q1 2027. The decision on quotas for the whole of 2027 was postponed, and the review of members' production capacity was extended to the end of March 2027. One sticking point is Iraq: the preliminary assessment is 4.9M barrels per day, while Iraq says it can produce 5.2M.\n\nSwipe 👉\n\nSources: Reuters, The National, Forbes, FXEmpire\nInformation, not financial advice.\n\n#oil #opec #commodities #economy #markets",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "OPEC+",
+      "title": "OPEC+ delays its 2027 quota decision",
+      "big": "unchanged",
+      "big_label": "output limits for Q1 2027",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "What happened",
+      "items": [
+       "Nov 29: OPEC+ online meeting",
+       "Q1 2027 limits <b>unchanged</b>",
+       "Capacity review extended to end of March 2027",
+       "2027 quotas: by June at the latest"
+      ]
+     },
+     {
+      "kind": "bars",
+      "title": "Iraq's capacity (M barrels/day)",
+      "a_label": "OPEC+ assessment",
+      "a_value": "4.9",
+      "a": 4.9,
+      "b_label": "Iraq's claim",
+      "b_value": "5.2",
+      "b": 5.2,
+      "note": "Iraq disputes the preliminary assessment."
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "Capacity sets future quotas, and quotas decide <b>how much oil reaches the market</b>."
+     }
+    ]
+   }
+  },
+  {
+   "type": "bangla_carousel",
+   "slug": "chicago-bez-sniegu",
+   "time": "20:30",
+   "accent": "#7CFF4F",
+   "src": "Chicago Sun-Times / Block Club Chicago / Polsat News / WP",
+   "caption": "U nas mróz, a Chicago wciąż bez śniegu ☃️🙃\n\nChicago nie miało jeszcze w tym sezonie pierwszego mierzalnego śniegu. Rekord najpóźniejszego pierwszego śniegu to 5 grudnia 1999 r., a początek grudnia ma tam być ciepły, więc rekord może paść. W Polsce w weekend IMGW ostrzegał przed silnym mrozem w czterech województwach, a lokalnie prognozowano nawet −17°C w nocy.\n\nZamieniłbyś się na pogodę z Chicago? 👇\n\nŹródła: Chicago Sun-Times, Block Club Chicago, Polsat News, WP\n\n#pogoda #zima #snieg #chicago #niewiemalebangla",
+   "slides": [
+    {
+     "kind": "cover",
+     "title": "Chicago wciąż czeka na pierwszy śnieg",
+     "sub": "A u nas prognozy mówiły nawet o −17°C",
+     "emoji": "☃️",
+     "tags": [
+      [
+       "🇺🇸",
+       "Chicago: zero śniegu"
+      ],
+      [
+       "🇵🇱",
+       "Polska: mróz"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "Co tam się dzieje?",
+     "rows": [
+      [
+       "🗓️",
+       "Rekord najpóźniejszego pierwszego śniegu: <b>5.12.1999</b>"
+      ],
+      [
+       "☀️",
+       "Początek grudnia ma tam być ciepły, więc rekord <b>może paść</b>"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "A u nas?",
+     "rows": [
+      [
+       "🥶",
+       "IMGW ostrzegał przed silnym mrozem w <b>4 województwach</b>"
+      ],
+      [
+       "🌡️",
+       "Lokalnie prognozowano nawet <b>−17°C</b> w nocy"
+      ]
+     ],
+     "cta": "Wyślij to komuś, kto marzy o białych świętach",
+     "cta_small": "Chicago, pożyczyć wam trochę? (chyba)"
+    }
+   ]
+  },
+  {
+   "type": "bangla_photo",
+   "slug": "taniec-z-gwiazdami",
+   "accent": "#FF8A3D",
+   "title": "Kryształowa Kula rozdana",
+   "sub": "Wygrali Dominik Rupiński i Estelle François",
+   "src": "Polsat.pl / Eska / Pudelek",
+   "caption": "Mamy zwycięzców „Tańca z Gwiazdami” 🪩🏆\n\nW niedzielnym finale (29.11) Kryształową Kulę zdobyli Dominik Rupiński i Estelle François. O wygraną walczyły cztery pary, a we freestyle'u każda z nich dostała od jurorów maksymalne 40 pkt.\n\nKibicowałeś komuś? 👇\n\nŹródła: Polsat.pl, Eska, Pudelek\n\n#tanieczgwiazdami #polsat #final #taniec #niewiemalebangla",
+   "photo_hint": "bez twarzy: kula dyskotekowa w świetle reflektora, pusty parkiet z konfetti albo para butów do tańca towarzyskiego (lakierki i szpilki)"
+  }
+ ]
+}
