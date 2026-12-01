@@ -1,0 +1,269 @@
+{
+ "note": "Ukryta Lekcja 1.12 pominięta: Canva create-design zamiast zdjęć dała szablon z obcymi twarzami i napisami (2 próby). Teksty gotowe do ponownego użycia.",
+ "posts": [
+  {
+   "type": "ukryta_carousel",
+   "slug": "bliskosc-czy-racja",
+   "time": "08:00",
+   "genre": "karta",
+   "name": "UKRYTA LEKCJA",
+   "accent": "#F5C542",
+   "music": [
+    "Ólafur Arnalds – Saman",
+    "Ludovico Einaudi – Una Mattina"
+   ],
+   "caption": "Nie musisz wygrać każdej rozmowy.\n\nW kłótni łatwo zapomnieć, o co tak naprawdę chodzi. Liczy się już tylko to, kto ma rację, a druga osoba z bliskiej staje się przeciwnikiem.\n\nTymczasem po wielu sporach nikt nie pamięta argumentów. Pamięta się za to, jak się wtedy czuliśmy. Czasem lepiej odpuścić rację i zachować to, co ważniejsze.\n\nZapisz na następną kłótnię o drobiazg.\n\n#ukrytalekcja #psychologia #relacje #rozwojosobisty #komunikacja",
+   "slides": [
+    {
+     "img": "ukryta/img/kubki.jpg",
+     "pos": "center 50%",
+     "fs": 70,
+     "text": [
+      "Nie musisz wygrać każdej rozmowy.",
+      "Czasem <em>bliskość</em> jest ważniejsza niż racja."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "ukryta_carousel",
+   "slug": "sam-z-myslami",
+   "time": "12:30",
+   "genre": "historia",
+   "name": "UKRYTA LEKCJA",
+   "accent": "#F5C542",
+   "music": [
+    "Max Richter – On the Nature of Daylight",
+    "Ólafur Arnalds – Near Light"
+   ],
+   "caption": "Kilkanaście minut w pustym pokoju. Tylko tyle trzeba było, żeby część ludzi sięgnęła po prąd.\n\nW 2014 r. zespół Timothy'ego Wilsona opisał w „Science” serię badań, w których ludzie siedzieli sami, bez telefonu i zajęć, od 6 do 15 minut. Większości trudno było się skupić, a w domu prawie co trzecia osoba „oszukiwała”. W jednym z badań uczestnicy mogli w tym czasie sami zadać sobie łagodny impuls prądu, choć wcześniej mówili, że zapłaciliby, żeby go uniknąć. Zrobiło to dwóch na trzech mężczyzn i jedna na cztery kobiety.\n\nTo nie dowód, że ludzie wolą ból niż myślenie. Grupy były małe, a część osób mogła nacisnąć z ciekawości. Ale badanie dobrze pokazuje coś znajomego: umysł bez zajęcia szybko szuka czegokolwiek do zrobienia.\n\nCisza nie jest pusta. Siedzi w niej wszystko, od czego zwykle uciekamy. Dlatego warto ćwiczyć ją po trochu.\n\nŹródła: T. Wilson i in., „Just think: The challenges of the disengaged mind”, Science (2014); Nature News (2014); Discover Magazine (2014)\n\n#ukrytalekcja #psychologia #cisza #uwaznosc #rozwojosobisty",
+   "slides": [
+    {
+     "img": "ukryta/img/pusty-pokoj.jpg",
+     "pos": "center 50%",
+     "fs": 70,
+     "text": [
+      "Naukowcy dali ludziom proste zadanie: posiedzieć chwilę w pustym pokoju.",
+      "Wynik <em>zaskoczył nawet ich.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/pusty-pokoj.jpg",
+     "pos": "50% 70%",
+     "zoom": 1.8,
+     "dark": 0.35,
+     "text": [
+      "Bez telefonu, bez książki, bez niczego.",
+      "Tylko ty i twoje myśli. Od 6 do 15 minut."
+     ]
+    },
+    {
+     "img": "ukryta/img/sciana.jpg",
+     "pos": "center 45%",
+     "dark": 0.3,
+     "text": [
+      "Brzmi jak odpoczynek.",
+      "Ale ponad połowa badanych <em>nie umiała się skupić.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/sciana.jpg",
+     "pos": "50% 35%",
+     "zoom": 1.7,
+     "dark": 0.5,
+     "fs": 56,
+     "big": "89%",
+     "label": "przyznało, że myśli im uciekały",
+     "text": [
+      "Zadanie było proste. Utrzymać uwagę już nie."
+     ]
+    },
+    {
+     "img": "ukryta/img/okno.jpg",
+     "pos": "center 45%",
+     "dark": 0.35,
+     "text": [
+      "W domu było jeszcze trudniej.",
+      "Prawie co trzecia osoba <em>„oszukiwała”</em> i po coś sięgała."
+     ]
+    },
+    {
+     "img": "ukryta/img/przycisk.jpg",
+     "pos": "center 50%",
+     "dark": 0.35,
+     "text": [
+      "Wtedy badacze zrobili coś dziwnego.",
+      "Każdy najpierw poczuł <em>nieprzyjemny impuls prądu.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/przycisk.jpg",
+     "pos": "40% 60%",
+     "zoom": 1.7,
+     "dark": 0.5,
+     "fs": 56,
+     "text": [
+      "Zostali tylko ci, którzy mówili, że zapłaciliby, żeby go nie poczuć znowu.",
+      "Potem siedzieli sami 15 minut. <em>Z przyciskiem.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/przycisk.jpg",
+     "pos": "60% 40%",
+     "zoom": 2.1,
+     "dark": 0.55,
+     "fs": 54,
+     "big": "2 na 3",
+     "label": "mężczyzn nacisnęło przycisk",
+     "big2": "1 na 4",
+     "label2": "kobiety",
+     "text": [
+      "Jeden mężczyzna zrobił to 190 razy."
+     ]
+    },
+    {
+     "img": "ukryta/img/okno.jpg",
+     "pos": "40% 70%",
+     "zoom": 1.8,
+     "dark": 0.45,
+     "text": [
+      "To nie znaczy, że ludzie wolą ból.",
+      "Ale cisza <em>bywa trudniejsza, niż myślimy.</em>"
+     ]
+    },
+    {
+     "noimg": true,
+     "fs": 60,
+     "text": [
+      "Nie musisz od razu wytrzymać 15 minut. Zacznij od dwóch. Bez telefonu.",
+      "<em>Wyślij to komuś, kto nie rozstaje się z telefonem.</em>"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "ukryta_carousel",
+   "slug": "maly-krok-w-gorszy-dzien",
+   "time": "16:30",
+   "genre": "karta",
+   "name": "UKRYTA LEKCJA",
+   "accent": "#F5C542",
+   "music": [
+    "Brian Eno – An Ending (Ascent)",
+    "Yiruma – Kiss the Rain"
+   ],
+   "caption": "Nawyk nie zaczyna się od wielkiej decyzji.\n\nNajczęściej zaczynamy z rozmachem: od poniedziałku codziennie, godzina, bez wyjątków. A potem przychodzi gorszy dzień i cały plan się sypie.\n\nTo, co zostaje na dłużej, jest zwykle małe. Na tyle małe, że da się to zrobić także wtedy, gdy nie ma się siły. Pięć minut zamiast godziny wciąż jest krokiem w tę samą stronę.\n\nZapisz na dzień, w którym nic ci się nie chce.\n\n#ukrytalekcja #nawyki #psychologia #rozwojosobisty #motywacja",
+   "slides": [
+    {
+     "img": "ukryta/img/buty.jpg",
+     "pos": "center 50%",
+     "fs": 66,
+     "text": [
+      "Nawyk nie zaczyna się od wielkiej decyzji.",
+      "Zaczyna się od małej rzeczy, którą zrobisz <em>także w gorszy dzień.</em>"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "ukryta_carousel",
+   "slug": "blotnista-droga",
+   "time": "21:00",
+   "genre": "przypowiesc",
+   "name": "UKRYTA LEKCJA",
+   "accent": "#F5C542",
+   "music": [
+    "Ryuichi Sakamoto – Merry Christmas Mr. Lawrence",
+    "Ludovico Einaudi – Experience"
+   ],
+   "caption": "Przypowieść.\n\nTa krótka opowieść pochodzi z tradycji zen. Na Zachodzie znana jest ze zbioru „101 historii zen” z 1919 roku. Ma kilka zdań, a trafia w coś, co zna prawie każdy.\n\nMłodszy mnich przez cały dzień wraca do jednej chwili. Starszy przeżył ją i poszedł dalej. Tak samo bywa z nami: dawno skończona rozmowa, czyjś gest, własny błąd. Sytuacja minęła, a my wciąż ją nosimy i odtwarzamy w głowie.\n\nOdłożenie czegoś nie znaczy, że to nie było ważne. Znaczy tylko, że nie musisz dźwigać tego dalej.\n\n#ukrytalekcja #przypowiesc #zen #spokoj #psychologia",
+   "slides": [
+    {
+     "img": "ukryta/img/mnisi.jpg",
+     "pos": "center 50%",
+     "fs": 70,
+     "text": [
+      "Dwóch mnichów szło błotnistą drogą w ulewie.",
+      "To, co zrobił starszy, <em>nie dawało spokoju młodszemu.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/mnisi.jpg",
+     "pos": "50% 70%",
+     "zoom": 1.7,
+     "dark": 0.35,
+     "text": [
+      "Na zakręcie stała młoda kobieta w jedwabnym kimonie.",
+      "Nie mogła przejść przez błoto."
+     ]
+    },
+    {
+     "img": "ukryta/img/przeniesienie.jpg",
+     "pos": "center 50%",
+     "dark": 0.3,
+     "text": [
+      "Starszy mnich bez słowa wziął ją na ręce.",
+      "I przeniósł <em>na drugą stronę.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/przeniesienie.jpg",
+     "pos": "45% 65%",
+     "zoom": 1.8,
+     "dark": 0.4,
+     "text": [
+      "Potem szli dalej.",
+      "Młodszy milczał. Godzinę, dwie, trzy."
+     ]
+    },
+    {
+     "img": "ukryta/img/swiatynia.jpg",
+     "pos": "center 50%",
+     "dark": 0.35,
+     "text": [
+      "Wieczorem, w świątyni, nie wytrzymał.",
+      "„Mnichom nie wolno dotykać kobiet. <em>Jak mogłeś?</em>”"
+     ]
+    },
+    {
+     "img": "ukryta/img/swiatynia.jpg",
+     "pos": "50% 35%",
+     "zoom": 1.7,
+     "dark": 0.45,
+     "text": [
+      "Starszy odpowiedział spokojnie:",
+      "„Ja zostawiłem ją tam, przy drodze”."
+     ]
+    },
+    {
+     "img": "ukryta/img/mnisi.jpg",
+     "pos": "40% 40%",
+     "zoom": 2.1,
+     "dark": 0.5,
+     "fs": 72,
+     "text": [
+      "„A ty <em>wciąż ją niesiesz?</em>”"
+     ]
+    },
+    {
+     "img": "ukryta/img/przeniesienie.jpg",
+     "pos": "55% 35%",
+     "zoom": 2.0,
+     "dark": 0.5,
+     "text": [
+      "Czasem najcięższe nie jest to, co się wydarzyło.",
+      "Tylko to, czego <em>nie umiemy odłożyć.</em>"
+     ]
+    },
+    {
+     "noimg": true,
+     "fs": 62,
+     "text": [
+      "Co dziś niesiesz, choć dawno mogło zostać przy drodze?",
+      "<em>Wyślij to komuś, kto za długo coś dźwiga.</em>"
+     ]
+    }
+   ]
+  }
+ ]
+}
