@@ -1,0 +1,973 @@
+{
+ "total": 289.591,
+ "frags": [
+  {
+   "id": 1,
+   "text": "Pierwsza w nocy. Przyjaciółka pisze: on znowu nie odpisuje, co mam robić? A ty w trzydzieści sekund wiesz wszystko. Spokojnie. Nie pisz teraz. Pogadajcie jutro.",
+   "t0": 0.5,
+   "t1": 10.893,
+   "map": [
+    [
+     0,
+     17,
+     0.5,
+     1.425147
+    ],
+    [
+     17,
+     33,
+     1.75515,
+     2.63728
+    ],
+    [
+     33,
+     77,
+     3.11841,
+     5.42839
+    ],
+    [
+     77,
+     114,
+     5.83671,
+     7.78558
+    ],
+    [
+     114,
+     144,
+     8.19571,
+     9.81474
+    ],
+    [
+     144,
+     160,
+     10.06819,
+     10.893450000000001
+    ]
+   ],
+   "mode": "proporcja (7 zdań / 6 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 2,
+   "text": "Tydzień później to samo dzieje się tobie. I ten mądry doradca nagle znika. Piszesz trzy wiadomości pod rząd i gapisz się w ekran do trzeciej.",
+   "t0": 11.973,
+   "t1": 20.433,
+   "map": [
+    [
+     0,
+     41,
+     11.97345,
+     14.105849999999998
+    ],
+    [
+     42,
+     74,
+     14.451749999999999,
+     16.64415
+    ],
+    [
+     75,
+     141,
+     17.12495,
+     20.432760000000002
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 3,
+   "text": "Dla innych jesteś mędrcem. Dla siebie, no, nie bardzo.",
+   "t0": 20.963,
+   "t1": 25.018,
+   "map": [
+    [
+     0,
+     25,
+     20.96276,
+     22.56046
+    ],
+    [
+     25,
+     36,
+     22.89706,
+     23.59416
+    ],
+    [
+     36,
+     54,
+     23.876559999999998,
+     25.017719999999997
+    ]
+   ],
+   "mode": "proporcja (2 zdań / 3 kawałków)",
+   "board_first": false
+  },
+  {
+   "id": 4,
+   "text": "Ten problem ma nawet nazwę. Psychologowie mówią na niego: paradoks Salomona.",
+   "t0": 26.098,
+   "t1": 30.589,
+   "map": [
+    [
+     0,
+     26,
+     26.097719999999995,
+     27.539719999999996
+    ],
+    [
+     26,
+     76,
+     27.900019999999994,
+     30.588969999999996
+    ]
+   ],
+   "mode": "proporcja (3 zdań / 2 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 5,
+   "text": "Salomon to biblijny król, symbol mądrości. Ludzie przychodzili do niego, żeby rozstrzygał najtrudniejsze spory.",
+   "t0": 31.669,
+   "t1": 38.301,
+   "map": [
+    [
+     0,
+     42,
+     31.668969999999995,
+     34.620369999999994
+    ],
+    [
+     43,
+     111,
+     35.04146999999999,
+     38.30076999999999
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 6,
+   "text": "A jego własne życie? Według Biblii setki żon i decyzje, przez które jego królestwo po jego śmierci rozpadło się na dwie części.",
+   "t0": 38.831,
+   "t1": 46.443,
+   "map": [
+    [
+     0,
+     20,
+     38.830769999999994,
+     39.89216999999999
+    ],
+    [
+     21,
+     127,
+     40.303869999999996,
+     46.44283999999999
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": false
+  },
+  {
+   "id": 7,
+   "text": "Najmądrzejszy człowiek swoich czasów. Doradca dla wszystkich. Tylko nie dla siebie.",
+   "t0": 47.523,
+   "t1": 52.231,
+   "map": [
+    [
+     0,
+     37,
+     47.52283999999999,
+     49.401239999999994
+    ],
+    [
+     38,
+     61,
+     49.65153999999999,
+     50.81383999999999
+    ],
+    [
+     62,
+     83,
+     51.36943999999999,
+     52.23130999999999
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 8,
+   "text": "Dziś: dlaczego innym dajesz świetne rady, a sobie żadnych. I jak pożyczyć tę mądrość samemu sobie.",
+   "t0": 53.311,
+   "t1": 59.777,
+   "map": [
+    [
+     0,
+     5,
+     53.31130999999999,
+     53.72390999999999
+    ],
+    [
+     6,
+     58,
+     54.120909999999995,
+     57.14630999999999
+    ],
+    [
+     59,
+     98,
+     57.50190999999999,
+     59.77742999999999
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 9,
+   "text": "Najpierw jedno. To nie znaczy, że głupiejesz, kiedy chodzi o ciebie. Ten sam mózg, ta sama wiedza. Zmienia się tylko jedno: odległość.",
+   "t0": 60.857,
+   "t1": 68.895,
+   "map": [
+    [
+     0,
+     15,
+     60.85742999999999,
+     61.59112999999999
+    ],
+    [
+     16,
+     68,
+     61.988629999999986,
+     64.27313
+    ],
+    [
+     69,
+     98,
+     64.67513,
+     66.41093
+    ],
+    [
+     99,
+     123,
+     66.73253,
+     67.83102999999998
+    ],
+    [
+     124,
+     134,
+     68.22022999999999,
+     68.89511999999999
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 10,
+   "text": "Wyobraź sobie mecz. Kibic na trybunach widzi całe boisko. Widzi wolnego zawodnika po lewej, widzi dziurę w obronie. I krzyczy: podaj!",
+   "t0": 69.975,
+   "t1": 78.113,
+   "map": [
+    [
+     0,
+     19,
+     69.97512,
+     70.98732000000001
+    ],
+    [
+     20,
+     57,
+     71.31552,
+     73.38722000000001
+    ],
+    [
+     58,
+     115,
+     73.69982,
+     76.57482
+    ],
+    [
+     116,
+     126,
+     76.83962000000001,
+     77.36712000000001
+    ],
+    [
+     127,
+     133,
+     77.65342000000001,
+     78.11288000000002
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 11,
+   "text": "A zawodnik na boisku? Ma przed sobą piłkę, rywala i własne zmęczenie. Widzi trzy metry. Nie dlatego, że jest gorszy. Dlatego, że jest w środku.",
+   "t0": 78.643,
+   "t1": 87.97,
+   "map": [
+    [
+     0,
+     21,
+     78.64288000000003,
+     79.76948000000003
+    ],
+    [
+     22,
+     69,
+     80.10418000000003,
+     83.17418000000004
+    ],
+    [
+     70,
+     87,
+     83.51478000000003,
+     84.54828000000003
+    ],
+    [
+     88,
+     116,
+     84.88738000000002,
+     86.09448000000003
+    ],
+    [
+     117,
+     143,
+     86.41398000000002,
+     87.96951000000003
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": false
+  },
+  {
+   "id": 12,
+   "text": "Z twoimi problemami jest tak samo. Cudzy problem oglądasz z trybun. Własny przeżywasz na boisku, a emocje zasłaniają resztę.",
+   "t0": 89.05,
+   "t1": 96.793,
+   "map": [
+    [
+     0,
+     34,
+     89.04951000000004,
+     90.81841000000004
+    ],
+    [
+     35,
+     67,
+     91.15021000000004,
+     92.88971000000005
+    ],
+    [
+     68,
+     124,
+     93.14821000000005,
+     96.79283000000004
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 13,
+   "text": "Psychologowie nazywają ten krok w tył dystansem do siebie. To patrzenie na własną sytuację tak, jakby dotyczyła kogoś innego.",
+   "t0": 97.323,
+   "t1": 104.427,
+   "map": [
+    [
+     0,
+     58,
+     97.32283000000005,
+     100.58583000000006
+    ],
+    [
+     59,
+     125,
+     100.89283000000006,
+     104.42655000000006
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": false
+  },
+  {
+   "id": 14,
+   "text": "Sprawdzili to psychologowie Igor Grossmann i Ethan Kross. W 2014 roku opisali trzy eksperymenty, w których wzięło udział prawie siedemset osób.",
+   "t0": 105.507,
+   "t1": 114.227,
+   "map": [
+    [
+     0,
+     57,
+     105.50655000000008,
+     108.74755000000007
+    ],
+    [
+     58,
+     143,
+     109.02755000000008,
+     114.22700000000007
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 15,
+   "text": "Osoby w związkach miały wyobrazić sobie zdradę. Jedni, że zdradza ich partner. Drudzy, że zdradzony zostaje ich najlepszy przyjaciel.",
+   "t0": 114.757,
+   "t1": 122.363,
+   "map": [
+    [
+     0,
+     45,
+     114.75700000000009,
+     117.2670000000001
+    ],
+    [
+     45,
+     133,
+     117.57800000000009,
+     122.3633400000001
+    ]
+   ],
+   "mode": "proporcja (3 zdań / 2 kawałków)",
+   "board_first": false
+  },
+  {
+   "id": 16,
+   "text": "Potem badacze sprawdzali, jak mądrze ludzie o tym myślą. Czy widzą, czego nie wiedzą. Czy biorą pod uwagę drugą stronę. Czy szukają kompromisu. Czy wierzą, że sytuacja może się jeszcze zmienić.",
+   "t0": 123.443,
+   "t1": 133.968,
+   "map": [
+    [
+     0,
+     57,
+     123.4433400000001,
+     126.4893400000001
+    ],
+    [
+     57,
+     193,
+     126.7393400000001,
+     133.96818000000013
+    ]
+   ],
+   "mode": "proporcja (5 zdań / 2 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 17,
+   "text": "Wynik? O problemie przyjaciela ludzie myśleli mądrzej niż o własnym. I to zarówno młodzi dorośli, jak i ludzie po sześćdziesiątce. Z wiekiem ta różnica wcale nie znikała.",
+   "t0": 135.048,
+   "t1": 144.717,
+   "map": [
+    [
+     0,
+     6,
+     135.0481800000001,
+     135.50018000000009
+    ],
+    [
+     7,
+     68,
+     135.86318000000009,
+     138.93918000000008
+    ],
+    [
+     69,
+     130,
+     139.1931800000001,
+     142.1981800000001
+    ],
+    [
+     131,
+     170,
+     142.5011800000001,
+     144.71704600000007
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 18,
+   "text": "Ale jedna rzecz ją usuwała. Kiedy ludzie myśleli o własnej zdradzie w trzeciej osobie, „dlaczego on tak się czuje?”, a nie „dlaczego ja?”, rozumowali równie mądrze jak o przyjacielu.",
+   "t0": 145.247,
+   "t1": 155.709,
+   "map": [
+    [
+     0,
+     89,
+     145.24704600000004,
+     149.93604600000006
+    ],
+    [
+     89,
+     117,
+     150.21304600000005,
+     151.70204600000005
+    ],
+    [
+     117,
+     140,
+     151.97004600000005,
+     153.17104600000005
+    ],
+    [
+     140,
+     182,
+     153.53804600000007,
+     155.70941600000006
+    ]
+   ],
+   "mode": "proporcja (2 zdań / 4 kawałków)",
+   "board_first": false
+  },
+  {
+   "id": 19,
+   "text": "Czyli mądrość masz. Trzeba tylko wejść na trybuny. Są na to trzy sposoby.",
+   "t0": 156.789,
+   "t1": 161.244,
+   "map": [
+    [
+     0,
+     19,
+     156.78941600000005,
+     157.87941600000005
+    ],
+    [
+     20,
+     50,
+     158.16341600000004,
+     159.64241600000005
+    ],
+    [
+     51,
+     73,
+     160.00941600000004,
+     161.24354600000004
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 20,
+   "text": "Sposób pierwszy: kiedy się denerwujesz, mów do siebie po imieniu. Nie „co ja mam zrobić”, tylko „Kasia, co teraz zrobisz?”.",
+   "t0": 162.324,
+   "t1": 170.145,
+   "map": [
+    [
+     0,
+     16,
+     162.32354600000002,
+     163.285546
+    ],
+    [
+     17,
+     65,
+     163.65054600000002,
+     165.96154600000003
+    ],
+    [
+     66,
+     123,
+     166.285546,
+     170.14502400000003
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 21,
+   "text": "Zespół Ethana Krossa sprawdził to w siedmiu badaniach, na prawie sześciuset osobach. Ci, którzy przed przemówieniem myśleli o sobie po imieniu, mniej się stresowali. A niezależni oceniający uznali, że wypadli lepiej.",
+   "t0": 170.675,
+   "t1": 182.714,
+   "map": [
+    [
+     0,
+     84,
+     170.675024,
+     174.98602400000001
+    ],
+    [
+     85,
+     165,
+     175.30202400000002,
+     179.51602400000002
+    ],
+    [
+     166,
+     216,
+     179.76702400000002,
+     182.714239
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": false
+  },
+  {
+   "id": 22,
+   "text": "Własne imię to bilet na trybuny. Na chwilę stajesz się kibicem we własnym meczu. Zadanie na dziś: przy najbliższym stresie zadaj sobie jedno pytanie, zwracając się do siebie po imieniu.",
+   "t0": 183.794,
+   "t1": 194.645,
+   "map": [
+    [
+     0,
+     32,
+     183.79423899999998,
+     185.89623899999998
+    ],
+    [
+     33,
+     80,
+     186.190239,
+     188.79323899999997
+    ],
+    [
+     81,
+     97,
+     189.21123899999998,
+     190.035239
+    ],
+    [
+     98,
+     185,
+     190.29223899999997,
+     194.64456299999998
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 23,
+   "text": "Sposób drugi: zrób z siebie przyjaciela. Zapytaj: co bym powiedział najlepszemu kumplowi, gdyby przyszedł do mnie z dokładnie tym samym?",
+   "t0": 195.725,
+   "t1": 203.424,
+   "map": [
+    [
+     0,
+     13,
+     195.72456299999996,
+     196.54756299999997
+    ],
+    [
+     14,
+     40,
+     196.87856299999996,
+     198.17956299999997
+    ],
+    [
+     41,
+     49,
+     198.45256299999997,
+     198.94756299999997
+    ],
+    [
+     50,
+     136,
+     199.26356299999998,
+     203.42390299999997
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 24,
+   "text": "To dokładnie sytuacja z badania. O przyjacielu myślisz mądrzej, więc zamiast walczyć z tym paradoksem, użyj go. Zadanie: napisz sobie radę jak do kumpla. A potem przeczytaj ją tak, jakby była od niego.",
+   "t0": 203.954,
+   "t1": 215.773,
+   "map": [
+    [
+     0,
+     30,
+     203.95390299999994,
+     205.57490299999992
+    ],
+    [
+     30,
+     109,
+     205.89990299999994,
+     210.12090299999994
+    ],
+    [
+     109,
+     117,
+     210.54290299999994,
+     211.00390299999992
+    ],
+    [
+     117,
+     201,
+     211.33490299999994,
+     215.77300499999993
+    ]
+   ],
+   "mode": "proporcja (5 zdań / 4 kawałków)",
+   "board_first": false
+  },
+  {
+   "id": 25,
+   "text": "Sposób trzeci: zadaj sobie cztery pytania, którymi badacze mierzyli mądrość. Czego tu nie wiem? Jak widzi to druga strona? Gdzie jest kompromis? Jak to się jeszcze może potoczyć?",
+   "t0": 216.853,
+   "t1": 227.409,
+   "map": [
+    [
+     0,
+     14,
+     216.8530049999999,
+     217.71200499999992
+    ],
+    [
+     15,
+     76,
+     218.0180049999999,
+     221.2100049999999
+    ],
+    [
+     77,
+     95,
+     221.56900499999992,
+     222.42100499999992
+    ],
+    [
+     96,
+     122,
+     222.7380049999999,
+     224.1860049999999
+    ],
+    [
+     123,
+     144,
+     224.5000049999999,
+     225.5780049999999
+    ],
+    [
+     145,
+     178,
+     225.87300499999992,
+     227.40880499999992
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 26,
+   "text": "Każde z nich odsłania kawałek boiska, którego z dołu nie widać. Zadanie: przy jednej decyzji w tym tygodniu odpowiedz na wszystkie cztery. Na kartce, nie w głowie.",
+   "t0": 227.939,
+   "t1": 237.45,
+   "map": [
+    [
+     0,
+     63,
+     227.9388049999999,
+     231.32980499999988
+    ],
+    [
+     64,
+     72,
+     231.67980499999987,
+     232.13980499999988
+    ],
+    [
+     73,
+     138,
+     232.44680499999987,
+     235.62780499999988
+    ],
+    [
+     139,
+     163,
+     235.9328049999999,
+     237.4504649999999
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": false
+  },
+  {
+   "id": 27,
+   "text": "Maskotka siedzi na trybunach i podpowiada wszystkim zawodnikom. Lewa wolna! Strzelaj! Uważaj z tyłu! I zawsze ma rację.",
+   "t0": 238.53,
+   "t1": 246.048,
+   "map": [
+    [
+     0,
+     57,
+     238.53046499999988,
+     241.80946499999988
+    ],
+    [
+     57,
+     100,
+     242.12746499999986,
+     244.63246499999988
+    ],
+    [
+     100,
+     119,
+     245.00546499999987,
+     246.0477959999999
+    ]
+   ],
+   "mode": "proporcja (5 zdań / 3 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 28,
+   "text": "Pewnego dnia trener wpuszcza ją na boisko. Piłka, hałas, ktoś ją popycha. I nagle maskotka nie widzi nic. Biega za piłką jak wszyscy.",
+   "t0": 246.578,
+   "t1": 255.031,
+   "map": [
+    [
+     0,
+     40,
+     246.57779599999986,
+     248.95379599999987
+    ],
+    [
+     40,
+     73,
+     249.25579599999986,
+     251.25579599999986
+    ],
+    [
+     73,
+     133,
+     251.51079599999986,
+     255.03067399999986
+    ]
+   ],
+   "mode": "proporcja (4 zdań / 3 kawałków)",
+   "board_first": false
+  },
+  {
+   "id": 29,
+   "text": "Wtedy podnosi głowę i patrzy na trybuny. Na puste miejsce, w którym zwykle siedziała. I pyta samą siebie: co bym sobie teraz krzyknęła?",
+   "t0": 255.561,
+   "t1": 263.463,
+   "map": [
+    [
+     0,
+     89,
+     255.5606739999999,
+     260.4126739999999
+    ],
+    [
+     89,
+     107,
+     260.6976739999999,
+     261.6636739999999
+    ],
+    [
+     107,
+     135,
+     261.99867399999994,
+     263.4631319999999
+    ]
+   ],
+   "mode": "proporcja (4 zdań / 3 kawałków)",
+   "board_first": false
+  },
+  {
+   "id": 30,
+   "text": "Spokój. Rozgląda się. I podaje do wolnego zawodnika po lewej.",
+   "t0": 263.993,
+   "t1": 268.065,
+   "map": [
+    [
+     0,
+     7,
+     263.99313199999995,
+     264.5521319999999
+    ],
+    [
+     8,
+     21,
+     265.0091319999999,
+     265.77413199999995
+    ],
+    [
+     22,
+     61,
+     266.0931319999999,
+     268.0645789999999
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": false
+  },
+  {
+   "id": 31,
+   "text": "Ukryta lekcja: nie brakuje ci mądrości. Brakuje ci miejsca na trybunach. Czasem wystarczy jeden krok w tył, żeby zobaczyć całe boisko.",
+   "t0": 269.145,
+   "t1": 277.467,
+   "map": [
+    [
+     0,
+     14,
+     269.14457899999996,
+     269.98657899999995
+    ],
+    [
+     15,
+     39,
+     270.292579,
+     271.64257899999996
+    ],
+    [
+     40,
+     72,
+     271.90457899999996,
+     273.588579
+    ],
+    [
+     73,
+     134,
+     273.872579,
+     277.46730899999994
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 32,
+   "text": "Salomon umiał doradzić wszystkim. Ty możesz nauczyć się doradzać też sobie. A w następnym odcinku: dlaczego zapominasz, po co wszedłeś do pokoju.",
+   "t0": 278.547,
+   "t1": 287.551,
+   "map": [
+    [
+     0,
+     33,
+     278.547309,
+     280.400309
+    ],
+    [
+     33,
+     74,
+     280.715309,
+     282.992309
+    ],
+    [
+     74,
+     145,
+     283.616309,
+     287.551309
+    ]
+   ],
+   "mode": "proporcja (4 zdań / 3 kawałków)",
+   "board_first": true
+  }
+ ]
+}

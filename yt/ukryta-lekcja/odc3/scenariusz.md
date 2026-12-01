@@ -1,6 +1,6 @@
 # Ukryta Lekcja, odcinek 3: „dlaczego innym dajesz świetne rady, a sobie żadnych”
 
-Status: **czeka na nagranie** (tryb automatu, okno na weto 48 h). 32 fragmenty, 685 słów (4363 znaków), czyli ok. 4.6 min lektora (głos: klon „yooyo”, Eleven v4).
+Status: **zaplanowany w Metricool na 3.12.2026 18:00** (automat, okno na weto 48 h). 32 fragmenty, 685 słów (4363 znaków), czyli ok. 4.6 min lektora (głos: klon „yooyo”, Eleven v4).
 
 **Tytuł:** dlaczego innym dajesz świetne rady, a sobie żadnych
 **Miniatura:** maskotka na trybunach z megafonem, a na boisku ta sama maskotka zgubiona przy piłce; żółtą kredą „A TY?”.

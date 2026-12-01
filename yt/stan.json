@@ -5,14 +5,7 @@
     "glos": "klon „yooyo”, Eleven v4",
     "sloty_odcinka": "czwartek lub niedziela 18:00",
     "sloty_shortsow": "17:30",
-    "oczekuje": {
-      "odc": 3,
-      "fragmenty": 32,
-      "tytul": "dlaczego innym dajesz świetne rady, a sobie żadnych",
-      "scenariusz": "yt/ukryta-lekcja/odc3/scenariusz.md",
-      "lektor": "yt/ukryta-lekcja/odc3/lektor.txt",
-      "od": "2026-11-30"
-    },
+    "oczekuje": null,
     "odcinki": [
       {
         "odc": 1,
@@ -38,6 +31,22 @@
           "2026-11-27 17:30",
           "2026-11-28 17:30",
           "2026-11-29 17:30"
+        ]
+      },
+      {
+        "odc": 3,
+        "tytul": "dlaczego innym dajesz świetne rady, a sobie żadnych",
+        "publikacja": "2026-12-03 18:00 (automat, Metricool)",
+        "odcinek_metricool": 449115201,
+        "shortsy_metricool": [
+          449115532,
+          449115564,
+          449115592
+        ],
+        "shortsy_daty": [
+          "2026-12-04 17:30",
+          "2026-12-05 17:30",
+          "2026-12-06 17:30"
         ]
       }
     ]
@@ -96,6 +105,12 @@
       "kanal": "bangla",
       "odc": 2,
       "data": "2026-11-24"
+    },
+    {
+      "plik": "ElevenLabs_2026-11-30T20_30_24_yooyo_ivc_s49_sim100_v4.mp3",
+      "kanal": "ukryta-lekcja",
+      "odc": 3,
+      "data": "2026-12-01"
     }
   ]
 }

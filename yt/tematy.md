@@ -5,7 +5,7 @@ Automat bierze tematy po kolei, od góry. Krzysiu może skreślić temat (usuną
 ## Ukryta Lekcja (psychologia, „dlaczego …”)
 
 - [zrobione odc2] dlaczego zawsze wracasz do starych nawyków — Durant/Arystoteles, Wood 2002, popcorn Neal i in. 2011
-- [w toku odc3] dlaczego innym dajesz świetne rady, a sobie żadnych — „paradoks Salomona”, Grossmann i Kross 2014; dystans do siebie (mówienie o sobie w 3. osobie)
+- [zrobione odc3] dlaczego innym dajesz świetne rady, a sobie żadnych — „paradoks Salomona”, Grossmann i Kross 2014; dystans do siebie (mówienie o sobie w 3. osobie)
 - dlaczego zapominasz, po co wszedłeś do pokoju — „efekt drzwi”, Radvansky i in. 2011
 - dlaczego wydaje ci się, że wszyscy na ciebie patrzą — efekt reflektora, Gilovich, Medvec, Savitsky 2000 (koszulka)
 - dlaczego zapominasz to, czego się uczyłeś — efekt testowania, Roediger i Karpicke 2006; krzywa zapominania
