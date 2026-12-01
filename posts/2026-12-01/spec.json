@@ -1,0 +1,628 @@
+{
+ "date": "2026-12-01",
+ "posts": [
+  {
+   "type": "mm_carousel",
+   "slug": "inflacja-listopad",
+   "time": "08:30",
+   "pl": {
+    "tag": "GOSPODARKA",
+    "date": "01.12.2026",
+    "src": "Źródła: GUS, PAP Biznes, Finwire, Super Biznes",
+    "caption": "Inflacja w Polsce zwolniła bardziej, niż czekano 📉\n\nWedług szybkiego szacunku GUS ceny w listopadzie były o 3,1% wyższe niż rok wcześniej. W październiku inflacja wynosiła 3,5%, a ekonomiści w ankiecie PAP Biznes spodziewali się 3,3%. Miesiąc do miesiąca ceny spadły o 0,2%, głównie dzięki tańszym paliwom (−7,6% m/m). W środę 2.12 decyzja RPP: stopa referencyjna to 3,75%, a ekonomiści spodziewają się jej utrzymania.\n\nPrzesuń 👉\n\nŹródła: GUS, PAP Biznes, Finwire, Super Biznes\nInformacja, nie porada inwestycyjna.\n\n#inflacja #gospodarka #gus #rpp #polska",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "INFLACJA W POLSCE",
+      "title": "Inflacja spadła do 3,1%. Niżej, niż czekano",
+      "big": "3,1%",
+      "big_label": "ceny r/r w listopadzie, szybki szacunek GUS",
+      "down": false
+     },
+     {
+      "kind": "bars",
+      "title": "Inflacja r/r",
+      "a_label": "październik",
+      "a_value": "3,5%",
+      "a": 3.5,
+      "b_label": "listopad",
+      "b_value": "3,1%",
+      "b": 3.1,
+      "note": "Ekonomiści (ankieta PAP Biznes) spodziewali się 3,3%."
+     },
+     {
+      "kind": "bullets",
+      "title": "Co się działo z cenami",
+      "items": [
+       "Ceny ogółem m/m: <b>−0,2%</b>",
+       "Paliwa: <b>−7,6%</b> m/m, ale wciąż +10,1% r/r",
+       "Energia: <b>+6,5%</b> r/r",
+       "Żywność: <b>+0,3%</b> r/r"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Co dalej",
+      "items": [
+       "Śr 2.12: decyzja RPP",
+       "Stopa referencyjna dziś: <b>3,75%</b>",
+       "Ekonomiści: stopy <b>bez zmian</b>"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Inflacja wpływa na decyzje RPP o stopach, a te na <b>raty kredytów, złotego i giełdę</b>."
+     }
+    ]
+   },
+   "en": {
+    "tag": "ECONOMY",
+    "date": "Dec 1, 2026",
+    "src": "Sources: GUS, PAP Biznes, Finwire, Super Biznes",
+    "caption": "Poland's inflation slowed more than expected 📉\n\nAccording to the statistics office's flash estimate, prices in November were 3.1% higher than a year earlier. October's inflation was 3.5%, and economists polled by PAP Biznes expected 3.3%. Month on month, prices fell 0.2%, mainly thanks to cheaper fuel (−7.6% m/m). On Wednesday, Dec 2, Poland's central bank decides on rates: the reference rate is 3.75% and economists expect no change.\n\nSwipe 👉\n\nSources: GUS, PAP Biznes, Finwire, Super Biznes\nInformation, not financial advice.\n\n#inflation #poland #economy #interestrates #markets",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "POLAND INFLATION",
+      "title": "Inflation falls to 3.1%, below forecasts",
+      "big": "3.1%",
+      "big_label": "prices y/y in November, flash estimate (GUS)",
+      "down": false
+     },
+     {
+      "kind": "bars",
+      "title": "Inflation y/y",
+      "a_label": "October",
+      "a_value": "3.5%",
+      "a": 3.5,
+      "b_label": "November",
+      "b_value": "3.1%",
+      "b": 3.1,
+      "note": "Economists (PAP Biznes poll) expected 3.3%."
+     },
+     {
+      "kind": "bullets",
+      "title": "What moved prices",
+      "items": [
+       "Overall prices m/m: <b>−0.2%</b>",
+       "Fuel: <b>−7.6%</b> m/m, still +10.1% y/y",
+       "Energy: <b>+6.5%</b> y/y",
+       "Food: <b>+0.3%</b> y/y"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "What's next",
+      "items": [
+       "Wed, Dec 2: rate decision",
+       "Reference rate now: <b>3.75%</b>",
+       "Economists: <b>no change</b>"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "Inflation shapes the central bank's rate decisions, and rates move <b>loans, the zloty and stocks</b>."
+     }
+    ]
+   }
+  },
+  {
+   "type": "bangla_carousel",
+   "slug": "zuk-podium",
+   "time": "09:30",
+   "accent": "#FF8A3D",
+   "src": "Eska / Olimpijski.pl",
+   "caption": "Polka na podium Pucharu Świata w biathlonie 🎯⛷️\n\nKamila Żuk zajęła 3. miejsce w sprincie na 7,5 km w fińskim Kontiolahti, w pierwszych zawodach sezonu (niedziela 29.11). Trafiła wszystkie 10 strzałów i do zwyciężczyni, Szwedki Elviry Öberg, straciła tylko 6,4 s. To jej pierwsze podium w Pucharze Świata i pierwsze podium Polki od grudnia 2018 r.\n\nKibicujesz biathlonowi? 👇\n\nŹródła: Eska, Olimpijski.pl, TVN24\n\n#biathlon #sport #polska #pucharswiata #niewiemalebangla",
+   "slides": [
+    {
+     "kind": "cover",
+     "title": "Polka na podium Pucharu Świata",
+     "sub": "Kamila Żuk 3. w sprincie w Kontiolahti",
+     "emoji": "🎯",
+     "big": "10/10",
+     "tags": [
+      [
+       "⛷️",
+       "sprint 7,5 km"
+      ],
+      [
+       "🇫🇮",
+       "Kontiolahti"
+      ],
+      [
+       "🥉",
+       "3. miejsce"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "Co się stało?",
+     "rows": [
+      [
+       "📅",
+       "Niedziela 29.11, pierwsze zawody nowego sezonu"
+      ],
+      [
+       "🎯",
+       "Żuk trafiła <b>wszystkie 10</b> strzałów"
+      ],
+      [
+       "⏱️",
+       "Do zwyciężczyni straciła tylko <b>6,4 s</b>"
+      ],
+      [
+       "🇸🇪",
+       "Wygrała Szwedka Elvira Öberg"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "Dlaczego to duża rzecz?",
+     "rows": [
+      [
+       "🥇",
+       "To <b>pierwsze</b> podium Żuk w Pucharze Świata"
+      ],
+      [
+       "📆",
+       "Ostatnio Polka stała na podium w <b>grudniu 2018</b>"
+      ],
+      [
+       "⏳",
+       "Czyli kibice czekali prawie <b>8 lat</b>"
+      ]
+     ],
+     "cta": "Wyślij to komuś, kto nie trafia nawet do kosza",
+     "cta_small": "10 na 10, a my nie trafiamy kluczem do zamka (chyba)"
+    }
+   ]
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "wall-street-listopad",
+   "time": "12:00",
+   "pl": {
+    "tag": "GIEŁDA",
+    "date": "01.12.2026",
+    "src": "Źródła: Yahoo Finance, STL.News, Bytewire",
+    "caption": "Najgorszy listopad na Wall Street od 2008 r. 📉\n\nS&P 500 stracił w listopadzie 3,1%, a Nasdaq 3,8%. Dla obu indeksów to najgorszy listopad od 2008 r. Dow Jones spadł o 1,8%. Ostatnia sesja miesiąca była za to mocna: w poniedziałek 30.11 Nasdaq zyskał 1,45%, a S&P 500 0,65%, bo wróciły zakupy spółek AI i producentów chipów. Akcje Anthropic podrożały o 15,9%, do najwyższego zamknięcia od debiutu na giełdzie 19.11.\n\nPrzesuń 👉\n\nŹródła: Yahoo Finance, STL.News, Bytewire\nInformacja, nie porada inwestycyjna.\n\n#gielda #wallstreet #sp500 #nasdaq #ai",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WALL STREET",
+      "title": "Najgorszy listopad od 2008 r. Ale mocny finisz",
+      "big": "−3,1%",
+      "big_label": "S&P 500 w listopadzie",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "Listopad w liczbach",
+      "items": [
+       "S&P 500: <b>−3,1%</b>",
+       "Nasdaq: <b>−3,8%</b>",
+       "Dow Jones: <b>−1,8%</b>",
+       "S&P 500 i Nasdaq: najgorszy listopad od 2008 r."
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Poniedziałek 30.11",
+      "items": [
+       "Nasdaq <b>+1,45%</b>, S&P 500 <b>+0,65%</b>",
+       "Wróciły zakupy spółek AI i chipów",
+       "Anthropic <b>+15,9%</b>, rekord od debiutu 19.11"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Listopad pokazał, jak mocno rynek zależy od nastrojów wokół AI. Grudzień zacznie się od <b>danych z rynku pracy i decyzji Fed</b>."
+     }
+    ]
+   },
+   "en": {
+    "tag": "STOCKS",
+    "date": "Dec 1, 2026",
+    "src": "Sources: Yahoo Finance, STL.News, Bytewire",
+    "caption": "Wall Street's worst November since 2008 📉\n\nThe S&P 500 lost 3.1% in November and the Nasdaq 3.8%. For both indexes, it was the worst November since 2008. The Dow fell 1.8%. The month's last session was strong, though: on Monday, Nov 30, the Nasdaq rose 1.45% and the S&P 500 0.65% as buyers returned to AI and chip stocks. Anthropic shares jumped 15.9% to their highest close since the Nov 19 market debut.\n\nSwipe 👉\n\nSources: Yahoo Finance, STL.News, Bytewire\nInformation, not financial advice.\n\n#stocks #wallstreet #sp500 #nasdaq #ai",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WALL STREET",
+      "title": "Worst November since 2008, but a strong finish",
+      "big": "−3.1%",
+      "big_label": "S&P 500 in November",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "November in numbers",
+      "items": [
+       "S&P 500: <b>−3.1%</b>",
+       "Nasdaq: <b>−3.8%</b>",
+       "Dow Jones: <b>−1.8%</b>",
+       "S&P 500 and Nasdaq: worst November since 2008"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Monday, Nov 30",
+      "items": [
+       "Nasdaq <b>+1.45%</b>, S&P 500 <b>+0.65%</b>",
+       "Buyers returned to AI and chip stocks",
+       "Anthropic <b>+15.9%</b>, highest close since Nov 19 debut"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "November showed how much the market depends on AI sentiment. December starts with <b>US jobs data and a Fed decision</b>."
+     }
+    ]
+   }
+  },
+  {
+   "type": "bangla_carousel",
+   "slug": "renifery-oczy",
+   "time": "13:00",
+   "accent": "#3EE6C1",
+   "src": "Royal Society / Science News",
+   "caption": "Nie wiedziałeś, że renifery zimą mają niebieskie oczy? 🦌💙\n\nZa siatkówką reniferów jest warstwa, która odbija światło. Latem jest złota, a zimą robi się głęboko niebieska. Zimą w Arktyce prawie nie ma słońca, źrenice są cały czas rozszerzone, a ciśnienie w oku rośnie. Włókna w tej warstwie zbliżają się do siebie i odbijają niebieskie światło. Dzięki temu renifer lepiej widzi w półmroku, choć mniej ostro. Opisali to naukowcy z UCL i Uniwersytetu w Tromsø (2013).\n\nWyślij to komuś, kto ma niebieskie oczy 👇\n\nŹródła: Royal Society, Science News, National Geographic\n\n#renifery #zwierzeta #ciekawostki #nauka #niewiemalebangla",
+   "slides": [
+    {
+     "kind": "cover",
+     "title": "Renifery zimą mają niebieskie oczy",
+     "sub": "A latem złote. Serio",
+     "emoji": "🦌",
+     "big": "💛→💙",
+     "tags": [
+      [
+       "☀️",
+       "lato: złote"
+      ],
+      [
+       "❄️",
+       "zima: niebieskie"
+      ],
+      [
+       "🔬",
+       "badanie z 2013"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "Jak to działa?",
+     "rows": [
+      [
+       "👁️",
+       "Za siatkówką jest warstwa, która <b>odbija światło</b>"
+      ],
+      [
+       "🌑",
+       "Zimą w Arktyce prawie nie ma słońca"
+      ],
+      [
+       "⭕",
+       "Źrenice są cały czas rozszerzone, rośnie ciśnienie w oku"
+      ],
+      [
+       "💙",
+       "Włókna zbliżają się i odbijają <b>niebieskie</b> światło"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "Po co?",
+     "rows": [
+      [
+       "🔦",
+       "Renifer lepiej widzi w <b>półmroku</b>"
+      ],
+      [
+       "🌫️",
+       "Za to obraz jest mniej ostry"
+      ],
+      [
+       "🧪",
+       "Odkryli to naukowcy z UCL i Uniwersytetu w Tromsø"
+      ]
+     ],
+     "cta": "Wyślij to komuś, kto ma niebieskie oczy",
+     "cta_small": "Rudolf ma jeszcze czerwony nos (chyba)"
+    }
+   ]
+  },
+  {
+   "type": "mm_numbers",
+   "slug": "btc",
+   "time": "15:30",
+   "pl": {
+    "tag": "KRYPTO",
+    "date": "01.12.2026",
+    "kicker": "BITCOIN W LICZBACH",
+    "mood": "down",
+    "value": "≈59&#8239;400&nbsp;$",
+    "value_label": "stan na 1.12, ok. 3:00",
+    "chart": {
+     "points": [
+      85500,
+      77500,
+      59400
+     ],
+     "labels": [
+      "rok temu",
+      "1.11",
+      "dziś"
+     ]
+    },
+    "rows": [
+     [
+      "listopad",
+      "≈ −24%",
+      "dn"
+     ],
+     [
+      "najgorszy miesiąc od",
+      "czerwca 2022",
+      ""
+     ],
+     [
+      "vs rok temu",
+      "≈ −30%",
+      "dn"
+     ],
+     [
+      "Ethereum",
+      "≈1&#8239;650 $",
+      ""
+     ]
+    ],
+    "src": "Źródła: Decrypt, Altcoinbuzz, Urgent.news, PBS",
+    "caption": "Bitcoin w liczbach 🪙\n\nWe wtorek 1.12 ok. 3:00 bitcoin kosztował ok. 59,4 tys. $. W listopadzie stracił ok. 24% i był to jego najgorszy miesiąc od czerwca 2022 r. Na początku listopada kosztował ok. 77,5 tys. $, a rok temu ok. 85,5 tys. $. Ethereum: ok. 1650 $.\n\nJak oceniasz ten miesiąc na krypto? 👇\n\nŹródła: Decrypt, Altcoinbuzz, Urgent.news, PBS\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #btc #ethereum #krypto #rynki"
+   },
+   "en": {
+    "tag": "CRYPTO",
+    "date": "Dec 1, 2026",
+    "kicker": "BITCOIN BY THE NUMBERS",
+    "mood": "down",
+    "value": "≈$59,400",
+    "value_label": "as of Dec 1, ~3:00 CET",
+    "chart": {
+     "points": [
+      85500,
+      77500,
+      59400
+     ],
+     "labels": [
+      "a year ago",
+      "Nov 1",
+      "today"
+     ]
+    },
+    "rows": [
+     [
+      "November",
+      "≈ −24%",
+      "dn"
+     ],
+     [
+      "worst month since",
+      "June 2022",
+      ""
+     ],
+     [
+      "vs a year ago",
+      "≈ −30%",
+      "dn"
+     ],
+     [
+      "Ethereum",
+      "≈$1,650",
+      ""
+     ]
+    ],
+    "src": "Sources: Decrypt, Altcoinbuzz, Urgent.news, PBS",
+    "caption": "Bitcoin by the numbers 🪙\n\nOn Tuesday, Dec 1, around 3:00 CET, bitcoin traded at about $59.4K. It lost about 24% in November, its worst month since June 2022. At the start of November it was around $77.5K, and a year ago about $85.5K. Ethereum: about $1,650.\n\nHow would you rate this month in crypto? 👇\n\nSources: Decrypt, Altcoinbuzz, Urgent.news, PBS\nInformation, not financial advice.\n\n#bitcoin #btc #ethereum #crypto #markets"
+   }
+  },
+  {
+   "type": "bangla_carousel",
+   "slug": "avengers-zwiastun-rekord",
+   "time": "17:00",
+   "accent": "#FF4FA0",
+   "src": "Deadline via WDWNT / Sacnilk",
+   "caption": "Zwiastun, który obejrzało pół miliarda ludzi w dobę 🎬🔥\n\nOstatni zwiastun „Avengers: Doomsday” miał 563 mln wyświetleń w 24 godziny, licząc wszystkie platformy. To najlepszy wynik w historii Disneya i drugi w ogóle. Rekord wciąż ma zwiastun „Spider-Man: Brand New Day” z 718,6 mln. Poprzedni rekord Disneya (365 mln) należał do teasera „Deadpool & Wolverine”. Premiera filmu w USA 18.12.\n\nIdziesz do kina? 👇\n\nŹródła: Deadline (za WDWNT i Sacnilk)\n\n#avengers #marvel #film #kino #niewiemalebangla",
+   "slides": [
+    {
+     "kind": "cover",
+     "title": "563 mln wyświetleń w jedną dobę",
+     "sub": "Zwiastun „Avengers: Doomsday” bije rekord Disneya",
+     "emoji": "🎬",
+     "big": "563 mln"
+    },
+    {
+     "kind": "bars",
+     "title": "Wyświetlenia w dobę",
+     "sub": "wszystkie platformy",
+     "bars": [
+      [
+       "365 mln",
+       "Deadpool &<br>Wolverine",
+       false
+      ],
+      [
+       "563 mln",
+       "Avengers:<br>Doomsday",
+       true
+      ],
+      [
+       "718,6 mln",
+       "Spider-Man:<br>Brand New Day",
+       false
+      ]
+     ],
+     "note": "Rekord Disneya, ale w ogóle dopiero 2. miejsce."
+    },
+    {
+     "kind": "rows",
+     "title": "Co jeszcze?",
+     "rows": [
+      [
+       "📈",
+       "Wcześniejszy teaser Doomsday miał <b>503 mln</b>"
+      ],
+      [
+       "🍿",
+       "Premiera w USA: <b>18 grudnia</b>"
+      ]
+     ],
+     "cta": "Wyślij to komuś, kto już kupił bilety",
+     "cta_small": "Połowa tych wyświetleń to fani na powtórce (chyba)"
+    }
+   ]
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "cyber-monday",
+   "time": "19:30",
+   "pl": {
+    "tag": "BIZNES",
+    "date": "01.12.2026",
+    "src": "Źródła: Adobe, AP, Inc.",
+    "caption": "Cyber Monday celuje w rekord 🛒\n\nDo 17:00 czasu wschodniego USA Amerykanie wydali w poniedziałek 30.11 online 8,7 mld $, o 8,7% więcej niż rok wcześniej (dane Adobe). Adobe prognozowało na cały dzień 15,2–15,7 mld $. To byłby pierwszy dzień w historii z ponad 15 mld $ zakupów online w USA. W Black Friday wydano 13,1 mld $, o 11,1% więcej niż rok temu.\n\nKupujesz w promocjach czy omijasz? 👇\n\nŹródła: Adobe, AP, Inc.\nInformacja, nie porada inwestycyjna.\n\n#cybermonday #zakupy #ecommerce #biznes #usa",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "CYBER MONDAY",
+      "title": "Zakupy online w USA idą po rekord",
+      "big": "8,7 mld $",
+      "big_label": "wydane online do 17:00 czasu USA (Adobe)",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Liczby",
+      "items": [
+       "Do 17:00: <b>8,7 mld $</b>, +8,7% r/r",
+       "Prognoza na cały dzień: <b>15,2–15,7&nbsp;mld&nbsp;$</b>",
+       "To byłby pierwszy dzień ponad 15 mld $",
+       "Black Friday: <b>13,1 mld $</b>, +11,1% r/r"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Wydatki w czasie promocji to test nastrojów przed świętami. Rekord byłby sygnałem, że <b>konsumenci wciąż kupują</b>."
+     }
+    ]
+   },
+   "en": {
+    "tag": "BUSINESS",
+    "date": "Dec 1, 2026",
+    "src": "Sources: Adobe, AP, Inc.",
+    "caption": "Cyber Monday is chasing a record 🛒\n\nBy 5 p.m. ET on Monday, Nov 30, Americans had spent $8.7B online, up 8.7% from a year earlier (Adobe data). Adobe forecast $15.2–15.7B for the full day. That would be the first day ever with more than $15B in US online spending. Black Friday brought in $13.1B, up 11.1% year over year.\n\nDo you shop the deals or skip them? 👇\n\nSources: Adobe, AP, Inc.\nInformation, not financial advice.\n\n#cybermonday #shopping #ecommerce #business #usa",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "CYBER MONDAY",
+      "title": "US online shopping heads for a record",
+      "big": "$8.7B",
+      "big_label": "spent online by 5 p.m. ET (Adobe)",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "The numbers",
+      "items": [
+       "By 5 p.m. ET: <b>$8.7B</b>, +8.7% y/y",
+       "Adobe's full-day forecast: <b>$15.2–15.7B</b>",
+       "That would be the first $15B+ day",
+       "Black Friday: <b>$13.1B</b>, +11.1% y/y"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "Holiday deal spending is a test of consumer mood. A record would signal that <b>shoppers are still buying</b>."
+     }
+    ]
+   }
+  },
+  {
+   "type": "bangla_carousel",
+   "slug": "dzwony-la-garnache",
+   "time": "20:30",
+   "accent": "#FFD21F",
+   "src": "Politique Matin / Tribune Chrétienne / UPI",
+   "caption": "Miasteczko zagłosowało: dzwony mają bić także w nocy 🔔😴\n\nW La Garnache we Francji dzwony kościoła biją co 15 minut, dzień i noc, od 1942 r. Mieszkańcy zagłosowali 22.11, czy wyciszyć je między 22:00 a 7:00. Prawie 75% głosujących powiedziało „nie”, więc dzwony zostają. W głosowaniu wzięło udział 15,8% uprawnionych.\n\nDałbyś radę spać przy dzwonach? 👇\n\nŹródła: Politique Matin, Tribune Chrétienne, UPI\n\n#francja #dziwnehistorie #ciekawostki #dzwony #niewiemalebangla",
+   "slides": [
+    {
+     "kind": "cover",
+     "title": "Dzwony zostają. Także w nocy",
+     "sub": "Francuskie miasteczko zagłosowało",
+     "emoji": "🔔",
+     "big": "≈75%",
+     "tags": [
+      [
+       "🇫🇷",
+       "La Garnache"
+      ],
+      [
+       "⏰",
+       "co 15 minut"
+      ],
+      [
+       "🌙",
+       "22:00–7:00"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "O co chodzi?",
+     "rows": [
+      [
+       "⛪",
+       "Dzwony kościoła biją co <b>15 minut</b>, dzień i noc"
+      ],
+      [
+       "📜",
+       "Tak jest od <b>1942 r.</b>"
+      ],
+      [
+       "🗳️",
+       "22.11 mieszkańcy głosowali, czy wyciszyć je w nocy"
+      ],
+      [
+       "❌",
+       "Prawie <b>75%</b> głosujących: nie wyciszać"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "Bonus",
+     "rows": [
+      [
+       "📊",
+       "Frekwencja: <b>15,8%</b> uprawnionych"
+      ],
+      [
+       "😴",
+       "Reszta pewnie spała (chyba)"
+      ]
+     ],
+     "cta": "Wyślij to komuś, kto budzi się na każdy szelest",
+     "cta_small": "Po 80 latach to już kołysanka (chyba)"
+    }
+   ]
+  }
+ ]
+}
