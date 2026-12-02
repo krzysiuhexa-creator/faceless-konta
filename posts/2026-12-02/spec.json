@@ -1,0 +1,594 @@
+{
+ "date": "2026-12-02",
+ "posts": [
+  {
+   "type": "mm_carousel",
+   "slug": "buffett",
+   "time": "08:30",
+   "review": true,
+   "pl": {
+    "tag": "BIZNES",
+    "date": "02.12.2026",
+    "src": "Źródła: Berkshire Hathaway, Fox Business, Business Standard, Stock Titan",
+    "caption": "Nie żyje Warren Buffett, jeden z najbardziej znanych inwestorów w historii.\n\nBerkshire Hathaway poinformowała, że zmarł we wtorek 1.12 w wieku 96 lat. W 1965 r. przejął podupadającą fabrykę tekstyliów i zbudował z niej wielką spółkę holdingową. Od początku 2026 r. prezesem Berkshire jest Greg Abel, a od września przewodniczącym rady jest syn Buffetta, Howard. Firma i rodzina zapowiadają, że uczczą go na najbliższym walnym zgromadzeniu.\n\nPrzesuń 👉\n\nŹródła: Berkshire Hathaway, Fox Business, Business Standard, Stock Titan\nInformacja, nie porada inwestycyjna.\n\n#warrenbuffett #berkshirehathaway #inwestowanie #gielda #biznes",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WARREN BUFFETT 1930–2026",
+      "title": "Nie żyje Warren Buffett, legenda inwestowania",
+      "big": "96",
+      "big_label": "lat. Berkshire Hathaway podała to 1.12",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Kim był",
+      "items": [
+       "Urodził się w 1930 r. w Omaha w USA",
+       "W <b>1965 r.</b> przejął Berkshire Hathaway, wtedy podupadającą fabrykę tekstyliów",
+       "Najbliższym wspólnikiem był Charlie Munger (zm. 2023)",
+       "Prezesem (CEO) był do końca 2025 r."
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Kto teraz kieruje firmą",
+      "items": [
+       "Greg Abel: prezes od <b>1 stycznia 2026</b>",
+       "Howard Buffett (syn): przewodniczący rady od września 2026",
+       "Jego pozostałe akcje mają trafić do fundacji charytatywnych"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Przez ponad pół wieku był symbolem <b>cierpliwego, długoterminowego</b> inwestowania. Berkshire uczci go na najbliższym walnym zgromadzeniu."
+     }
+    ]
+   },
+   "en": {
+    "tag": "BUSINESS",
+    "date": "Dec 2, 2026",
+    "src": "Sources: Berkshire Hathaway, Fox Business, Business Standard, Stock Titan",
+    "caption": "Warren Buffett, one of the best-known investors in history, has died.\n\nBerkshire Hathaway said he died on Tuesday, Dec 1, at age 96. In 1965 he took control of a struggling textile mill and built it into a giant holding company. Greg Abel has been Berkshire's CEO since the start of 2026, and Buffett's son Howard has chaired the board since September. The company and the family plan to honor him at the next annual meeting.\n\nSwipe 👉\n\nSources: Berkshire Hathaway, Fox Business, Business Standard, Stock Titan\nInformation, not financial advice.\n\n#warrenbuffett #berkshirehathaway #investing #stocks #business",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WARREN BUFFETT 1930–2026",
+      "title": "Warren Buffett, investing legend, dies",
+      "big": "96",
+      "big_label": "years old. Berkshire Hathaway announced it on Dec 1",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Who he was",
+      "items": [
+       "Born in 1930 in Omaha, Nebraska",
+       "In <b>1965</b> took control of Berkshire Hathaway, then a struggling textile mill",
+       "His closest partner was Charlie Munger (d. 2023)",
+       "Served as CEO until the end of 2025"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Who runs it now",
+      "items": [
+       "Greg Abel: CEO since <b>Jan 1, 2026</b>",
+       "Howard Buffett (son): board chair since Sept 2026",
+       "His remaining shares are set to go to charitable foundations"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "For more than half a century he stood for <b>patient, long-term</b> investing. Berkshire will honor him at its next annual meeting."
+     }
+    ]
+   }
+  },
+  {
+   "type": "bangla_carousel",
+   "slug": "warszawa-termowizja",
+   "time": "09:30",
+   "accent": "#3EE6C1",
+   "src": "WP / eWarszawa / TVN24",
+   "caption": "Co to za samolot krążył nocą nad Warszawą? ✈️🔥\n\nW nocy z niedzieli na poniedziałek (29/30.11) nad stolicą latała awionetka z kamerami termowizyjnymi. Zamówiła ją Veolia, która dostarcza ciepło do warszawskich mieszkań. Kamery szukały miejsc, gdzie z rur ciepłowniczych ucieka najwięcej ciepła, zanim zrobi się z tego awaria.\n\nWidziałeś ją na Flightradarze? 👇\n\nŹródła: Wirtualna Polska, eWarszawa, TVN24\n\n#warszawa #termowizja #ciekawostki #polska #niewiemalebangla",
+   "slides": [
+    {
+     "kind": "cover",
+     "title": "Samolot nad Warszawą szukał ciepła",
+     "sub": "Nie UFO, tylko kamera termowizyjna",
+     "emoji": "✈️",
+     "tags": [
+      [
+       "🌙",
+       "noc 29/30.11"
+      ],
+      [
+       "📷",
+       "kamery termowizyjne"
+      ],
+      [
+       "🔥",
+       "sieć ciepłownicza"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "Co się działo?",
+     "rows": [
+      [
+       "🛩️",
+       "Dwusilnikowa awionetka <b>Piper Navajo</b> wystartowała z Rzeszowa"
+      ],
+      [
+       "🗺️",
+       "Krążyła nad miastem od ok. <b>21:00</b> przez kilka godzin"
+      ],
+      [
+       "🏢",
+       "Zleceniodawca: <b>Veolia</b>, która grzeje warszawskie mieszkania"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "Po co to wszystko?",
+     "rows": [
+      [
+       "🔴",
+       "Kamera widzi, gdzie spod ziemi <b>ucieka ciepło</b>"
+      ],
+      [
+       "🗺️",
+       "Powstaje mapa podejrzanych miejsc na sieci"
+      ],
+      [
+       "☁️",
+       "Warunek: <b>bezchmurne niebo i mróz</b>"
+      ]
+     ],
+     "cta": "Wyślij to komuś, kto myślał, że to UFO",
+     "cta_small": "Kaloryfer też by chciał mieć taki skan (chyba)"
+    }
+   ]
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "pmi-polska",
+   "time": "12:00",
+   "pl": {
+    "tag": "GOSPODARKA",
+    "date": "02.12.2026",
+    "src": "Źródła: S&P Global, PAP/Parkiet, Bankier, CEO.com.pl",
+    "caption": "Polski przemysł pierwszy raz od dawna wyszedł nad kreskę 🏭📈\n\nWskaźnik PMI dla przemysłu (S&P Global) wyniósł w listopadzie 50,5 pkt wobec 50,0 pkt w październiku. To najwyższy odczyt od marca 2025 r. Rosły produkcja i nowe zamówienia, a zamówienia eksportowe najszybciej od lutego 2022 r. Słabiej z zatrudnieniem: firmy znów je ograniczyły. Rosną też koszty surowców i energii.\n\nPrzesuń 👉\n\nŹródła: S&P Global, PAP/Parkiet, Bankier, CEO.com.pl\nInformacja, nie porada inwestycyjna.\n\n#pmi #przemysl #gospodarka #polska #eksport",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "PRZEMYSŁ W POLSCE",
+      "title": "Przemysł nad kreską 50 pkt. Najwyżej od marca 2025",
+      "big": "50,5",
+      "big_label": "pkt, PMI dla przemysłu w listopadzie",
+      "down": false
+     },
+     {
+      "kind": "bars",
+      "title": "PMI dla przemysłu",
+      "a_label": "październik",
+      "a_value": "50,0",
+      "a": 50.0,
+      "b_label": "listopad",
+      "b_value": "50,5",
+      "b": 50.5,
+      "note": "Powyżej 50 pkt przemysł się rozwija, poniżej się kurczy."
+     },
+     {
+      "kind": "bullets",
+      "title": "Co pokazała ankieta",
+      "items": [
+       "Wzrosły <b>produkcja i nowe zamówienia</b>",
+       "Eksport: najszybszy wzrost zamówień od lutego 2022",
+       "Firmy znów <b>ograniczyły zatrudnienie</b>",
+       "Koszty surowców i energii rosną szybciej"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "PMI to ankieta wśród firm i wczesny sygnał dla gospodarki. Wynik nad 50 pkt sugeruje, że <b>fabryki wychodzą z dołka</b>."
+     }
+    ]
+   },
+   "en": {
+    "tag": "ECONOMY",
+    "date": "Dec 2, 2026",
+    "src": "Sources: S&P Global, PAP/Parkiet, Bankier, CEO.com.pl",
+    "caption": "Poland's factories are finally back above the line 🏭📈\n\nThe S&P Global manufacturing PMI for Poland rose to 50.5 in November from 50.0 in October, the highest reading since March 2025. Output and new orders grew, and export orders rose at the fastest pace since February 2022. Employment was weaker: firms cut jobs again. Raw material and energy costs are rising too.\n\nSwipe 👉\n\nSources: S&P Global, PAP/Parkiet, Bankier, CEO.com.pl\nInformation, not financial advice.\n\n#pmi #manufacturing #poland #economy #exports",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "POLAND MANUFACTURING",
+      "title": "Factories back above 50, highest since March 2025",
+      "big": "50.5",
+      "big_label": "manufacturing PMI in November",
+      "down": false
+     },
+     {
+      "kind": "bars",
+      "title": "Manufacturing PMI",
+      "a_label": "October",
+      "a_value": "50.0",
+      "a": 50.0,
+      "b_label": "November",
+      "b_value": "50.5",
+      "b": 50.5,
+      "note": "Above 50 means the sector is growing, below 50 means it is shrinking."
+     },
+     {
+      "kind": "bullets",
+      "title": "What the survey showed",
+      "items": [
+       "<b>Output and new orders</b> rose",
+       "Exports: fastest order growth since Feb 2022",
+       "Firms <b>cut jobs</b> again",
+       "Raw material and energy costs rising faster"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "The PMI is a business survey and an early signal for the economy. A reading above 50 suggests <b>factories are leaving the slump</b>."
+     }
+    ]
+   }
+  },
+  {
+   "type": "bangla_carousel",
+   "slug": "osmiornica-serca",
+   "time": "13:00",
+   "accent": "#FF4FA0",
+   "src": "Smithsonian / Shedd Aquarium",
+   "caption": "Ośmiornica ma trzy serca i niebieską krew 🐙💙\n\nDwa serca pompują krew przez skrzela, a trzecie rozprowadza ją po całym ciele. Krew jest niebieska, bo tlen przenosi w niej białko z miedzią, a nie z żelazem jak u nas. A gdy ośmiornica płynie, to „główne” serce przestaje bić, więc woli pełzać po dnie.\n\nWiedziałeś? 👇\n\nŹródła: Smithsonian Magazine, Shedd Aquarium\n\n#osmiornica #ciekawostki #zwierzeta #nauka #niewiemalebangla",
+   "slides": [
+    {
+     "kind": "cover",
+     "title": "Nie wiedziałeś, że ośmiornica ma 3 serca?",
+     "sub": "I to nie koniec dziwnych rzeczy",
+     "emoji": "🐙",
+     "big": "3 ❤️",
+     "tags": [
+      [
+       "💙",
+       "niebieska krew"
+      ],
+      [
+       "🦑",
+       "8 ramion"
+      ],
+      [
+       "🧠",
+       "mózg w ramionach"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "Po co jej 3 serca?",
+     "rows": [
+      [
+       "❤️",
+       "<b>Dwa</b> pompują krew przez skrzela"
+      ],
+      [
+       "❤️",
+       "<b>Trzecie</b> rozsyła ją po całym ciele"
+      ],
+      [
+       "💙",
+       "Krew jest niebieska, bo tlen niesie w niej <b>miedź</b>, nie żelazo"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "Bonus",
+     "rows": [
+      [
+       "🏊",
+       "Gdy płynie, główne serce <b>przestaje bić</b>, więc woli pełzać"
+      ],
+      [
+       "🧠",
+       "Ok. <b>2/3 neuronów</b> ma w ramionach, nie w głowie"
+      ]
+     ],
+     "cta": "Wyślij to komuś, kto ma serce tylko do kawy",
+     "cta_small": "Trzy serca, a i tak nie lubi poniedziałków (chyba)"
+    }
+   ]
+  },
+  {
+   "type": "mm_numbers",
+   "slug": "btc",
+   "time": "15:30",
+   "pl": {
+    "tag": "KRYPTO",
+    "date": "02.12.2026",
+    "kicker": "BITCOIN W LICZBACH",
+    "mood": "down",
+    "value": "≈60&#8239;000&nbsp;$",
+    "value_label": "stan na 1.12 wieczorem",
+    "rows": [
+     [
+      "listopad",
+      "≈ −22%",
+      "dn"
+     ],
+     [
+      "odpływ z ETF w listopadzie",
+      "6,2 mld $",
+      "dn"
+     ],
+     [
+      "to rekord miesięczny",
+      "od startu w 2024",
+      ""
+     ],
+     [
+      "Ethereum",
+      "≈1&#8239;650 $",
+      ""
+     ]
+    ],
+    "src": "Źródła: CoinDesk, The Block, CoinGecko",
+    "caption": "Bitcoin w liczbach 🪙\n\nWe wtorek 1.12 wieczorem bitcoin kosztował ok. 60 tys. $. W listopadzie stracił ok. 22%. Z amerykańskich funduszy ETF na bitcoina odpłynęło w listopadzie ok. 6,2 mld $, najwięcej w jednym miesiącu od ich startu w styczniu 2024 r. Ethereum: ok. 1650 $.\n\nJak myślisz, grudzień będzie lepszy? 👇\n\nŹródła: CoinDesk, The Block, CoinGecko\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #btc #etf #krypto #rynki"
+   },
+   "en": {
+    "tag": "CRYPTO",
+    "date": "Dec 2, 2026",
+    "kicker": "BITCOIN BY THE NUMBERS",
+    "mood": "down",
+    "value": "≈$60,000",
+    "value_label": "as of Dec 1, evening",
+    "rows": [
+     [
+      "November",
+      "≈ −22%",
+      "dn"
+     ],
+     [
+      "ETF outflows in November",
+      "$6.2B",
+      "dn"
+     ],
+     [
+      "a monthly record",
+      "since 2024 launch",
+      ""
+     ],
+     [
+      "Ethereum",
+      "≈$1,650",
+      ""
+     ]
+    ],
+    "src": "Sources: CoinDesk, The Block, CoinGecko",
+    "caption": "Bitcoin by the numbers 🪙\n\nOn Tuesday evening, Dec 1, bitcoin traded around $60K. It lost about 22% in November. US spot bitcoin ETFs saw about $6.2B in net outflows in November, the most in a single month since they launched in January 2024. Ethereum: about $1,650.\n\nDo you think December will be better? 👇\n\nSources: CoinDesk, The Block, CoinGecko\nInformation, not financial advice.\n\n#bitcoin #btc #etf #crypto #markets"
+   }
+  },
+  {
+   "type": "bangla_carousel",
+   "slug": "robot-kostka",
+   "time": "17:00",
+   "accent": "#FFD21F",
+   "src": "Guinness World Records / Mitsubishi Electric / Purdue",
+   "caption": "Robot ułożył kostkę Rubika w 0,081 sekundy 🤖🧊\n\nNowy rekord Guinnessa należy do zespołu Mitsubishi Electric z Nagoi (próba 26.11). Firma odzyskała w ten sposób tytuł, który zdobyła w 2024 r. czasem 0,305 s. W 2025 r. odebrali go studenci z Purdue University (0,103 s). Mrugnięcie oka trwa dłużej niż całe układanie.\n\nIle ty układasz kostkę? 👇\n\nŹródła: Guinness World Records, Mitsubishi Electric, Purdue University, NBC News\n\n#kostkarubika #robot #rekord #guinness #niewiemalebangla",
+   "slides": [
+    {
+     "kind": "cover",
+     "title": "Robot ułożył kostkę Rubika szybciej niż mrugniesz",
+     "sub": "Nowy rekord Guinnessa",
+     "hero": "0,081 s",
+     "hero_size": 210
+    },
+    {
+     "kind": "bars",
+     "title": "Wyścig robotów",
+     "sub": "czas ułożenia kostki",
+     "bars": [
+      [
+       "0,305 s",
+       "2024<br>Mitsubishi",
+       false
+      ],
+      [
+       "0,103 s",
+       "2025<br>Purdue",
+       false
+      ],
+      [
+       "0,081 s",
+       "2026<br>Mitsubishi",
+       true
+      ]
+     ],
+     "note": "Im mniejsza liczba, tym szybciej. Rekord padł 26.11 w Nagoi."
+    },
+    {
+     "kind": "rows",
+     "title": "A ty?",
+     "rows": [
+      [
+       "🧊",
+       "Rekord robota: <b>0,081 s</b>"
+      ],
+      [
+       "👀",
+       "Mrugnięcie oka trwa <b>dłużej</b>"
+      ],
+      [
+       "🏭",
+       "Robot powstał na sprzęcie do <b>automatyki fabrycznej</b>"
+      ]
+     ],
+     "cta": "Wyślij to komuś, kto od 2010 r. ma ułożoną jedną ściankę",
+     "cta_small": "My ułożyliśmy dwie. Kolory się zgadzały (chyba)"
+    }
+   ]
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "fed-podwyzka",
+   "time": "19:30",
+   "pl": {
+    "tag": "GOSPODARKA",
+    "date": "02.12.2026",
+    "src": "Źródła: CME FedWatch, Yahoo Finance, Chartinglens",
+    "caption": "Rynek jest prawie pewny, że Fed podniesie stopy 🇺🇸\n\nWedług narzędzia CME FedWatch pod koniec listopada szansa na podwyżkę stóp przez amerykański bank centralny wynosiła ok. 99%. Dziś przedział stóp to 3,75–4,00%, a rynek wycenia ruch o 0,25 pp, do 4,00–4,25%. Powód: inflacja w USA wciąż jest wyraźnie powyżej celu 2%. Decyzja w środę 9.12 o 20:00 czasu polskiego.\n\nPrzesuń 👉\n\nŹródła: CME FedWatch, Yahoo Finance, Chartinglens\nInformacja, nie porada inwestycyjna.\n\n#fed #stopyprocentowe #inflacja #usa #rynki",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "FED",
+      "title": "Rynek prawie pewny: Fed podniesie stopy 9.12",
+      "big": "≈99%",
+      "big_label": "szansa na podwyżkę wg CME FedWatch (koniec listopada)",
+      "down": false
+     },
+     {
+      "kind": "bars",
+      "title": "Stopy w USA (górna granica)",
+      "a_label": "teraz",
+      "a_value": "4,00%",
+      "a": 4.0,
+      "b_label": "po podwyżce",
+      "b_value": "4,25%",
+      "b": 4.25,
+      "note": "Rynek wycenia podwyżkę o 0,25 pp, do przedziału 4,00–4,25%."
+     },
+     {
+      "kind": "bullets",
+      "title": "Skąd ten ruch",
+      "items": [
+       "Inflacja w USA wciąż <b>wyraźnie powyżej celu 2%</b>",
+       "Gospodarka i wydatki konsumentów trzymają się mocno",
+       "Decyzja: <b>śr 9.12, 20:00</b> czasu polskiego"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Wyższe stopy w USA zwykle <b>umacniają dolara</b> i ciążą akcjom oraz krypto, także poza Ameryką."
+     }
+    ]
+   },
+   "en": {
+    "tag": "ECONOMY",
+    "date": "Dec 2, 2026",
+    "src": "Sources: CME FedWatch, Yahoo Finance, Chartinglens",
+    "caption": "Markets are almost certain the Fed will hike 🇺🇸\n\nAccording to CME FedWatch, at the end of November the odds of a rate hike by the US central bank were about 99%. The target range is 3.75–4.00% today, and markets price a 0.25-point move to 4.00–4.25%. The reason: US inflation is still well above the 2% target. The decision comes on Wednesday, Dec 9, at 2 p.m. ET.\n\nSwipe 👉\n\nSources: CME FedWatch, Yahoo Finance, Chartinglens\nInformation, not financial advice.\n\n#fed #interestrates #inflation #usa #markets",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "FED",
+      "title": "Markets almost sure the Fed hikes on Dec 9",
+      "big": "≈99%",
+      "big_label": "odds of a hike per CME FedWatch (late November)",
+      "down": false
+     },
+     {
+      "kind": "bars",
+      "title": "US rates (upper bound)",
+      "a_label": "now",
+      "a_value": "4.00%",
+      "a": 4.0,
+      "b_label": "after hike",
+      "b_value": "4.25%",
+      "b": 4.25,
+      "note": "Markets price a 0.25-point hike to a 4.00–4.25% range."
+     },
+     {
+      "kind": "bullets",
+      "title": "Why the move",
+      "items": [
+       "US inflation still <b>well above the 2% target</b>",
+       "The economy and consumer spending remain strong",
+       "Decision: <b>Wed, Dec 9, 2 p.m. ET</b>"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "Higher US rates usually <b>strengthen the dollar</b> and weigh on stocks and crypto, including outside America."
+     }
+    ]
+   }
+  },
+  {
+   "type": "bangla_carousel",
+   "slug": "suv-1003-km",
+   "time": "20:30",
+   "accent": "#7CFF4F",
+   "src": "Guinness World Records / Lucid / The EV Report",
+   "caption": "1003 km na jednym ładowaniu 🔋🚙\n\nElektryczny SUV Lucid Gravity przejechał we Francji 1002,98 km bez ładowania (21–23.11). Trasa: z Dienne w Masywie Centralnym do Beauvoir-sur-Mer pod Nantes. Guinness uznał to za najdłuższą trasę elektrycznego SUV-a na jednym ładowaniu. Poprzedni rekord: 935,44 km.\n\nIle ty przejeżdżasz na jednym baku? 👇\n\nŹródła: Guinness World Records (via Lucid), The EV Report\n\n#elektryk #rekord #samochody #guinness #niewiemalebangla",
+   "slides": [
+    {
+     "kind": "cover",
+     "title": "Elektryk przejechał 1003 km bez ładowania",
+     "sub": "Rekord Guinnessa dla elektrycznego SUV-a",
+     "hero": "1003 km",
+     "hero_size": 190
+    },
+    {
+     "kind": "bars",
+     "title": "Rekord vs poprzedni",
+     "sub": "km na jednym ładowaniu",
+     "bars": [
+      [
+       "935 km",
+       "poprzedni<br>rekord",
+       false
+      ],
+      [
+       "1003 km",
+       "nowy<br>rekord",
+       true
+      ]
+     ],
+     "note": "Ok. 68 km więcej niż poprzedni rekord."
+    },
+    {
+     "kind": "rows",
+     "title": "Jak to wyglądało?",
+     "rows": [
+      [
+       "🇫🇷",
+       "Francja, <b>21–23 listopada</b>"
+      ],
+      [
+       "⛰️",
+       "Z Masywu Centralnego aż pod <b>Nantes</b>"
+      ],
+      [
+       "🏁",
+       "Meta: <b>Beauvoir-sur-Mer</b>, bez ani jednego ładowania"
+      ]
+     ],
+     "cta": "Wyślij to komuś, kto tankuje za 50 zł",
+     "cta_small": "Nasz telefon nie wytrzymuje jednego dnia (chyba)"
+    }
+   ]
+  },
+  {
+   "type": "bangla_photo",
+   "slug": "hasla-2026",
+   "accent": "#FF8A3D",
+   "title": "Najpopularniejsze hasło w Polsce?",
+   "sub": "Ranking NordPass 2026. Masz któreś?",
+   "src": "NordPass / RMF24 / Interia",
+   "caption": "Najpopularniejsze hasło w Polsce w 2026 r. to… „1asdasd1” 🔐😬\n\nTak wynika z rankingu NordPass, który przeanalizował wycieki danych z okresu wrzesień 2025 – wrzesień 2026. W polskiej czołówce są też „admin”, „Kaliber44”, „123456” i „zaq12wsx”. Na świecie wygrywa „123456”. Eksperci radzą hasła z co najmniej 15 znaków.\n\nPrzyznaj się, masz któreś? 👇\n\nŹródła: NordPass, RMF24, Interia GeekWeek\n\n#hasla #cyberbezpieczenstwo #internet #polska #niewiemalebangla",
+   "photo_hint": "bez twarzy: klawiatura laptopa z bliska w ciemnym pokoju albo karteczka samoprzylepna przyklejona do monitora (bez czytelnego tekstu)"
+  }
+ ]
+}
