@@ -56,14 +56,7 @@
     "glos": "„Oscar – Energetic, Direct”, Eleven v4",
     "sloty_odcinka": "sobota lub wtorek 18:00",
     "sloty_shortsow": "19:00",
-    "oczekuje": {
-      "odc": 3,
-      "fragmenty": 33,
-      "tytul": "Australia wypowiedziała wojnę ptakom. I przegrała.",
-      "scenariusz": "yt/bangla/odc3/scenariusz.md",
-      "lektor": "yt/bangla/odc3/lektor.txt",
-      "od": "2026-11-30"
-    },
+    "oczekuje": null,
     "odcinki": [
       {
         "odc": 1,
@@ -90,6 +83,22 @@
           "2026-11-30 19:00",
           "2026-12-01 19:00"
         ]
+      },
+      {
+        "odc": 3,
+        "tytul": "Australia wypowiedziała wojnę ptakom. I przegrała.",
+        "publikacja": "2026-12-05 18:00 (automat, Metricool)",
+        "odcinek_metricool": 450712246,
+        "shortsy_metricool": [
+          450712671,
+          450712696,
+          450712718
+        ],
+        "shortsy_daty": [
+          "2026-12-06 19:00",
+          "2026-12-07 19:00",
+          "2026-12-08 19:00"
+        ]
       }
     ]
   },
@@ -111,6 +120,12 @@
       "kanal": "ukryta-lekcja",
       "odc": 3,
       "data": "2026-12-01"
+    },
+    {
+      "plik": "ElevenLabs_2026-11-30T20_32_53_Oscar - Energetic & Direct_pvc_s49_sim100_v4.mp3",
+      "kanal": "bangla",
+      "odc": 3,
+      "data": "2026-12-02"
     }
   ]
 }

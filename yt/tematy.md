@@ -22,7 +22,7 @@ Automat bierze tematy po kolei, od góry. Krzysiu może skreślić temat (usuną
 
 - [zrobione odc1] niedźwiedź Wojtek
 - [zrobione odc2] Victor Lustig, facet, który sprzedał Wieżę Eiffla
-- [w toku odc3] armia, która wypowiedziała wojnę ptakom i przegrała — Emu War, Australia 1932 (Britannica, National Geographic)
+- [zrobione odc3] armia, która wypowiedziała wojnę ptakom i przegrała — Emu War, Australia 1932 (Britannica, National Geographic)
 - wojna, w której zginęła tylko świnia — Pig War, wyspa San Juan 1859
 - jak ukradziono Mona Lisę i dlaczego dzięki temu stała się sławna — Vincenzo Peruggia, 1911
 - kogut, który żył półtora roku bez głowy — Mike, Kolorado 1945
