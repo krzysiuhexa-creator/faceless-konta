@@ -1,0 +1,5 @@
+{
+ "note": "Ukryta Lekcja 3.12 pominięta drugi raz: Canva create-design (2 próby: 1x internal_error, 1x szablon 'Journeys' z obcymi twarzami, napisami i w poziomie zamiast zdjęć). Teksty jak w posts/2026-12-01/ukryta-niewykorzystane.json. Wygenerowane zdjęcia (generate-image, OK) są w Canvie i można ich użyć ponownie.",
+ "canva_media": {"kubki": "MAHco7AQrOs", "pusty-pokoj": "MAHcoyL8ews", "sciana": "MAHcpJ0VvNA", "okno": "MAHcpKrjgIM", "przycisk": "MAHcpFcKl8s", "buty": "MAHcpGPTps4", "mnisi": "MAHcpISEs6c", "przeniesienie": "MAHcpMk4pps", "swiatynia": "MAHcpA6cDSA"},
+ "teksty": "posts/2026-12-01/ukryta-niewykorzystane.json"
+}
