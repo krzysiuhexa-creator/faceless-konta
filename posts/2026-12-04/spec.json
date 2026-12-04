@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-04",
+ "posts": [
+  {"type": "mm_carousel", "slug": "btc-nsa", "time": "08:30",
+   "pl": {"tag": "KRYPTO", "date": "04.12.2026", "mood": "down", "src": "Źródła: Fortune, Boston Report, Admirals, Motley Fool, Eurasia Business News",
+    "caption": "Bitcoin w czwartek w dół o ok. 11% 📉🔐\n\nW środę 2.12 amerykańska NSA razem z agencją CISA wezwała do szybszego przejścia na szyfrowanie odporne na komputery kwantowe. Powód: firmy AI zgłosiły rządowi odkrycia, które dotyczą części używanej dziś kryptografii. Agencje dodały, że to nie jest natychmiastowe ani powszechne zagrożenie.\n\nRynek krypto i tak się przestraszył. Bitcoin spadł w czwartek o ok. 11% do ok. 53 tys. $, a chwilami kosztował ok. 51 tys. $, najmniej od sierpnia 2024 r. Wartość całego rynku krypto spadła poniżej 2 bln $. Na razie nikt nie pokazał skutecznego ataku na zabezpieczenia bitcoina.\n\nPrzesuń 👉\n\nŹródła: Fortune, Boston Report, Admirals, Motley Fool, Eurasia Business News, Digital Today\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #krypto #btc #cyberbezpieczenstwo #rynki",
+    "slides": [
+     {"kind": "cover", "kicker": "KRYPTO, CZWARTEK 3.12", "title": "Bitcoin w dół o ok. 11% po ostrzeżeniu NSA", "big": "−11%", "big_label": "w czwartek, chwilami najniżej od sierpnia 2024", "down": true},
+     {"kind": "bullets", "title": "Co się stało", "items": ["NSA: przyspieszyć przejście na szyfrowanie <b>postkwantowe</b>", "Powód: firmy AI zgłosiły odkrycia o dzisiejszym szyfrowaniu", "Agencje: to <b>nie jest</b> natychmiastowe zagrożenie"]},
+     {"kind": "bullets", "title": "Reakcja rynku", "items": ["Bitcoin: ok. <b>53&nbsp;tys.&nbsp;$</b>, chwilami ok. 51&nbsp;tys.&nbsp;$", "Cały rynek krypto poniżej <b>2&nbsp;bln&nbsp;$</b>", "Strategy ok. −15%, Coinbase ok. −10%"]},
+     {"kind": "why", "title": "Dlaczego to ważne", "text": "Bitcoin stoi na kryptografii. Nikt nie pokazał ataku na jego zabezpieczenia, ale <b>sam strach</b> wystarczył, żeby inwestorzy sprzedawali."}
+    ]},
+   "en": {"tag": "CRYPTO", "date": "Dec 4, 2026", "mood": "down", "src": "Sources: Fortune, Boston Report, Admirals, Motley Fool, Eurasia Business News",
+    "caption": "Bitcoin falls about 11% on Thursday 📉🔐\n\nOn Wednesday, Dec 2, the NSA, together with CISA, urged a faster move to quantum-resistant encryption. The reason: AI companies told the government about findings that affect some cryptography in use today. The agencies added that this is not an immediate or widespread threat.\n\nCrypto markets panicked anyway. Bitcoin fell about 11% on Thursday to around $53K and briefly traded near $51K, its lowest since August 2024. The total crypto market value dropped below $2T. So far, no one has shown a working attack on bitcoin's security.\n\nSwipe 👉\n\nSources: Fortune, Boston Report, Admirals, Motley Fool, Eurasia Business News, Digital Today\nInformation, not financial advice.\n\n#bitcoin #crypto #btc #cybersecurity #markets",
+    "slides": [
+     {"kind": "cover", "kicker": "CRYPTO, THURSDAY DEC 3", "title": "Bitcoin drops about 11% after NSA warning", "big": "−11%", "big_label": "on Thursday, briefly lowest since August 2024", "down": true},
+     {"kind": "bullets", "title": "What happened", "items": ["NSA: speed up the move to <b>post-quantum</b> encryption", "Why: AI firms reported findings on today's encryption", "Agencies: <b>not</b> an immediate threat"]},
+     {"kind": "bullets", "title": "Market reaction", "items": ["Bitcoin: about <b>$53K</b>, briefly near $51K", "Total crypto market below <b>$2T</b>", "Strategy about −15%, Coinbase about −10%"]},
+     {"kind": "why", "title": "Why it matters", "text": "Bitcoin runs on cryptography. No one has shown an attack on its security, but <b>fear alone</b> was enough to trigger selling."}
+    ]}},
+
+  {"type": "bangla_carousel", "slug": "europa-clipper", "time": "09:30", "accent": "#3EE6C1", "src": "NASA / Sky at Night / CASRAI / SciQuest",
+   "caption": "Sonda NASA przeleciała w czwartek obok Ziemi 🛰️🌍\n\nTo Europa Clipper, która leci do Jowisza. Według NASA najbliżej była ok. 21:14 naszego czasu, ok. 3100–3500 km nad Atlantykiem, na zachód od Afryki. Ziemia działa tu jak proca: grawitacja zmienia tor sondy i pomaga jej dolecieć dalej. Na miejscu ma być w kwietniu 2030 r. i zbadać księżyc Europa, pod którego lodem jest ocean.\n\nPolecisz z nią? 👇\n\nŹródła: NASA (za: Sky at Night Magazine), CASRAI, SciQuest\n\n#kosmos #nasa #jowisz #nauka #niewiemalebangla",
+   "slides": [
+    {"kind": "cover", "title": "Sonda NASA śmignęła obok Ziemi", "sub": "Europa Clipper leci do Jowisza", "emoji": "🛰️", "big": "≈3300 km",
+     "tags": [["🌍", "nad Atlantykiem"], ["🪐", "cel: Jowisz"], ["🧊", "księżyc Europa"]]},
+    {"kind": "rows", "title": "Co to za sonda?", "rows": [["🚀", "Start: <b>14.10.2024</b>, rakieta Falcon Heavy"], ["🔴", "Marzec 2025: przelot <b>884 km</b> nad Marsem"], ["🌍", "Czwartek 3.12: ok. <b>3100–3500 km</b> nad Ziemią"]]},
+    {"kind": "rows", "title": "Po co to wszystko?", "rows": [["🪃", "Grawitacja Ziemi działa jak <b>proca</b>"], ["📅", "U Jowisza: <b>kwiecień 2030</b>"], ["🌊", "Cel: ocean pod lodem księżyca Europa"]],
+     "cta": "Wyślij to komuś, kto też potrzebuje kopa", "cta_small": "Jowisz, czekaj na nas (chyba)"}
+   ]},
+
+  {"type": "mm_carousel", "slug": "cyber-rajd", "time": "12:00",
+   "pl": {"tag": "GIEŁDA", "date": "04.12.2026", "src": "Źródła: Motley Fool, Yahoo Finance, Unbiased Headlines, N Globe",
+    "caption": "Spółki od cyberbezpieczeństwa w górę o 13–14% w jeden dzień 🔐📈\n\nPo środowym ostrzeżeniu NSA o szyfrowaniu inwestorzy w czwartek 3.12 rzucili się na akcje firm od ochrony danych. Zscaler zyskał 14,3%, Palo Alto Networks 14,2%, CrowdStrike 13,5%, a Cloudflare 13,2%. Cloudflare przyspieszył już własne przejście na nowe szyfrowanie do 2027 r.\n\nCały rynek stał prawie w miejscu: Nasdaq +0,34%, S&P 500 +0,06%, a Dow Jones −0,20%. Tym samym skończyła się seria 7 wzrostowych sesji Dow.\n\nPrzesuń 👉\n\nŹródła: Motley Fool, Yahoo Finance, Unbiased Headlines, N Globe, NBC Palm Springs\nInformacja, nie porada inwestycyjna.\n\n#gielda #cyberbezpieczenstwo #wallstreet #nasdaq #rynki",
+    "slides": [
+     {"kind": "cover", "kicker": "WALL STREET, CZWARTEK 3.12", "title": "Cyberbezpieczeństwo w górę po ostrzeżeniu NSA", "big": "+14%", "big_label": "Palo Alto Networks i Zscaler w jeden dzień", "down": false},
+     {"kind": "bullets", "title": "Liderzy sesji", "items": ["Zscaler: <b>+14,3%</b>", "Palo Alto Networks: <b>+14,2%</b>", "CrowdStrike: +13,5%", "Cloudflare: +13,2%"]},
+     {"kind": "bullets", "title": "Indeksy", "items": ["Nasdaq: <b>+0,34%</b>, 24&nbsp;773 pkt", "S&P 500: +0,06%, 7&nbsp;406 pkt", "Dow Jones: −0,20%, koniec serii 7 wzrostów"]},
+     {"kind": "why", "title": "Dlaczego to ważne", "text": "Inwestorzy liczą, że firmy i urzędy szybciej wydadzą pieniądze na <b>nowe szyfrowanie</b>. Cloudflare już przyspieszył swój plan do 2027 r."}
+    ]},
+   "en": {"tag": "STOCKS", "date": "Dec 4, 2026", "src": "Sources: Motley Fool, Yahoo Finance, Unbiased Headlines, N Globe",
+    "caption": "Cybersecurity stocks jump 13–14% in a single day 🔐📈\n\nAfter Wednesday's NSA encryption warning, investors piled into data-security stocks on Thursday, Dec 3. Zscaler gained 14.3%, Palo Alto Networks 14.2%, CrowdStrike 13.5% and Cloudflare 13.2%. Cloudflare has already moved its own switch to new encryption up to 2027.\n\nThe broader market barely moved: Nasdaq +0.34%, S&P 500 +0.06%, Dow −0.20%, ending the Dow's 7-session winning streak.\n\nSwipe 👉\n\nSources: Motley Fool, Yahoo Finance, Unbiased Headlines, N Globe, NBC Palm Springs\nInformation, not financial advice.\n\n#stocks #cybersecurity #wallstreet #nasdaq #markets",
+    "slides": [
+     {"kind": "cover", "kicker": "WALL STREET, THURSDAY DEC 3", "title": "Cybersecurity stocks surge after NSA warning", "big": "+14%", "big_label": "Palo Alto Networks and Zscaler in one day", "down": false},
+     {"kind": "bullets", "title": "Top gainers", "items": ["Zscaler: <b>+14.3%</b>", "Palo Alto Networks: <b>+14.2%</b>", "CrowdStrike: +13.5%", "Cloudflare: +13.2%"]},
+     {"kind": "bullets", "title": "Indexes", "items": ["Nasdaq: <b>+0.34%</b>, 24,773", "S&P 500: +0.06%, 7,406", "Dow: −0.20%, 7-session streak ends"]},
+     {"kind": "why", "title": "Why it matters", "text": "Investors expect companies and governments to spend faster on <b>new encryption</b>. Cloudflare has already moved its plan up to 2027."}
+    ]}},
+
+  {"type": "bangla_carousel", "slug": "lotniskowiec-z-lodu", "time": "13:00", "accent": "#FFD21F", "src": "Wikipedia / 99% Invisible / National Interest",
+   "caption": "Nie wiedziałeś, że Brytyjczycy chcieli zbudować lotniskowiec z lodu? 🧊🚢\n\nW czasie II wojny światowej wynalazca Geoffrey Pyke wymyślił materiał z lodu i miazgi drzewnej, nazwany od jego nazwiska pykrete. Był mocniejszy od zwykłego lodu i wolniej się topił. Na jeziorze Patricia w Kanadzie zbudowano prototyp: ok. 1000 ton, ok. 18 × 9 m, chłodzony silnikiem o mocy 1 konia mechanicznego. Roztapiał się przez trzy lata.\n\nPełnego statku nie zbudowano. Był za drogi i potrzebował za dużo stali. Resztki prototypu do dziś leżą na dnie jeziora.\n\nWyślij to komuś, kto nie wierzy w pływający lód 👇\n\nŹródła: Wikipedia (Project Habakkuk), 99% Invisible, The National Interest\n\n#ciekawostki #historia #iiwojnaswiatowa #nauka #niewiemalebangla",
+   "slides": [
+    {"kind": "cover", "title": "Lotniskowiec z lodu? Brytyjczycy próbowali", "sub": "Serio. W czasie II wojny światowej", "emoji": "🧊", "big": "1000 t",
+     "tags": [["🪵", "lód + miazga drzewna"], ["🚢", "lotniskowiec"], ["🇨🇦", "prototyp w Kanadzie"]]},
+    {"kind": "rows", "title": "Skąd ten pomysł?", "rows": [["💡", "Wymyślił go wynalazca <b>Geoffrey Pyke</b>"], ["🧪", "Materiał: lód z miazgą drzewną, nazwany <b>pykrete</b>"], ["💪", "Mocniejszy od lodu i wolniej się topi"]]},
+    {"kind": "rows", "title": "Prototyp", "rows": [["🏞️", "Jezioro Patricia w Kanadzie"], ["⚖️", "Ok. <b>1000 ton</b>, ok. 18 × 9 m"], ["❄️", "Chłodził go silnik o mocy <b>1 KM</b>"], ["🌞", "Roztapiał się przez <b>trzy lata</b>"]]},
+    {"kind": "rows", "title": "I co z tego wyszło?", "rows": [["💸", "Nic: był za drogi i potrzebował dużo stali"], ["🤿", "Resztki prototypu leżą na dnie jeziora"]],
+     "cta": "Wyślij to komuś, kto nie wierzy w pływający lód", "cta_small": "Kostka lodu w drinku to mini lotniskowiec (chyba)"}
+   ]},
+
+  {"type": "mm_numbers", "slug": "zloto", "time": "15:30",
+   "pl": {"tag": "SUROWCE", "date": "04.12.2026", "kicker": "ZŁOTO W LICZBACH", "value": "≈3&#8239;730&nbsp;$", "value_label": "za uncję, czwartek 3.12",
+     "rows": [["vs środa", "≈ +2%", "upc"], ["srebro", "≈45,8 $ (+3%)", "upc"], ["bitcoin tego dnia", "≈ −11%", "dn"]],
+     "src": "Źródła: Kitco (za: Eurasia Business News), Misryoum, Upstox",
+     "caption": "Złoto w liczbach 🥇\n\nW czwartek 3.12 uncja złota kosztowała ok. 3730 $, ok. 2% więcej niż w środę. Srebro podrożało o ok. 3%, do ok. 45,8 $. Tego samego dnia bitcoin stracił ok. 11%.\n\nZłoto czy bitcoin? 👇\n\nŹródła: Kitco (za: Eurasia Business News), Misryoum, Upstox\nInformacja, nie porada inwestycyjna.\n\n#zloto #srebro #surowce #bitcoin #rynki"},
+   "en": {"tag": "COMMODITIES", "date": "Dec 4, 2026", "kicker": "GOLD BY THE NUMBERS", "value": "≈$3,730", "value_label": "per ounce, Thursday Dec 3",
+     "rows": [["vs Wednesday", "≈ +2%", "upc"], ["silver", "≈$45.8 (+3%)", "upc"], ["bitcoin that day", "≈ −11%", "dn"]],
+     "src": "Sources: Kitco (via Eurasia Business News), Misryoum, Upstox",
+     "caption": "Gold by the numbers 🥇\n\nOn Thursday, Dec 3, gold traded around $3,730 an ounce, up about 2% from Wednesday. Silver rose about 3% to roughly $45.8. The same day, bitcoin lost about 11%.\n\nGold or bitcoin? 👇\n\nSources: Kitco (via Eurasia Business News), Misryoum, Upstox\nInformation, not financial advice.\n\n#gold #silver #commodities #bitcoin #markets"}},
+
+  {"type": "bangla_carousel", "slug": "ksiezycowe-ziemniaki", "time": "17:00", "accent": "#7CFF4F", "src": "Oregon State University / ScienceDaily / Popular Science",
+   "caption": "Ziemniaki z księżycowej gleby? Wyrosły 🥔🌙\n\nNaukowcy z Oregon State University posadzili ziemniaki w gruncie, który naśladuje glebę z Księżyca. Bez dodatków rośliny prawie nie rosły. Ale gdy 30% podłoża stanowił kompost zrobiony przez dżdżownice, ziemniaki rosły jak w zwykłej ziemi i zachowały wartości odżywcze. Badanie wsparła NASA.\n\nUwaga: to był sztuczny grunt, nie prawdziwy z Księżyca. Ale kierunek jest 🚀\n\nWyślij to komuś, kto chce kiedyś zjeść frytki na Księżycu 👇\n\nŹródła: Oregon State University, ScienceDaily, Popular Science\n\n#kosmos #nauka #ksiezyc #ziemniaki #niewiemalebangla",
+   "slides": [
+    {"kind": "cover", "title": "Ziemniaki z księżycowej gleby? Rosną!", "sub": "Na razie w gruncie, który udaje Księżyc", "emoji": "🥔", "big": "30%",
+     "tags": [["🌙", "sztuczny grunt"], ["🪱", "kompost od dżdżownic"], ["🚀", "wsparcie NASA"]]},
+    {"kind": "rows", "title": "Co zrobili naukowcy?", "rows": [["🎓", "Badacze z <b>Oregon State University</b>"], ["🌑", "Grunt naśladujący glebę z Księżyca"], ["🪱", "Do tego kompost zrobiony przez <b>dżdżownice</b>"]]},
+    {"kind": "rows", "title": "Wynik", "rows": [["😵", "Bez dodatków rośliny prawie nie rosły"], ["🌱", "Przy <b>30% kompostu</b>: jak w zwykłej ziemi"], ["🥔", "Bulwy zachowały wartości odżywcze"]],
+     "cta": "Wyślij to komuś, kto chce frytki na Księżycu", "cta_small": "Placki ziemniaczane w kosmosie? Kiedyś (chyba)"}
+   ]},
+
+  {"type": "mm_carousel", "slug": "lpp-wyniki", "time": "19:30",
+   "pl": {"tag": "BIZNES", "date": "04.12.2026", "src": "Źródła: LPP (za: ISBnews/Investing.com), Stockwatch, Omnichannel News",
+    "caption": "LPP z rekordowym kwartałem 🛍️📈\n\nWłaściciel marek Sinsay, Reserved, House, Cropp i Mohito podał wyniki za sierpień–październik. Przychody wzrosły o 21% do 7,42 mld zł, a zysk netto wyniósł 1,2 mld zł. Rok wcześniej wynik obciążał jednorazowy odpis, bez niego zysk wzrósł o ok. 50%. Sprzedaż w internecie pierwszy raz przekroczyła 2 mld zł w kwartale.\n\nOd 1.11 do 1.12 sprzedaż rosła o 24% rok do roku. Spółka podniosła cel na ten rok do ok. 27 mld zł przychodów.\n\nPrzesuń 👉\n\nŹródła: LPP (za: ISBnews/Investing.com), Stockwatch, Omnichannel News\nInformacja, nie porada inwestycyjna.\n\n#lpp #gpw #wyniki #handel #biznes",
+    "slides": [
+     {"kind": "cover", "kicker": "LPP, SIERPIEŃ–PAŹDZIERNIK", "title": "Rekordowy kwartał właściciela Sinsay", "big": "1,2&nbsp;mld", "big_label": "zł zysku netto w kwartale", "down": false},
+     {"kind": "bars", "title": "Przychody w kwartale", "a_label": "rok temu", "a_value": "6,14 mld zł", "a": 6.14, "b_label": "teraz", "b_value": "7,42 mld zł", "b": 7.42, "note": "Wzrost o 21% rok do roku."},
+     {"kind": "bullets", "title": "Co ciągnęło wyniki", "items": ["Online pierwszy raz <b>ponad 2&nbsp;mld&nbsp;zł</b>", "Marża brutto <b>61,3%</b> (rok temu 57,6%)", "135 nowych sklepów, razem 4&nbsp;093"]},
+     {"kind": "bullets", "title": "Co dalej", "items": ["1.11–1.12: sprzedaż <b>+24%</b> r/r", "Cel na ten rok: ok. <b>27&nbsp;mld&nbsp;zł</b> przychodów", "Wstępnie na 2027: 31–31,5 mld zł"]}
+    ]},
+   "en": {"tag": "BUSINESS", "date": "Dec 4, 2026", "src": "Sources: LPP (via ISBnews/Investing.com), Stockwatch, Omnichannel News",
+    "caption": "Polish fashion giant LPP posts a record quarter 🛍️📈\n\nThe owner of Sinsay, Reserved, House, Cropp and Mohito reported results for August–October. Revenue rose 21% to PLN 7.42B, and net profit reached PLN 1.2B. A year ago, results were hit by a one-off write-down; excluding it, profit grew about 50%. Online sales topped PLN 2B in a quarter for the first time.\n\nFrom Nov 1 to Dec 1, sales grew 24% year over year. The company raised its full-year target to about PLN 27B in revenue.\n\nSwipe 👉\n\nSources: LPP (via ISBnews/Investing.com), Stockwatch, Omnichannel News\nInformation, not financial advice.\n\n#lpp #poland #earnings #retail #business",
+    "slides": [
+     {"kind": "cover", "kicker": "LPP, AUG–OCT", "title": "Record quarter for Sinsay's owner", "big": "PLN&nbsp;1.2B", "big_label": "net profit in the quarter", "down": false},
+     {"kind": "bars", "title": "Quarterly revenue", "a_label": "a year ago", "a_value": "PLN 6.14B", "a": 6.14, "b_label": "now", "b_value": "PLN 7.42B", "b": 7.42, "note": "Up 21% year over year."},
+     {"kind": "bullets", "title": "What drove it", "items": ["Online above <b>PLN 2B</b> for the first time", "Gross margin <b>61.3%</b> (57.6% a year ago)", "135 new stores, 4,093 in total"]},
+     {"kind": "bullets", "title": "What's next", "items": ["Nov 1–Dec 1: sales <b>+24%</b> y/y", "Full-year target: about <b>PLN 27B</b> revenue", "Preliminary 2027: PLN 31–31.5B"]}
+    ]}},
+
+  {"type": "bangla_carousel", "slug": "kot-burmistrz", "time": "20:30", "accent": "#FF8A3D", "src": "CBS News / Smithsonian Magazine / ADN",
+   "caption": "Kot był honorowym burmistrzem miasteczka przez 19 lat 🐈🎩\n\nTalkeetna na Alasce ma ok. 900 mieszkańców i nie ma prawdziwego burmistrza. Według lokalnej legendy w 1998 r. mieszkańcom nie podobali się kandydaci, więc dopisali na kartach rudego kota Stubbsa. Został honorowym burmistrzem i „urzędował” w miejscowym sklepie Nagley's, a turyści przyjeżdżali, żeby go zobaczyć. Żył 20 lat, do 2017 r.\n\nTwój kot też ma ambicje? 👇\n\nŹródła: CBS News, Smithsonian Magazine, Anchorage Daily News\n\n#kot #koty #alaska #ciekawostki #niewiemalebangla",
+   "slides": [
+    {"kind": "cover", "title": "Kot był burmistrzem przez 19 lat", "sub": "Honorowym, ale zawsze coś", "emoji": "🐈", "big": "19 lat",
+     "tags": [["🏔️", "Talkeetna, Alaska"], ["🗳️", "od 1998 r."], ["🏪", "biuro w sklepie"]]},
+    {"kind": "rows", "title": "Jak to się stało?", "rows": [["🏔️", "Talkeetna ma ok. <b>900</b> mieszkańców"], ["🙅", "I <b>nie ma</b> prawdziwego burmistrza"], ["🗳️", "Legenda: w 1998 r. ludzie dopisali kota na kartach"]]},
+    {"kind": "rows", "title": "Kadencja", "rows": [["🏪", "„Urzędował” w sklepie <b>Nagley's</b>"], ["📸", "Przyjeżdżali do niego turyści"], ["🎂", "Żył <b>20 lat</b>, do 2017 r."]],
+     "cta": "Wyślij to komuś, kto zagłosowałby na kota", "cta_small": "Twój kot też ma ambicje (chyba ma)"}
+   ]},
+
+  {"type": "bangla_photo", "slug": "opalka-rekord", "accent": "#FF4FA0", "title": "Ponad 28 mln zł za obrazy Opałki", "sub": "Rekord polskiego rynku sztuki?", "src": "Mój Powiat / RMF24 / DESA Unicum",
+   "caption": "Ponad 28 mln zł za dzieło Romana Opałki 🖼️💸\n\nW czwartek wieczorem w DESA Unicum sprzedano „Oktogon”: siedem obrazów z jego słynnego cyklu, w którym malował kolejne liczby, od 1 w górę. Według doniesień to rekord ceny na polskim rynku sztuki. Estymacja wynosiła ok. 24–39 mln zł.\n\nDałbyś tyle za liczby? 👇\n\nŹródła: Mój Powiat, RMF24, DESA Unicum\n\n#sztuka #opalka #aukcja #rekord #niewiemalebangla",
+   "photo_hint": "bez twarzy i bez cudzych obrazów: dłoń z pędzlem i białą farbą na ciemnym tle albo pusta sala aukcyjna z rzędami krzeseł i podniesioną tabliczką licytacyjną (bez czytelnych napisów)"}
+ ]
+}
