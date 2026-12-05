@@ -1,0 +1,863 @@
+{
+ "date": "2026-12-05",
+ "posts": [
+  {
+   "type": "ukryta_carousel",
+   "slug": "bliskosc-czy-racja",
+   "time": "08:00",
+   "genre": "karta",
+   "name": "UKRYTA LEKCJA",
+   "accent": "#F5C542",
+   "music": [
+    "Ólafur Arnalds – Saman",
+    "Ludovico Einaudi – Una Mattina"
+   ],
+   "caption": "Nie musisz wygrać każdej rozmowy.\n\nW kłótni łatwo zapomnieć, o co tak naprawdę chodzi. Liczy się już tylko to, kto ma rację, a druga osoba z bliskiej staje się przeciwnikiem.\n\nTymczasem po wielu sporach nikt nie pamięta argumentów. Pamięta się za to, jak się wtedy czuliśmy. Czasem lepiej odpuścić rację i zachować to, co ważniejsze.\n\nZapisz na następną kłótnię o drobiazg.\n\n#ukrytalekcja #psychologia #relacje #rozwojosobisty #komunikacja",
+   "slides": [
+    {
+     "img": "ukryta/img/kubki.jpg",
+     "pos": "center 50%",
+     "fs": 70,
+     "text": [
+      "Nie musisz wygrać każdej rozmowy.",
+      "Czasem <em>bliskość</em> jest ważniejsza niż racja."
+     ]
+    }
+   ]
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "btc-krach",
+   "time": "08:30",
+   "pl": {
+    "tag": "KRYPTO",
+    "date": "05.12.2026",
+    "mood": "down",
+    "src": "Źródła: TheStreet, TokenPost, Cryptonews, CoinGlass",
+    "caption": "Bitcoin chwilami po 41 666 $ 📉⚡\n\nW piątek wieczorem 4.12 bitcoin na chwilę spadł do 41 666 $ (giełda Bitstamp). W nocy z piątku na sobotę wrócił w okolice 45 tys. $, ale i tak był ok. 14% niżej niż dobę wcześniej.\n\nW ciągu 24 godzin giełdy zlikwidowały pozycje na kredyt warte ok. 3,62 mld $. W tle: środowe ostrzeżenie NSA o szyfrowaniu odpornym na komputery kwantowe, czwartkowy odpływ 715,6 mln $ z funduszy ETF na bitcoina i spadki na Wall Street.\n\nPrzesuń 👉\n\nŹródła: TheStreet, TokenPost, Cryptonews, CoinGlass, Bitcoin.com\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #krypto #btc #rynki #kryptowaluty",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "KRYPTO, PIĄTEK 4.12",
+      "title": "Bitcoin chwilami po 41&nbsp;666&nbsp;$",
+      "big": "−14%",
+      "big_label": "w 24 godziny, stan w nocy z piątku na sobotę",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "Co się stało",
+      "items": [
+       "Piątek wieczorem: dołek <b>41&nbsp;666&nbsp;$</b> (Bitstamp)",
+       "W nocy powrót w okolice <b>45&nbsp;tys.&nbsp;$</b>",
+       "Likwidacje w 24 h: <b>3,62&nbsp;mld&nbsp;$</b>"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Co ciąży rynkowi",
+      "items": [
+       "Ostrzeżenie NSA z 2.12 o szyfrowaniu",
+       "Czwartek: <b>−715,6&nbsp;mln&nbsp;$</b> z ETF-ów na bitcoina",
+       "Spadki na Wall Street: Nasdaq −2,37%"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Gdy cena spada, giełdy same zamykają pozycje na kredyt. Każda taka likwidacja to kolejna sprzedaż, więc <b>spadki przyspieszają</b>."
+     }
+    ]
+   },
+   "en": {
+    "tag": "CRYPTO",
+    "date": "Dec 5, 2026",
+    "mood": "down",
+    "src": "Sources: TheStreet, TokenPost, Cryptonews, CoinGlass",
+    "caption": "Bitcoin briefly hits $41,666 📉⚡\n\nOn Friday evening, Dec 4, bitcoin briefly dropped to $41,666 on Bitstamp. Overnight it climbed back to around $45K, still about 14% lower than a day earlier.\n\nOver 24 hours, exchanges liquidated about $3.62B in leveraged positions. In the background: Wednesday's NSA warning about quantum-resistant encryption, a $715.6M outflow from spot bitcoin ETFs on Thursday, and a sell-off on Wall Street.\n\nSwipe 👉\n\nSources: TheStreet, TokenPost, Cryptonews, CoinGlass, Bitcoin.com\nInformation, not financial advice.\n\n#bitcoin #crypto #btc #markets #cryptocurrency",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "CRYPTO, FRIDAY DEC 4",
+      "title": "Bitcoin briefly drops to $41,666",
+      "big": "−14%",
+      "big_label": "in 24 hours, as of Friday night",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "What happened",
+      "items": [
+       "Friday evening low: <b>$41,666</b> (Bitstamp)",
+       "Back near <b>$45K</b> overnight",
+       "24h liquidations: <b>$3.62B</b>"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "What's weighing on it",
+      "items": [
+       "NSA encryption warning on Dec 2",
+       "Thursday: <b>−$715.6M</b> from spot bitcoin ETFs",
+       "Wall Street sell-off: Nasdaq −2.37%"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "When prices fall, exchanges force-close leveraged positions. Each liquidation is another sale, so <b>the drop speeds up</b>."
+     }
+    ]
+   }
+  },
+  {
+   "type": "bangla_carousel",
+   "slug": "czerwony-mikolaj",
+   "time": "09:30",
+   "accent": "#FF4FA0",
+   "src": "Wikipedia / Snopes / The Coca-Cola Company",
+   "caption": "Czerwony Mikołaj to nie wynalazek Coca-Coli 🎅🥤\n\nJutro Mikołajki, więc czas obalić mit. Thomas Nast rysował Mikołaja dla „Harper's Weekly” od 1862 r. i z czasem zmienił mu płaszcz na czerwony. Na początku XX wieku Mikołaj w czerwonym stroju z białym futerkiem był już na wielu ilustracjach.\n\nHaddon Sundblom zaczął malować Mikołaja do reklam Coca-Coli dopiero w 1931 r. Te reklamy bardzo spopularyzowały jego wygląd, ale go nie wymyśliły. Przyznaje to nawet sama firma.\n\nWyślij to komuś, kto nadal wierzy w ten mit 👇\n\nŹródła: Wikipedia (Santa suit), Snopes, The Coca-Cola Company\n\n#mikolajki #ciekawostki #swiety #historia #niewiemalebangla",
+   "slides": [
+    {
+     "kind": "cover",
+     "title": "Czerwonego Mikołaja nie wymyśliła Coca&#8209;Cola",
+     "sub": "Jutro Mikołajki, więc obalamy mit",
+     "emoji": "🎅",
+     "big": "1862",
+     "tags": [
+      [
+       "✏️",
+       "Thomas Nast"
+      ],
+      [
+       "🧥",
+       "czerwony płaszcz"
+      ],
+      [
+       "🥤",
+       "Coca-Cola od 1931"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "Jak było naprawdę?",
+     "rows": [
+      [
+       "📰",
+       "Od <b>1862</b> Thomas Nast rysuje Mikołaja dla „Harper's Weekly”"
+      ],
+      [
+       "🧥",
+       "Z czasem zmienia mu płaszcz na <b>czerwony</b>"
+      ],
+      [
+       "🖼️",
+       "Na początku XX w. czerwony Mikołaj jest już na wielu ilustracjach"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "A Coca-Cola?",
+     "rows": [
+      [
+       "🎨",
+       "Haddon Sundblom maluje Mikołaja do jej reklam od <b>1931</b>"
+      ],
+      [
+       "📣",
+       "Reklamy <b>spopularyzowały</b> ten wygląd, ale go nie wymyśliły"
+      ],
+      [
+       "🤝",
+       "Firma sama to przyznaje na swojej stronie"
+      ]
+     ],
+     "cta": "Wyślij to komuś, kto nadal wierzy w ten mit",
+     "cta_small": "Renifery też nie piją coli (chyba)"
+    }
+   ]
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "lpp-rekord",
+   "time": "12:00",
+   "pl": {
+    "tag": "GPW",
+    "date": "05.12.2026",
+    "src": "Źródła: Inwestycje.pl, Parkiet, Bankier.pl, ISBnews",
+    "caption": "LPP w górę o 18,25% w jeden dzień 🛍️🚀\n\nW piątek 4.12 akcje właściciela Sinsay, Reserved i Cropp zamknęły się na poziomie 32 920 zł. To najwyższy kurs w historii spółki. Inwestorów przekonały wyniki za sierpień–październik, lepsze od oczekiwań: przychody wzrosły o 21% do 7,42 mld zł, a zysk netto wyniósł 1,2 mld zł.\n\nTo LPP wyciągnęło WIG20 na plus: indeks zyskał 0,57%, choć KGHM i część banków mocno traciły.\n\nPrzesuń 👉\n\nŹródła: Inwestycje.pl, Parkiet, Bankier.pl, ISBnews (za: Biznes24), World Today Journal\nInformacja, nie porada inwestycyjna.\n\n#lpp #gpw #wig20 #gielda #biznes",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "GPW, PIĄTEK 4.12",
+      "title": "LPP w górę o ponad 18%. Rekord kursu",
+      "big": "+18,25%",
+      "big_label": "32&nbsp;920 zł, najwyżej w historii",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Skąd ten skok",
+      "items": [
+       "Wyniki za sierpień–październik <b>lepsze od oczekiwań</b>",
+       "Przychody: <b>7,42&nbsp;mld&nbsp;zł</b> (+21% r/r)",
+       "Zysk netto: <b>1,2&nbsp;mld&nbsp;zł</b>"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Reszta GPW",
+      "items": [
+       "WIG20: <b>+0,57%</b>, 4&nbsp;184 pkt",
+       "To LPP wyciągnęło indeks na plus",
+       "KGHM i część banków wśród liderów spadków"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "LPP to jedna z największych spółek na GPW. Gdy jej kurs rośnie o 18% w dzień, <b>zmienia wynik całego WIG20</b>."
+     }
+    ]
+   },
+   "en": {
+    "tag": "POLAND",
+    "date": "Dec 5, 2026",
+    "src": "Sources: Inwestycje.pl, Parkiet, Bankier.pl, ISBnews",
+    "caption": "Polish retailer LPP jumps 18.25% in one day 🛍️🚀\n\nOn Friday, Dec 4, shares of the owner of Sinsay, Reserved and Cropp closed at PLN 32,920, the highest price in the company's history. Investors cheered better-than-expected results for August–October: revenue rose 21% to PLN 7.42B and net profit reached PLN 1.2B.\n\nLPP alone pulled Warsaw's WIG20 index into the green: it gained 0.57% even as KGHM and several banks fell sharply.\n\nSwipe 👉\n\nSources: Inwestycje.pl, Parkiet, Bankier.pl, ISBnews (via Biznes24), World Today Journal\nInformation, not financial advice.\n\n#lpp #poland #stocks #wse #business",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WARSAW, FRIDAY DEC 4",
+      "title": "Polish retailer LPP jumps 18% to a record",
+      "big": "+18.25%",
+      "big_label": "PLN 32,920, an all-time high",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Why the jump",
+      "items": [
+       "Aug–Oct results <b>beat expectations</b>",
+       "Revenue: <b>PLN 7.42B</b> (+21% y/y)",
+       "Net profit: <b>PLN 1.2B</b>"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Rest of the market",
+      "items": [
+       "WIG20: <b>+0.57%</b>, 4,184 pts",
+       "LPP alone pulled the index up",
+       "KGHM and some banks among top losers"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "LPP is one of the biggest companies in Warsaw. An 18% one-day jump <b>moves the whole WIG20</b>."
+     }
+    ]
+   }
+  },
+  {
+   "type": "ukryta_carousel",
+   "slug": "sam-z-myslami",
+   "time": "12:30",
+   "genre": "historia",
+   "name": "UKRYTA LEKCJA",
+   "accent": "#F5C542",
+   "music": [
+    "Max Richter – On the Nature of Daylight",
+    "Ólafur Arnalds – Near Light"
+   ],
+   "caption": "Kilkanaście minut w pustym pokoju. Tylko tyle trzeba było, żeby część ludzi sięgnęła po prąd.\n\nW 2014 r. zespół Timothy'ego Wilsona opisał w „Science” serię badań, w których ludzie siedzieli sami, bez telefonu i zajęć, od 6 do 15 minut. Większości trudno było się skupić, a w domu prawie co trzecia osoba „oszukiwała”. W jednym z badań uczestnicy mogli w tym czasie sami zadać sobie łagodny impuls prądu, choć wcześniej mówili, że zapłaciliby, żeby go uniknąć. Zrobiło to dwóch na trzech mężczyzn i jedna na cztery kobiety.\n\nTo nie dowód, że ludzie wolą ból niż myślenie. Grupy były małe, a część osób mogła nacisnąć z ciekawości. Ale badanie dobrze pokazuje coś znajomego: umysł bez zajęcia szybko szuka czegokolwiek do zrobienia.\n\nCisza nie jest pusta. Siedzi w niej wszystko, od czego zwykle uciekamy. Dlatego warto ćwiczyć ją po trochu.\n\nŹródła: T. Wilson i in., „Just think: The challenges of the disengaged mind”, Science (2014); Nature News (2014); Discover Magazine (2014)\n\n#ukrytalekcja #psychologia #cisza #uwaznosc #rozwojosobisty",
+   "slides": [
+    {
+     "img": "ukryta/img/pusty-pokoj.jpg",
+     "pos": "center 50%",
+     "fs": 70,
+     "text": [
+      "Naukowcy dali ludziom proste zadanie: posiedzieć chwilę w pustym pokoju.",
+      "Wynik <em>zaskoczył nawet ich.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/pusty-pokoj.jpg",
+     "pos": "50% 70%",
+     "zoom": 1.8,
+     "dark": 0.35,
+     "text": [
+      "Bez telefonu, bez książki, bez niczego.",
+      "Tylko ty i twoje myśli. Od 6 do 15 minut."
+     ]
+    },
+    {
+     "img": "ukryta/img/sciana.jpg",
+     "pos": "center 45%",
+     "dark": 0.3,
+     "text": [
+      "Brzmi jak odpoczynek.",
+      "Ale ponad połowa badanych <em>nie umiała się skupić.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/sciana.jpg",
+     "pos": "50% 35%",
+     "zoom": 1.7,
+     "dark": 0.5,
+     "fs": 56,
+     "big": "89%",
+     "label": "przyznało, że myśli im uciekały",
+     "text": [
+      "Zadanie było proste. Utrzymać uwagę już nie."
+     ]
+    },
+    {
+     "img": "ukryta/img/okno.jpg",
+     "pos": "center 45%",
+     "dark": 0.35,
+     "text": [
+      "W domu było jeszcze trudniej.",
+      "Prawie co trzecia osoba <em>„oszukiwała”</em> i po coś sięgała."
+     ]
+    },
+    {
+     "img": "ukryta/img/przycisk.jpg",
+     "pos": "center 50%",
+     "dark": 0.35,
+     "text": [
+      "Wtedy badacze zrobili coś dziwnego.",
+      "Każdy najpierw poczuł <em>nieprzyjemny impuls prądu.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/przycisk.jpg",
+     "pos": "40% 60%",
+     "zoom": 1.7,
+     "dark": 0.5,
+     "fs": 56,
+     "text": [
+      "Zostali tylko ci, którzy mówili, że zapłaciliby, żeby go nie poczuć znowu.",
+      "Potem siedzieli sami 15 minut. <em>Z przyciskiem.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/przycisk.jpg",
+     "pos": "60% 40%",
+     "zoom": 2.1,
+     "dark": 0.55,
+     "fs": 54,
+     "big": "2 na 3",
+     "label": "mężczyzn",
+     "big2": "1 na 4",
+     "label2": "kobiet",
+     "text": [
+      "Tylu nacisnęło przycisk."
+     ]
+    },
+    {
+     "img": "ukryta/img/okno.jpg",
+     "pos": "40% 70%",
+     "zoom": 1.8,
+     "dark": 0.45,
+     "text": [
+      "To nie znaczy, że ludzie wolą ból.",
+      "Ale cisza <em>bywa trudniejsza, niż myślimy.</em>"
+     ]
+    },
+    {
+     "noimg": true,
+     "fs": 60,
+     "text": [
+      "Nie musisz od razu wytrzymać 15 minut. Zacznij od dwóch. Bez telefonu.",
+      "<em>Wyślij to komuś, kto nie rozstaje się z telefonem.</em>"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bangla_carousel",
+   "slug": "wombaty-kostki",
+   "time": "13:00",
+   "accent": "#3EE6C1",
+   "src": "Smithsonian / Uniwersytet Tasmanii / Soft Matter",
+   "caption": "Nie wiedziałeś, że wombaty robią kupy w kształcie kostek? 🟫🐾\n\nTo nie żart, tylko nauka. Kostki mają ok. 2 cm. Badacze opisali w czasopiśmie „Soft Matter”, skąd się biorą: jelito wombata ma sztywniejsze i bardziej elastyczne fragmenty, które kurczą się w różnym tempie. Tak powstają ścianki i rogi.\n\nPo co? Wombaty zostawiają kostki na kamieniach i kłodach, żeby „rozmawiać” z innymi wombatami. Kostka nie stoczy się tak łatwo jak kulka. Za te badania zespół dostał w 2019 r. satyryczną nagrodę Ig Nobla.\n\nWyślij to komuś, kto potrzebuje dziwnej ciekawostki na weekend 👇\n\nŹródła: Smithsonian Magazine, University of Tasmania, Soft Matter\n\n#ciekawostki #zwierzeta #nauka #wombat #niewiemalebangla",
+   "slides": [
+    {
+     "kind": "cover",
+     "title": "Wombaty robią kupy w kształcie kostek",
+     "sub": "Serio. Naukowcy sprawdzili dlaczego",
+     "emoji": "🟫",
+     "big": "≈2 cm",
+     "tags": [
+      [
+       "🇦🇺",
+       "Australia"
+      ],
+      [
+       "🔬",
+       "„Soft Matter”"
+      ],
+      [
+       "🏆",
+       "Ig Nobel 2019"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "Jak to możliwe?",
+     "rows": [
+      [
+       "🧪",
+       "Jelito ma <b>sztywne i elastyczne</b> fragmenty"
+      ],
+      [
+       "⏱️",
+       "Kurczą się w <b>różnym tempie</b>"
+      ],
+      [
+       "📐",
+       "Tak powstają ścianki i <b>rogi</b>"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "Po co im to?",
+     "rows": [
+      [
+       "🪨",
+       "Zostawiają je na <b>kamieniach i kłodach</b>"
+      ],
+      [
+       "💬",
+       "To sygnał dla innych wombatów"
+      ],
+      [
+       "🎲",
+       "Kostka się nie stoczy, kulka tak"
+      ]
+     ],
+     "cta": "Wyślij to komuś, kto potrzebuje dziwnej ciekawostki",
+     "cta_small": "Klocki LEGO natury (chyba)"
+    }
+   ]
+  },
+  {
+   "type": "mm_numbers",
+   "slug": "wall-street",
+   "time": "15:30",
+   "pl": {
+    "tag": "GIEŁDA",
+    "date": "05.12.2026",
+    "kicker": "WALL STREET W LICZBACH",
+    "value": "7&#8239;297&nbsp;pkt",
+    "value_label": "S&P 500, zamknięcie piątek 4.12",
+    "rows": [
+     [
+      "S&P 500",
+      "−1,47%",
+      "dn"
+     ],
+     [
+      "Nasdaq",
+      "−2,37%",
+      "dn"
+     ],
+     [
+      "Dow Jones",
+      "−0,77%",
+      "dn"
+     ],
+     [
+      "Nvidia",
+      "−7,81%",
+      "dn"
+     ],
+     [
+      "AMD",
+      "−8,01%",
+      "dn"
+     ]
+    ],
+    "src": "Źródła: Portfolio Terminal, Globicus, Motley Fool",
+    "caption": "Wall Street w liczbach 📊📉\n\nW piątek 4.12 S&P 500 spadł o 1,47% do 7297 pkt, a Nasdaq o 2,37%. Najmocniej traciły spółki od chipów: Nvidia −7,81%, Broadcom −7,82%, AMD −8,01%.\n\nInwestorów wystraszyły m.in. doniesienia „Wall Street Journal”, że przychody OpenAI są niższe od wewnętrznych planów. To wróciło pytanie, czy ogromne wydatki na AI się zwrócą.\n\nCo dalej z AI na giełdzie? 👇\n\nŹródła: Portfolio Terminal, Globicus, Motley Fool, Yahoo Finance (za: WSJ)\nInformacja, nie porada inwestycyjna.\n\n#gielda #wallstreet #nvidia #ai #rynki"
+   },
+   "en": {
+    "tag": "STOCKS",
+    "date": "Dec 5, 2026",
+    "kicker": "WALL STREET BY THE NUMBERS",
+    "value": "7,297&nbsp;pts",
+    "value_label": "S&P 500, Friday Dec 4 close",
+    "rows": [
+     [
+      "S&P 500",
+      "−1.47%",
+      "dn"
+     ],
+     [
+      "Nasdaq",
+      "−2.37%",
+      "dn"
+     ],
+     [
+      "Dow Jones",
+      "−0.77%",
+      "dn"
+     ],
+     [
+      "Nvidia",
+      "−7.81%",
+      "dn"
+     ],
+     [
+      "AMD",
+      "−8.01%",
+      "dn"
+     ]
+    ],
+    "src": "Sources: Portfolio Terminal, Globicus, Motley Fool",
+    "caption": "Wall Street by the numbers 📊📉\n\nOn Friday, Dec 4, the S&P 500 fell 1.47% to 7,297 and the Nasdaq dropped 2.37%. Chip stocks took the biggest hit: Nvidia −7.81%, Broadcom −7.82%, AMD −8.01%.\n\nPart of the worry came from a Wall Street Journal report that OpenAI's revenue is running below its internal targets, reviving the question of whether huge AI spending will pay off.\n\nWhat's next for AI stocks? 👇\n\nSources: Portfolio Terminal, Globicus, Motley Fool, Yahoo Finance (via WSJ)\nInformation, not financial advice.\n\n#stocks #wallstreet #nvidia #ai #markets"
+   }
+  },
+  {
+   "type": "ukryta_carousel",
+   "slug": "maly-krok-w-gorszy-dzien",
+   "time": "16:30",
+   "genre": "karta",
+   "name": "UKRYTA LEKCJA",
+   "accent": "#F5C542",
+   "music": [
+    "Brian Eno – An Ending (Ascent)",
+    "Yiruma – Kiss the Rain"
+   ],
+   "caption": "Nawyk nie zaczyna się od wielkiej decyzji.\n\nNajczęściej zaczynamy z rozmachem: od poniedziałku codziennie, godzina, bez wyjątków. A potem przychodzi gorszy dzień i cały plan się sypie.\n\nTo, co zostaje na dłużej, jest zwykle małe. Na tyle małe, że da się to zrobić także wtedy, gdy nie ma się siły. Pięć minut zamiast godziny wciąż jest krokiem w tę samą stronę.\n\nZapisz na dzień, w którym nic ci się nie chce.\n\n#ukrytalekcja #nawyki #psychologia #rozwojosobisty #motywacja",
+   "slides": [
+    {
+     "img": "ukryta/img/buty.jpg",
+     "pos": "center 50%",
+     "fs": 66,
+     "text": [
+      "Nawyk nie zaczyna się od wielkiej decyzji.",
+      "Zaczyna się od małej rzeczy, którą zrobisz <em>także w gorszy dzień.</em>"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bangla_carousel",
+   "slug": "pierwszy-sms",
+   "time": "17:00",
+   "accent": "#FFD21F",
+   "src": "TechRadar / UPI / Aguttes",
+   "caption": "Pierwszy SMS na świecie miał 15 znaków 📱🎄\n\n3 grudnia 1992 r. Neil Papworth, inżynier pracujący dla Vodafone, wysłał z komputera na telefon wiadomość „Merry Christmas”. Tak zaczęła się era SMS-ów.\n\nW 2021 r. ten SMS sprzedano na aukcji w Paryżu jako NFT za ponad 100 tys. euro. Pieniądze trafiły do agencji ONZ ds. uchodźców.\n\nPamiętasz swój pierwszy SMS? 👇\n\nŹródła: TechRadar, UPI, Aguttes\n\n#sms #internet #ciekawostki #technologia #niewiemalebangla",
+   "slides": [
+    {
+     "kind": "cover",
+     "hero": "SMS",
+     "title": "Pierwszy SMS na świecie: „Merry Christmas”",
+     "sub": "Wysłany 3 grudnia 1992 r.",
+     "big": "15 znaków"
+    },
+    {
+     "kind": "rows",
+     "title": "Jak to było?",
+     "rows": [
+      [
+       "👨‍💻",
+       "Wysłał go <b>Neil Papworth</b>, inżynier dla Vodafone"
+      ],
+      [
+       "💻",
+       "Z <b>komputera</b> na telefon"
+      ],
+      [
+       "🎄",
+       "Treść: <b>„Merry Christmas”</b>"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "Plot twist",
+     "rows": [
+      [
+       "🖼️",
+       "W 2021 r. sprzedany jako <b>NFT</b>"
+      ],
+      [
+       "💶",
+       "Za <b>ponad 100 tys. euro</b>, aukcja w Paryżu"
+      ],
+      [
+       "🤝",
+       "Pieniądze poszły do agencji ONZ ds. uchodźców"
+      ]
+     ],
+     "cta": "Wyślij to komuś, kto pamięta T9",
+     "cta_small": "Mój pierwszy SMS był wart mniej (chyba)"
+    }
+   ]
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "tsmc-arizona",
+   "time": "19:30",
+   "pl": {
+    "tag": "BIZNES",
+    "date": "05.12.2026",
+    "src": "Źródła: Dealroom (za: Reuters), The Brief, AI Lookout",
+    "caption": "TSMC dokłada 100 mld $ w Arizonie 🏭💾\n\nW piątek 4.12 największy na świecie producent chipów na zlecenie zaczął budowę piątej fabryki w Phoenix i ogłosił kolejne 100 mld $ na swój kampus w Arizonie. Firma mówi o ok. 18 tys. miejsc pracy bezpośrednio w TSMC.\n\nDla porównania: w 2020 r. cały projekt startował od jednej fabryki za 12 mld $.\n\nPrzesuń 👉\n\nŹródła: Dealroom (za: Reuters), The Brief, AI Lookout\nInformacja, nie porada inwestycyjna.\n\n#tsmc #chipy #polprzewodniki #usa #biznes",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "CHIPY, PIĄTEK 4.12",
+      "title": "TSMC dokłada 100&nbsp;mld&nbsp;$ w Arizonie",
+      "big": "+100&nbsp;mld&nbsp;$",
+      "big_label": "nowa inwestycja w kampus w Phoenix",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Co ogłoszono",
+      "items": [
+       "Start budowy <b>piątej</b> fabryki w Phoenix",
+       "Kolejne <b>100&nbsp;mld&nbsp;$</b> na kampus w Arizonie",
+       "Ok. <b>18&nbsp;tys.</b> miejsc pracy w samym TSMC"
+      ]
+     },
+     {
+      "kind": "bars",
+      "title": "Jak to urosło",
+      "a_label": "2020: start",
+      "a_value": "12 mld $",
+      "a": 12,
+      "b_label": "teraz: nowa transza",
+      "b_value": "100 mld $",
+      "b": 100,
+      "note": "W 2020 r. cały projekt to była jedna fabryka."
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "TSMC to największy na świecie producent chipów na zlecenie. Więcej jego fabryk w USA to <b>mniej chipów z jednego miejsca</b> na świecie."
+     }
+    ]
+   },
+   "en": {
+    "tag": "BUSINESS",
+    "date": "Dec 5, 2026",
+    "src": "Sources: Dealroom (via Reuters), The Brief, AI Lookout",
+    "caption": "TSMC adds another $100B in Arizona 🏭💾\n\nOn Friday, Dec 4, the world's largest contract chipmaker broke ground on its fifth fab in Phoenix and announced another $100B for its Arizona campus. The company cites about 18,000 direct TSMC jobs.\n\nFor comparison: in 2020 the whole project started as a single $12B fab.\n\nSwipe 👉\n\nSources: Dealroom (via Reuters), The Brief, AI Lookout\nInformation, not financial advice.\n\n#tsmc #chips #semiconductors #usa #business",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "CHIPS, FRIDAY DEC 4",
+      "title": "TSMC adds another $100B in Arizona",
+      "big": "+$100B",
+      "big_label": "new investment in its Phoenix campus",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "What was announced",
+      "items": [
+       "Groundbreaking on the <b>fifth</b> Phoenix fab",
+       "Another <b>$100B</b> for the Arizona campus",
+       "About <b>18,000</b> direct TSMC jobs"
+      ]
+     },
+     {
+      "kind": "bars",
+      "title": "How it grew",
+      "a_label": "2020: start",
+      "a_value": "$12B",
+      "a": 12,
+      "b_label": "now: new tranche",
+      "b_value": "$100B",
+      "b": 100,
+      "note": "In 2020 the whole project was a single fab."
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "TSMC is the world's largest contract chipmaker. More of its fabs in the US means <b>fewer chips from one place</b>."
+     }
+    ]
+   }
+  },
+  {
+   "type": "bangla_carousel",
+   "slug": "dagen-h",
+   "time": "20:30",
+   "accent": "#7CFF4F",
+   "src": "Mental Floss / Popular Science",
+   "caption": "Cała Szwecja w jedną noc zmieniła stronę jezdni 🚗🔄\n\n3 września 1967 r. o 4:50 rano samochody w Szwecji zatrzymały się, przejechały na prawą stronę drogi i ruszyły dalej. Ten dzień nazwano Dagen H, od szwedzkiego słowa högertrafik, czyli ruch prawostronny.\n\nNajzabawniejsze: w referendum w 1955 r. ok. 83% głosujących było przeciw. Zmianę i tak wprowadzono. A w dniu przejścia zgłoszono 157 wypadków, mniej niż w zwykłą niedzielę.\n\nDałbyś radę przestawić się w jedną noc? 👇\n\nŹródła: Mental Floss, Popular Science\n\n#ciekawostki #szwecja #historia #samochody #niewiemalebangla",
+   "slides": [
+    {
+     "kind": "cover",
+     "title": "Szwecja w jedną noc zmieniła stronę jezdni",
+     "sub": "Dagen H, 3 września 1967 r.",
+     "emoji": "🔄",
+     "big": "4:50",
+     "tags": [
+      [
+       "🇸🇪",
+       "Szwecja"
+      ],
+      [
+       "🚗",
+       "z lewej na prawą"
+      ],
+      [
+       "⏰",
+       "o świcie"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "Jak to wyglądało?",
+     "rows": [
+      [
+       "🛑",
+       "O <b>4:50</b> wszystkie auta się zatrzymały"
+      ],
+      [
+       "➡️",
+       "Przejechały na <b>prawą</b> stronę drogi"
+      ],
+      [
+       "🐢",
+       "I ruszyły dalej, powoli"
+      ]
+     ]
+    },
+    {
+     "kind": "rows",
+     "title": "Plot twist",
+     "rows": [
+      [
+       "🗳️",
+       "Referendum 1955: ok. <b>83% przeciw</b>"
+      ],
+      [
+       "🤷",
+       "Zmianę i tak wprowadzono"
+      ],
+      [
+       "📉",
+       "Tego dnia <b>157 wypadków</b>, mniej niż w zwykłą niedzielę"
+      ]
+     ],
+     "cta": "Wyślij to komuś, kto myli lewo z prawo",
+     "cta_small": "Ja bym pojechał środkiem (chyba)"
+    }
+   ]
+  },
+  {
+   "type": "ukryta_carousel",
+   "slug": "blotnista-droga",
+   "time": "21:00",
+   "genre": "przypowiesc",
+   "name": "UKRYTA LEKCJA",
+   "accent": "#F5C542",
+   "music": [
+    "Ryuichi Sakamoto – Merry Christmas Mr. Lawrence",
+    "Ludovico Einaudi – Experience"
+   ],
+   "caption": "Przypowieść.\n\nTa krótka opowieść pochodzi z tradycji zen. Na Zachodzie znana jest ze zbioru „101 historii zen” z 1919 roku. Ma kilka zdań, a trafia w coś, co zna prawie każdy.\n\nMłodszy mnich przez cały dzień wraca do jednej chwili. Starszy przeżył ją i poszedł dalej. Tak samo bywa z nami: dawno skończona rozmowa, czyjś gest, własny błąd. Sytuacja minęła, a my wciąż ją nosimy i odtwarzamy w głowie.\n\nOdłożenie czegoś nie znaczy, że to nie było ważne. Znaczy tylko, że nie musisz dźwigać tego dalej.\n\n#ukrytalekcja #przypowiesc #zen #spokoj #psychologia",
+   "slides": [
+    {
+     "img": "ukryta/img/mnisi.jpg",
+     "pos": "center 50%",
+     "fs": 70,
+     "text": [
+      "Dwóch mnichów szło błotnistą drogą w ulewie.",
+      "To, co zrobił starszy, <em>nie dawało spokoju młodszemu.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/mnisi.jpg",
+     "pos": "50% 70%",
+     "zoom": 1.7,
+     "dark": 0.35,
+     "text": [
+      "Na zakręcie stała młoda kobieta w jedwabnym kimonie.",
+      "Nie mogła przejść przez błoto."
+     ]
+    },
+    {
+     "img": "ukryta/img/przeniesienie.jpg",
+     "pos": "center 50%",
+     "dark": 0.3,
+     "text": [
+      "Starszy mnich bez słowa wziął ją na ręce.",
+      "I przeniósł <em>na drugą stronę.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/przeniesienie.jpg",
+     "pos": "45% 65%",
+     "zoom": 1.8,
+     "dark": 0.4,
+     "text": [
+      "Potem szli dalej.",
+      "Młodszy milczał. Godzinę, dwie, trzy."
+     ]
+    },
+    {
+     "img": "ukryta/img/swiatynia.jpg",
+     "pos": "center 50%",
+     "dark": 0.35,
+     "text": [
+      "Wieczorem, w świątyni, nie wytrzymał.",
+      "„Mnichom nie wolno dotykać kobiet. <em>Jak mogłeś?</em>”"
+     ]
+    },
+    {
+     "img": "ukryta/img/swiatynia.jpg",
+     "pos": "50% 35%",
+     "zoom": 1.7,
+     "dark": 0.45,
+     "text": [
+      "Starszy odpowiedział spokojnie:",
+      "„Ja zostawiłem ją tam, przy drodze”."
+     ]
+    },
+    {
+     "img": "ukryta/img/mnisi.jpg",
+     "pos": "40% 40%",
+     "zoom": 2.1,
+     "dark": 0.5,
+     "fs": 72,
+     "text": [
+      "„A ty <em>wciąż ją niesiesz?</em>”"
+     ]
+    },
+    {
+     "img": "ukryta/img/przeniesienie.jpg",
+     "pos": "55% 35%",
+     "zoom": 2.0,
+     "dark": 0.5,
+     "text": [
+      "Czasem najcięższe nie jest to, co się wydarzyło.",
+      "Tylko to, czego <em>nie umiemy odłożyć.</em>"
+     ]
+    },
+    {
+     "noimg": true,
+     "fs": 62,
+     "text": [
+      "Co dziś niesiesz, choć dawno mogło zostać przy drodze?",
+      "<em>Wyślij to komuś, kto za długo coś dźwiga.</em>"
+     ]
+    }
+   ]
+  }
+ ]
+}
