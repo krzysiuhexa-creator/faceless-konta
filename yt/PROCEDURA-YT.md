@@ -1,6 +1,6 @@
 # PROCEDURA-YT: automat odcinków YouTube (Ukryta Lekcja + Nie wiem ale bangla)
 
-Decyzja Krzysia z 22.11.2026: **1 odcinek tygodniowo na kanał**, bank tematów akceptowany raz, **publikacja automatyczna z oknem na weto 48 h**. Jedyny krok ręczny Krzysia: nagranie lektora w ElevenLabs i wrzucenie MP3 do `yt-inbox/` na gałęzi `main`.
+Decyzja Krzysia z 22.11.2026: bank tematów akceptowany raz, **publikacja automatyczna z oknem na weto 48 h**. **Decyzja Krzysia z 6.12.2026: 2 odcinki tygodniowo na kanał, 6 Shortsów tygodniowo na kanał (3 z każdego odcinka) i jeden dzień odpoczynku bez niczego na YouTube** (plan tygodnia w pkt 3.13). Jedyny krok ręczny Krzysia: nagranie lektora w ElevenLabs i wrzucenie MP3 do `yt-inbox/` na gałęzi `main`.
 
 Odpowiadasz po polsku. Pliki z tej gałęzi (`wideo`) to kod, scenariusze i stan. Gotowe filmy idą na gałąź `media`.
 
@@ -30,7 +30,7 @@ Silniki (tylko w zadaniu produkcji): `bash tools/setup.sh`, `(cd tools && npm i 
 `mkdir -p /home/claude/faceless/yt /home/claude/bangla-yt && cp -r /home/claude/wideo/yt/ukryta-lekcja/* /home/claude/faceless/yt/ && cp -r /home/claude/wideo/yt/bangla/* /home/claude/bangla-yt/`.
 Szczegóły silników: `yt/README.md`.
 
-## 2. Zadanie A: scenariusze (poniedziałek)
+## 2. Zadanie A: scenariusze (poniedziałek i czwartek)
 
 Dla każdego kanału osobno:
 1. Jeśli w `stan.json` kanał ma `oczekuje` (scenariusz czeka na nagranie): niczego nowego nie pisz. W podsumowaniu przypomnij o nagraniu i wklej jeszcze raz tekst do ElevenLabs.
@@ -62,8 +62,15 @@ Dla każdego kanału osobno:
 12. **Pliki na `media`:** `media/<kanał>-yt-odc<N>/` → `film.mp4`, `miniaturka.jpg`, `short-s1..3.mp4`, `lektor.mp3`. Commit + push. Adresy: `https://raw.githubusercontent.com/krzysiuhexa-creator/faceless-konta/refs/heads/media/media/<kanał>-yt-odc<N>/<plik>` (sprawdź curl → 200).
 13. **Metricool** (Ukryta: blogId `8254291`; Bangla: blogId `8252917`), `createScheduledPost`, `autoPublish: true`, `draft: false` (wyjątek: niepewny fakt, czyli podany jako pewny bez 2 źródeł i bez zastrzeżenia w lektorze → `draft: true` i powód w podsumowaniu; rozbieżność źródeł nazwana wprost w lektorze to nie wyjątek, patrz pkt 0):
     - **Odcinek:** tylko `youtube`; `youtubeData = {title, type:"video", privacy:"public", tags, category:"EDUCATION", madeForKids:false, isAiGeneratedContent:true}`; `text` = opis z `opis.txt`; `videoThumbnailUrl` = miniaturka (jeśli błąd `VIDEO_THUMBNAIL_NOT_APPLICABLE`, wyślij jeszcze raz bez niej i zapisz to w podsumowaniu).
-    - **Termin (okno na weto):** pierwszy slot ≥ 48 h od teraz. Ukryta: **czwartek lub niedziela 18:00**; Bangla: **sobota lub wtorek 18:00** (Europe/Warsaw).
-    - **Shortsy:** 3 kolejne dni po odcinku; Ukryta **17:30**, Bangla **19:00**; `providers` youtube + instagram; `youtubeData {title …#shorts, type:"short", privacy:"public", tags, category:"EDUCATION", madeForKids:false, isAiGeneratedContent:true}`; `instagramData {type:"REEL", showReelOnFeed:true, isAiGenerated:true}`; opis z CTA do całego odcinka na kanale YouTube.
+    - **Plan tygodnia (decyzja 6.12.2026, Europe/Warsaw):**
+
+      | Kanał | Odcinki 18:00 | Shortsy | Dzień odpoczynku |
+      |---|---|---|---|
+      | Ukryta | **środa i niedziela** | 17:30: po odcinku z niedzieli pn, wt, śr; po odcinku ze środy czw, pt, nd | **sobota** (nic na YT) |
+      | Bangla | **wtorek i sobota** | 19:00: po odcinku z wtorku śr, pt, sob; po odcinku z soboty nd, pn, wt | **czwartek** (nic na YT) |
+
+    - **Termin (okno na weto):** pierwszy wolny slot odcinka ≥ 48 h od teraz (sprawdź `getScheduledPosts`, czy slot nie jest zajęty przez poprzedni odcinek).
+    - **Shortsy:** 3 kolejne **dni Shortsów** po odcinku według tabeli (dzień odpoczynku zawsze pomijasz); Ukryta **17:30**, Bangla **19:00**; `providers` youtube + instagram; `youtubeData {title …#shorts, type:"short", privacy:"public", tags, category:"EDUCATION", madeForKids:false, isAiGeneratedContent:true}`; `instagramData {type:"REEL", showReelOnFeed:true, isAiGenerated:true}`; opis z CTA do całego odcinka na kanale YouTube.
     - Przed utworzeniem sprawdź `getScheduledPosts` danej marki: nie twórz drugi raz tego samego i nie wstawiaj Shortsa na zajętą godzinę (wtedy dzień później).
     - Po utworzeniu potwierdź `getScheduledPosts`.
 14. **Zapis:** kod, scenariusz i `granice.json` odcinka do `yt/<kanał>/odc<N>/` (bez mp4/wav/mp3), `stan.json`: kanałowi `oczekuje = null`, dopisz do `odcinki` (odc, tytul, data publikacji, id postów Metricool), plik do `przetworzone`; w `tematy.md` `[zrobione odcN]`. Commit + push `wideo`.
