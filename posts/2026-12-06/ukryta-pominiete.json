@@ -1,0 +1,266 @@
+{
+ "note": "Teksty Ukrytej Lekcji na 6.12 – pominięte, bo Canva create-design dwa razy zwróciła kolaż z obcymi twarzami i napisami zamiast zdjęć. Media id zdjęć w Canvie: zimna-woda MAHc60I-uHU, laboratorium MAHc7E9jzRE, zegar MAHc7AorLpQ, okno MAHc7LXUmlo, sloik MAHc7CH7zTA, piasek MAHc7Nrf4iQ, kubki MAHc7DeCuUw, jezioro MAHc7LT6m0w, sala MAHc7AXdTzk",
+ "posts": [
+  {
+   "type": "ukryta_carousel",
+   "slug": "uwaga-w-prezencie",
+   "time": "08:00",
+   "genre": "karta",
+   "name": "UKRYTA LEKCJA",
+   "accent": "#F5C542",
+   "music": [
+    "Ólafur Arnalds – Saman",
+    "Ludovico Einaudi – Nuvole Bianche"
+   ],
+   "caption": "Najcenniejszy prezent nie mieści się w paczce.\n\nDziś Mikołajki, więc myślimy o prezentach. A wiele osób po latach pamięta nie to, co dostało, tylko to, że ktoś naprawdę ich słuchał. Bez telefonu na stole i bez zerkania na zegarek.\n\nUwaga jest rzadka, bo wszystko dookoła o nią walczy. Dlatego, gdy dajesz ją komuś w całości, ta osoba to czuje.\n\nZapisz i podaruj dziś komuś godzinę bez telefonu.\n\n#ukrytalekcja #relacje #psychologia #uwaznosc #rozwojosobisty",
+   "slides": [
+    {
+     "img": "ukryta/img/kubki.jpg",
+     "pos": "center 50%",
+     "fs": 70,
+     "text": [
+      "Najcenniejszy prezent nie mieści się w paczce.",
+      "To twoja <em>niepodzielna uwaga.</em>"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "ukryta_carousel",
+   "slug": "zimna-woda",
+   "time": "12:30",
+   "genre": "historia",
+   "name": "UKRYTA LEKCJA",
+   "accent": "#F5C542",
+   "music": [
+    "Max Richter – On the Nature of Daylight",
+    "Ólafur Arnalds – Near Light"
+   ],
+   "caption": "Dwa nieprzyjemne doświadczenia do wyboru. Większość wybrała to dłuższe.\n\nW 1993 r. Daniel Kahneman i jego zespół opisali w „Psychological Science” proste badanie. Uczestnicy trzymali rękę w zimnej wodzie (14°C) przez minutę. W drugiej próbie po tej samej minucie zostawali w wodzie jeszcze 30 sekund, a woda w tym czasie lekko się ogrzewała, do ok. 15°C. Gdy mieli wybrać, którą próbę powtórzyć, większość wskazała tę dłuższą.\n\nBadacze tłumaczyli to tym, jak działa pamięć. Nie sumuje minut. Mocno opiera się na najgorszym momencie i na tym, jak coś się skończyło. Ta druga próba kończyła się po prostu trochę łagodniej.\n\nTo jedno badanie w laboratorium, nie przepis na życie. Ale dobrze pokazuje, ile waży zakończenie: rozmowy, spotkania, dnia.\n\nŹródła: D. Kahneman, B. Fredrickson, C. Schreiber, D. Redelmeier, „When More Pain Is Preferred to Less: Adding a Better End”, Psychological Science (1993); Association for Psychological Science; Colby College CogBlog\n\n#ukrytalekcja #psychologia #pamiec #kahneman #rozwojosobisty",
+   "slides": [
+    {
+     "img": "ukryta/img/laboratorium.jpg",
+     "pos": "center 50%",
+     "fs": 70,
+     "text": [
+      "Naukowcy dali ludziom do wyboru dwa nieprzyjemne doświadczenia.",
+      "Większość wybrała <em>to dłuższe.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/zimna-woda.jpg",
+     "pos": "center 45%",
+     "dark": 0.3,
+     "text": [
+      "Najpierw ręka w zimnej wodzie, 14°C.",
+      "Przez <em>całą minutę.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/zimna-woda.jpg",
+     "pos": "50% 70%",
+     "zoom": 1.7,
+     "dark": 0.4,
+     "text": [
+      "Potem druga ręka. Ta sama woda, ta sama minuta.",
+      "Ale tym razem <em>trzeba było zostać dłużej.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/zegar.jpg",
+     "pos": "center 50%",
+     "dark": 0.35,
+     "text": [
+      "Jeszcze 30 sekund. Woda lekko się ogrzewała, do ok. 15°C.",
+      "Wciąż zimna. Tylko <em>trochę mniej.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/zegar.jpg",
+     "pos": "45% 40%",
+     "zoom": 1.8,
+     "dark": 0.55,
+     "fs": 56,
+     "big": "60 s",
+     "label": "krótsza próba",
+     "big2": "90 s",
+     "label2": "dłuższa próba",
+     "text": [
+      "W sumie więcej zimna. Nie mniej."
+     ]
+    },
+    {
+     "img": "ukryta/img/laboratorium.jpg",
+     "pos": "40% 65%",
+     "zoom": 1.6,
+     "dark": 0.4,
+     "text": [
+      "Potem padło pytanie:",
+      "którą próbę <em>wolisz powtórzyć?</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/zimna-woda.jpg",
+     "pos": "35% 35%",
+     "zoom": 2.1,
+     "dark": 0.5,
+     "text": [
+      "Większość wybrała <em>tę dłuższą.</em>",
+      "Czyli więcej nieprzyjemności."
+     ]
+    },
+    {
+     "img": "ukryta/img/okno.jpg",
+     "pos": "center 50%",
+     "dark": 0.4,
+     "text": [
+      "Pamięć nie liczy minut.",
+      "Mocno zapamiętuje <em>najgorszy moment i koniec.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/okno.jpg",
+     "pos": "50% 35%",
+     "zoom": 1.7,
+     "dark": 0.5,
+     "text": [
+      "Dlatego zakończenie potrafi mocno",
+      "<em>zabarwić całe wspomnienie.</em>"
+     ]
+    },
+    {
+     "noimg": true,
+     "fs": 60,
+     "text": [
+      "Kończ rozmowy, spotkania i dni czymś dobrym. Koniec często zostaje w pamięci najdłużej.",
+      "<em>Wyślij to komuś, z kim chcesz dobrze kończyć dzień.</em>"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "ukryta_carousel",
+   "slug": "spokoj",
+   "time": "16:30",
+   "genre": "karta",
+   "name": "UKRYTA LEKCJA",
+   "accent": "#F5C542",
+   "music": [
+    "Brian Eno – An Ending (Ascent)",
+    "Hania Rani – Eden"
+   ],
+   "caption": "Spokój nie czeka na koniec listy zadań.\n\nCzęsto odkładamy odpoczynek na później: jak skończę, jak załatwię, jak się wszystko ułoży. Tylko że lista nigdy się nie kończy, a część spraw w ogóle nie zależy od nas.\n\nSpokój zaczyna się wtedy, gdy oddzielasz jedno od drugiego. To, na co masz wpływ, robisz. Resztę, choć to trudne, próbujesz odłożyć.\n\nZapisz na niedzielny wieczór.\n\n#ukrytalekcja #spokoj #psychologia #rozwojosobisty #uwaznosc",
+   "slides": [
+    {
+     "img": "ukryta/img/jezioro.jpg",
+     "pos": "center 50%",
+     "fs": 66,
+     "text": [
+      "Spokój nie przychodzi, gdy wszystko jest załatwione.",
+      "Przychodzi, gdy przestajesz walczyć z tym, <em>czego nie zmienisz.</em>"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "ukryta_carousel",
+   "slug": "sloik-z-kamieniami",
+   "time": "21:00",
+   "genre": "przypowiesc",
+   "name": "UKRYTA LEKCJA",
+   "accent": "#F5C542",
+   "music": [
+    "Ludovico Einaudi – Experience",
+    "Yiruma – River Flows in You"
+   ],
+   "caption": "Przypowieść.\n\nTę historię opowiada się w wielu wersjach, ale jej sens jest zawsze ten sam. Czas nigdy nie zostaje pusty. Jeśli sam nie zdecydujesz, co ma się w nim znaleźć, wypełnią go drobiazgi: powiadomienia, pilne sprawy innych, rzeczy na „tylko chwilę”.\n\nTo nie znaczy, że drobiazgi są złe. Też są potrzebne. Chodzi o kolejność. Najpierw to, co naprawdę ważne, a dopiero potem cała reszta.\n\nNa początku tygodnia warto zadać sobie jedno pytanie: jaki jest mój duży kamień?\n\n#ukrytalekcja #przypowiesc #priorytety #psychologia #rozwojosobisty",
+   "slides": [
+    {
+     "img": "ukryta/img/sala.jpg",
+     "pos": "center 50%",
+     "fs": 70,
+     "text": [
+      "Profesor postawił na biurku pusty słoik.",
+      "To, co pokazał potem, <em>zapamiętali na lata.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/sloik.jpg",
+     "pos": "center 50%",
+     "dark": 0.3,
+     "text": [
+      "Wypełnił go dużymi kamieniami, aż po brzeg.",
+      "„Pełny?” zapytał. <em>Wszyscy przytaknęli.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/sloik.jpg",
+     "pos": "50% 70%",
+     "zoom": 1.8,
+     "dark": 0.4,
+     "text": [
+      "Wtedy dosypał drobnych kamyków.",
+      "Wtoczyły się w szczeliny <em>między dużymi.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/piasek.jpg",
+     "pos": "center 50%",
+     "dark": 0.35,
+     "text": [
+      "„A teraz?” Znów: pełny.",
+      "Wtedy wsypał piasek. <em>Wypełnił każdą lukę.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/piasek.jpg",
+     "pos": "45% 65%",
+     "zoom": 1.7,
+     "dark": 0.45,
+     "text": [
+      "Duże kamienie to rzeczy najważniejsze: bliscy, spokój, to, co kochasz.",
+      "Kamyki to <em>praca i obowiązki.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/sala.jpg",
+     "pos": "50% 35%",
+     "zoom": 1.7,
+     "dark": 0.45,
+     "text": [
+      "Piasek to cała reszta.",
+      "Drobiazgi, które <em>zajmują każdą wolną chwilę.</em>"
+     ]
+    },
+    {
+     "img": "ukryta/img/sloik.jpg",
+     "pos": "40% 35%",
+     "zoom": 2.1,
+     "dark": 0.5,
+     "text": [
+      "„Gdybym zaczął od piasku”, powiedział profesor,",
+      "„kamienie <em>nigdy by się nie zmieściły</em>”."
+     ]
+    },
+    {
+     "img": "ukryta/img/piasek.jpg",
+     "pos": "55% 35%",
+     "zoom": 2.0,
+     "dark": 0.5,
+     "text": [
+      "Czas zawsze się czymś wypełni.",
+      "Pytanie tylko, <em>co włożysz najpierw.</em>"
+     ]
+    },
+    {
+     "noimg": true,
+     "fs": 62,
+     "text": [
+      "Jaki jest twój duży kamień na ten tydzień? Zaplanuj go jako pierwszy.",
+      "<em>Wyślij to komuś, kto tonie w drobiazgach.</em>"
+     ]
+    }
+   ]
+  }
+ ]
+}
