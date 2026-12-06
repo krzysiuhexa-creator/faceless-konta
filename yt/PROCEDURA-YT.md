@@ -69,7 +69,7 @@ Dla każdego kanału osobno:
       | **wtorek** | środa, czwartek, piątek | Ukryta 17:30, Bangla 19:00 |
       | **piątek** | sobota, niedziela, poniedziałek | Ukryta 17:30, Bangla 19:00 |
 
-    - **Termin:** najbliższy wolny slot odcinka (wtorek lub piątek 18:00), który jest **co najmniej 6 h** po utworzeniu posta (sprawdź `getScheduledPosts`, czy slot nie jest zajęty przez poprzedni odcinek tego kanału). Produkcja z poniedziałku idzie na wtorek, z czwartku na piątek; spóźnione nagranie przesuwa odcinek na kolejny slot.
+    - **Termin:** najbliższy wolny slot odcinka (wtorek lub piątek 18:00), który jest **co najmniej 2 h** po utworzeniu posta (sprawdź `getScheduledPosts`, czy slot nie jest zajęty przez poprzedni odcinek tego kanału). Produkcja z poniedziałku idzie na wtorek, z czwartku na piątek; spóźnione nagranie przesuwa odcinek na kolejny slot.
     - **Shortsy:** 3 dni z tabeli dla slotu, w którym wychodzi odcinek; Ukryta **17:30**, Bangla **19:00**; `providers` youtube + instagram; `youtubeData {title …#shorts, type:"short", privacy:"public", tags, category:"EDUCATION", madeForKids:false, isAiGeneratedContent:true}`; `instagramData {type:"REEL", showReelOnFeed:true, isAiGenerated:true}`; opis z CTA do całego odcinka na kanale YouTube.
     - Przed utworzeniem sprawdź `getScheduledPosts` danej marki: nie twórz drugi raz tego samego i nie wstawiaj Shortsa na zajętą godzinę (wtedy dzień później).
     - Po utworzeniu potwierdź `getScheduledPosts`.
