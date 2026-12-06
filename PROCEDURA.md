@@ -11,7 +11,14 @@ Codziennie rano przygotuj i **zaplanuj** posty w Metricool dla czterech kont Krz
 
 **Nigdy** nie twórz postów w marce `krzysiuhexa` (blogId 8229647). Posty tworzysz jako zaplanowane z automatyczną publikacją (`draft: false`, `autoPublish: true`, tak robi build.py). Jako szkic (`draft: true`) tylko posty z `review: true`. Skoro nikt nie zatwierdza, jakość pilnujesz sam (krok 5a).
 
-> **Decyzja Krzyśka z 6.12.2026:** na @niewiemalebangla i @ukryta.lekcja zostaje **tylko format animowany** (odcinki i Shortsy/rolki z osobnego automatu YouTube, `yt/PROCEDURA-YT.md` na gałęzi `wideo`). Ta procedura dzienna **nie tworzy już żadnych postów** dla Bangli (8252917) ani Ukrytej Lekcji (8254291): bez karuzel, kart, `bangla_photo` i bez generowania zdjęć w Canvie (krok 3a pomijasz w całości). Robisz tylko Market Minute PL + EN. Kroki 1a i 1b (połączenia, wczorajsze statusy) nadal sprawdzasz dla wszystkich czterech marek. Wiersze Bangli i Ukrytej Lekcji w planie dnia i zasady ich treści niżej zostają tylko jako archiwum.
+> **Decyzja Krzyśka z 6.12.2026 (obowiązuje, zastępuje stare zasady Bangli i Ukrytej Lekcji):** na @niewiemalebangla i @ukryta.lekcja **żadnych zdjęć z Canvy ani starych szablonów** (`bangla_carousel`, `bangla_photo`, `ukryta_carousel` – archiwum). Zostają rolki z automatu YouTube (`yt/PROCEDURA-YT.md`, gałąź `wideo`) plus **3–4 karuzele tygodniowo na konto w stylu odcinków YT**: `bangla_yt` i `ukryta_yt` (format niżej). Krok 3a (Canva) pomijasz zawsze.
+>
+> | Dzień | Konto | Typ |
+> |---|---|---|
+> | pn, śr, pt, nd – 18:00 | Bangla | `bangla_yt`, 4–6 slajdów |
+> | wt, czw, sob – 19:00 | Ukryta Lekcja | `ukryta_yt`, 5–8 slajdów |
+>
+> W pozostałe dni na tych kontach nic nie robisz. Treść: **najwyżej 1 karuzela tygodniowo na konto to skrót odcinka YT**, jeśli kanał w ostatnich 7 dniach opublikował odcinek (sprawdź `yt/stan.json` na gałęzi `wideo` albo `getScheduledPosts` z `youtube` i statusem `PUBLISHED`). Skrót: hak, 2–4 najciekawsze fakty z odcinka, ostatni slajd „Cały odcinek: kanał „<nazwa>” na YouTube” (bez linku). Fakty bierzesz ze scenariusza odcinka i jego źródeł. Pozostałe karuzele to **nowe tematy**: Bangla – dziwne historie i ciekawostki (aktualne z 24–48 h albo ponadczasowe, zasady treści Bangli niżej); Ukryta – jedno zjawisko psychologiczne według `yt/ukryta-lekcja/SCHEMAT.md` (hak → „to nie słaba wola, to…” → mechanizm → dowód z badania → ukryta lekcja) albo przypowieść. Tematy nie powtarzają się z ostatnich 30 dni (sprawdź `posts/*/spec.json`) ani z bieżącego odcinka. Kroki 1a i 1b sprawdzasz codziennie dla wszystkich czterech marek. Muzyka w podsumowaniu także dla tych karuzel.
 
 ## Plan dnia (D = dzisiejsza data w Europe/Warsaw)
 
@@ -136,5 +143,31 @@ Teksty mogą mieć `<b>…</b>` (wyróżnienie) i `&nbsp;` (twarda spacja, np. `
 - `bangla_carousel`: od 1 do 4 slajdów, pierwszy zawsze `cover`. `big` (krótki, max ~10 znaków) i `tags` (0–3) są opcjonalne.
 - Okładka Bangla: zamiast `emoji` możesz dać `"hero": "GTA 6"` (duży napis, 1–6 znaków, `hero_size` domyślnie 300). Wtedy nie dawaj `tags`. Hero jest lepszy, gdy temat ma krótką, rozpoznawalną nazwę (gra, firma, liczba). Hero to zwykły tekst naszą czcionką, nigdy logo ani stylizacja cudzej marki.
 - `ukryta_carousel`: karuzela 8–10 slajdów, karta (`genre: karta`) dokładnie 1 slajd z `img` i `fs` 66–76 (twardy limit 10: przy automatycznej publikacji Instagram nie przyjmie więcej, build.py przerwie). Ścieżki `img` są względem `posts/D/`. `fs` domyślnie 64 (okładka 70, slajdy z liczbami lub dłuższym tekstem 54–58). Jeśli build zgłasza „za dużo tekstu”, skróć tekst albo zmniejsz `fs`. W tekście wolno `<em>…</em>` (żółte wyróżnienie) i `<mark>…</mark>` (żółte tło).
+### Karuzele w stylu odcinków YT (od 6.12.2026)
+
+Bez zdjęć: tylko tekst, emoji i rysunki z kodu (`tools/yt_style.py`). Ostatni slajd każdej karuzeli to wezwanie do udostępnienia/zapisu. Pole `src` (źródła) obowiązkowe przy faktach.
+
+```json
+{"type": "bangla_yt", "slug": "czekoladowy-snieg", "time": "18:00", "src": "CBS News, Smithsonian", "caption": "…",
+ "slides": [
+  {"head": "Nagłówek, max ~45 znaków", "sub": "podtytuł (opcjonalnie)", "chip": "dziwne historie", "cards": [["🍫", "kakao"], ["💨", "silny wiatr"], ["🚗", "brązowe auta"]], "stamp": "serio"},
+  {"head": "Co się stało?", "chip": "usterka", "list": [["⚙️", "max 4 wiersze, <b>wyróżnienie</b> na żółto"]]},
+  {"head": "Liczba", "big": "157", "big_label": "krótki podpis", "note": "opcjonalna kartka pod liczbą"},
+  {"head": "Reakcja firmy", "paper_kicker": "oświadczenie, w skrócie", "paper": "Tekst na kartce, <b>wyróżnienie</b>."},
+  {"head": "Wyślij to komuś", "cta": "kto chciałby tam <b>mieszkać</b>", "cta_small": "żart z (chyba)"}
+ ]},
+{"type": "ukryta_yt", "slug": "zimna-woda", "time": "19:00", "src": "Kahneman i in., Psychological Science (1993)", "caption": "…",
+ "slides": [
+  {"title": "dlaczego <em>koniec</em> zmienia całe wspomnienie", "lines": ["max 4–5 krótkich linijek", "słowo-klucz w <em>em</em>"], "pose": "think"},
+  {"kicker": "eksperyment, 1993", "title": "ręka w zimnej wodzie", "box": {"n": "14°C", "l": "przez 60 sekund"}, "lines": ["…"], "pose": "point"},
+  {"title": "która próba gorsza?", "bars": {"a": ["krótsza", "60 s", 60], "b": ["dłuższa", "90 s", 90]}, "lines": ["…"], "pose": "shrug"},
+  {"title": "<em>ukryta lekcja:</em>", "lines": ["…"], "pose": "wave"}
+ ]}
+```
+
+- Bangla: na slajd jedno z: `cards` (1–3), `big`, `list` (≤4), `paper`, `cta`; `stamp` opcjonalnie (`stamp_pos: [x, y]`). Nagłówek z `head` (krótki, wersaliki robią się same).
+- Ukryta: styl tablicy i kredy, małe litery jak w odcinkach, max ~8 słów na linijkę, jedno `<em>` na slajd. Pozy ludzika: `hips`, `point`, `wave`, `shrug`, `think`, `wow`, `none`; `bubble` to dymek przy ludziku. Oznaczenie AI dodaje się samo.
+- build.py ostrzega, gdy tekst wychodzi poza planszę: wtedy skracasz.
+
 - Każdy post może mieć `"review": true`: wtedy idzie do Metricool jako szkic do ręcznego zatwierdzenia zamiast automatycznej publikacji (kiedy, patrz krok 5a).
 - Nazwy `slug`: małe litery, bez polskich znaków, unikalne w danym dniu.

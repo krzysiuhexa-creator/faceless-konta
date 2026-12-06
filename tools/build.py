@@ -15,6 +15,7 @@ from playwright.sync_api import sync_playwright
 
 import templates as T
 import story as S
+import yt_style as Y
 
 REPO_RAW = "https://raw.githubusercontent.com/krzysiuhexa-creator/faceless-konta/main/"
 BLOG = {("mm", "pl"): 8253009, ("mm", "en"): 8253033, ("bangla", "pl"): 8252917, ("ukryta", "pl"): 8254291}
@@ -22,7 +23,7 @@ TZ = "Europe/Warsaw"
 
 # JS: najniższy punkt treści (bez stopki, znaczka, źródła itp.) – do wykrywania przepełnienia
 CHECK_JS = """() => {
-  const skip = '.ft,.pill,.src,.swipe,.disc,.cta,.stat,.fade,.ph,.dots';
+  const skip = '.ft,.pill,.src,.swipe,.disc,.cta,.stat,.fade,.ph,.dots,.logo,.badge,.brand,.chip,.chyba';
   let maxB = 0, maxR = 0;
   document.querySelectorAll('.s *').forEach(el => {
     if (el.closest(skip)) return;
@@ -32,7 +33,7 @@ CHECK_JS = """() => {
   });
   return {bottom: maxB, right: maxR};
 }"""
-LIMIT = {"mm": 1170, "mm_bars": 1235, "mm_stat": 1000, "mm_why": 1000, "bangla": 1130}
+LIMIT = {"yt": 1170, "mm": 1170, "mm_bars": 1235, "mm_stat": 1000, "mm_why": 1000, "bangla": 1130}
 # Ukryta Lekcja: tekst rośnie od dołu w górę, więc pilnujemy GÓRY bloku tekstu (żeby nie zasłonił zdjęcia)
 UL_TOP = {"img": 560, "mid": 120}
 UL_JS = "() => { const r = document.querySelector('.box .div').getBoundingClientRect(); const t = document.querySelector('.t').getBoundingClientRect(); return {top: r.top, right: Math.max(r.right, t.right)}; }"
@@ -117,6 +118,20 @@ def main(spec_path):
                 files.append(rel)
             posts.append({"account": "ukryta", "blogId": BLOG[("ukryta", "pl")], "time": p["time"], "slug": slug, "review": p.get("review", False),
                           "files": files, "caption": p["caption"], "ai": True})
+        elif t in ("bangla_yt", "ukryta_yt"):
+            # karuzele w stylu odcinków YouTube (od 6.12.2026), bez zdjęć
+            n = len(p["slides"])
+            if n > 10:
+                raise SystemExit(f"{slug}: {n} slajdów – Instagram przez API przyjmuje najwyżej 10.")
+            acc = "bangla" if t == "bangla_yt" else "ukryta"
+            fn = Y.bangla_yt_slide if t == "bangla_yt" else Y.ukryta_yt_slide
+            files = []
+            for i, sl in enumerate(p["slides"], 1):
+                rel = f"{acc}/{slug}-{i}.jpg"
+                jobs.append((rel, fn(p, sl, i, n), T.W, T.H, False, "yt"))
+                files.append(rel)
+            posts.append({"account": acc, "blogId": BLOG[(acc, "pl")], "time": p["time"], "slug": slug, "review": p.get("review", False),
+                          "files": files, "caption": p["caption"], "ai": acc == "ukryta"})
         else:
             raise SystemExit(f"Nieznany typ posta: {t}")
 
