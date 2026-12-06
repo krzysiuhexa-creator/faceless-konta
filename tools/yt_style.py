@@ -89,6 +89,8 @@ def _by_cards(cards, top):
 def bangla_yt_slide(p, sl, i, n):
     """sl: head, sub?, chip?, oraz zawartość: cards [[emoji,label]..≤3] | big+big_label | paper (+paper_kicker) | list [[emoji,txt]..≤4] | cta (+cta_small);
     dodatkowo stamp (+stamp_pos [left,top]) i note (paper pod kartami)."""
+    if sl.get("follow"):
+        sl = {"head": "Nie przegap kolejnych", "chip": "", "follow": True}
     head = sl["head"]
     chip = f'<div class="chip"><b>{i:02d}</b>{sl.get("chip", "")}</div>' if sl.get("chip") else ""
     sub = f'<div class="sub">{sl["sub"]}</div>' if sl.get("sub") else ""
@@ -113,6 +115,16 @@ def bangla_yt_slide(p, sl, i, n):
     if sl.get("cta"):
         small = f'<div class="chyba" style="left:50%;top:{top + 520}px;transform:translateX(-50%) rotate(-5deg)">{sl["cta_small"]}</div>' if sl.get("cta_small") else ""
         body += f'<div class="cta" style="top:{top + 180}px">{sl["cta"]}</div>{small}'
+    if sl.get("follow"):
+        body += (f'<div class="card" style="left:90px;right:90px;top:{top + 30}px;height:300px;transform:rotate(-2deg);border-color:{Y}">'
+                 f'<div class="lab" style="font-size:40px;margin:0;color:#9aa0a8">obserwuj na instagramie</div>'
+                 f'<div style="font-weight:900;font-style:italic;font-size:76px;color:{Y};margin-top:10px">@niewiemalebangla</div></div>'
+                 f'<div class="card" style="left:110px;right:110px;top:{top + 390}px;height:300px;transform:rotate(1.5deg)">'
+                 f'<div style="display:flex;align-items:center;gap:26px"><div style="width:110px;height:110px;border-radius:50%;border:6px solid #fff;background:{Y};display:flex;align-items:center;justify-content:center">'
+                 f'<div style="width:0;height:0;border-left:40px solid #111;border-top:25px solid transparent;border-bottom:25px solid transparent;margin-left:10px"></div></div>'
+                 f'<div style="text-align:left"><div class="lab" style="font-size:34px;margin:0;color:#9aa0a8">całe odcinki na youtube</div>'
+                 f'<div style="font-weight:900;font-style:italic;font-size:52px;line-height:1.05">Nie wiem,<br>ale bangla</div></div></div></div>'
+                 f'<div class="chyba" style="left:50%;top:{top + 715}px;transform:translateX(-50%) rotate(-5deg);font-size:34px">dziwne historie co tydzień</div>')
     if sl.get("stamp"):
         x, y = sl.get("stamp_pos", [600, top + 520])
         body += f'<div class="stamp" style="left:{x}px;top:{y}px;font-size:{sl.get("stamp_size", 76)}px;transform:rotate(-12deg)">{sl["stamp"]}</div>'
@@ -184,6 +196,8 @@ def mascot(x, y, pose="hips", s=0.9, flip=False):
 def ukryta_yt_slide(p, sl, i, n):
     """sl: title (Caveat, <em> = żółte), kicker?, lines [str..≤5] (Kalam), dim [indeksy linii przygaszonych]?,
     box {n, l, yellow?} | bars {a:[label,val,h], b:[label,val,h]} | bubble, pose (hips/point/wave/shrug/think/wow/none), fs (wielkość linii)."""
+    if sl.get("follow"):
+        sl = {"title": "chcesz więcej <em>takich lekcji?</em>", "pose": "wave", "follow": True}
     t = sl.get("title", "")
     ts = sl.get("tsize", 104 if len(t) <= 26 else (88 if len(t) <= 44 else 76))
     kick = f'<div class="kick ch">{sl["kicker"]}</div>' if sl.get("kicker") else ""
@@ -213,6 +227,12 @@ def ukryta_yt_slide(p, sl, i, n):
         dim = set(sl.get("dim", []))
         lns = "".join(f'<div class="ln{" dim" if k in dim else ""}">{x}</div>' for k, x in enumerate(sl["lines"]))
         body += f'<div class="lines ch" style="top:{top}px;right:{right}px;font-size:{fs}px">{lns}</div>'
+    if sl.get("follow"):
+        body += (f'<div class="box ch y" style="left:84px;top:{top}px;text-align:left"><div class="l" style="font-size:38px;margin:0;opacity:.8">obserwuj na instagramie</div>'
+                 f'<div class="n" style="font-size:96px;color:{YL}">@ukryta.lekcja</div></div>'
+                 f'<div class="box ch" style="left:84px;top:{top + 270}px;text-align:left"><div class="l" style="font-size:38px;margin:0;opacity:.8">całe odcinki na youtube</div>'
+                 f'<div class="n" style="font-size:84px">▶ Ukryta Lekcja</div></div>'
+                 f'<div class="lines ch" style="top:{top + 540}px;right:{right}px;font-size:46px"><div class="ln dim">co tydzień jedno zjawisko,</div><div class="ln dim">które zmienia, jak myślisz.</div></div>')
     if sl.get("bubble") and has_m:
         body += f'<div class="bub ch" style="right:140px;top:{sl.get("bubble_top", 700)}px">{sl["bubble"]}</div>'
     m = mascot(sl.get("mx", 880), sl.get("my", 820), pose, flip=sl.get("flip", False)) if has_m else ""

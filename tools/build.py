@@ -120,9 +120,11 @@ def main(spec_path):
                           "files": files, "caption": p["caption"], "ai": True})
         elif t in ("bangla_yt", "ukryta_yt"):
             # karuzele w stylu odcinków YouTube (od 6.12.2026), bez zdjęć
+            # ostatni slajd zawsze dokładany automatycznie: obserwuj na IG + kanał na YouTube (decyzja Krzyśka z 6.12.2026)
+            p = dict(p, slides=[sl for sl in p["slides"] if not sl.get("follow")] + [{"follow": True}])
             n = len(p["slides"])
             if n > 10:
-                raise SystemExit(f"{slug}: {n} slajdów – Instagram przez API przyjmuje najwyżej 10.")
+                raise SystemExit(f"{slug}: {n} slajdów (z automatycznym slajdem „obserwuj”) – Instagram przez API przyjmuje najwyżej 10.")
             acc = "bangla" if t == "bangla_yt" else "ukryta"
             fn = Y.bangla_yt_slide if t == "bangla_yt" else Y.ukryta_yt_slide
             files = []

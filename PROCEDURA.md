@@ -15,8 +15,8 @@ Codziennie rano przygotuj i **zaplanuj** posty w Metricool dla czterech kont Krz
 >
 > | Dzień | Konto | Typ |
 > |---|---|---|
-> | pn, śr, pt, nd – 18:00 | Bangla | `bangla_yt`, 4–6 slajdów |
-> | wt, czw, sob – 19:00 | Ukryta Lekcja | `ukryta_yt`, 5–8 slajdów |
+> | pn, śr, pt, nd – 18:00 | Bangla | `bangla_yt`, 4–6 slajdów + automatyczny slajd „obserwuj” |
+> | wt, czw, sob – 19:00 | Ukryta Lekcja | `ukryta_yt`, 5–8 slajdów + automatyczny slajd „obserwuj” |
 >
 > W pozostałe dni na tych kontach nic nie robisz. Treść: **najwyżej 1 karuzela tygodniowo na konto to skrót odcinka YT**, jeśli kanał w ostatnich 7 dniach opublikował odcinek (sprawdź `yt/stan.json` na gałęzi `wideo` albo `getScheduledPosts` z `youtube` i statusem `PUBLISHED`). Skrót: hak, 2–4 najciekawsze fakty z odcinka, ostatni slajd „Cały odcinek: kanał „<nazwa>” na YouTube” (bez linku). Fakty bierzesz ze scenariusza odcinka i jego źródeł. Pozostałe karuzele to **nowe tematy**: Bangla – dziwne historie i ciekawostki (aktualne z 24–48 h albo ponadczasowe, zasady treści Bangli niżej); Ukryta – jedno zjawisko psychologiczne według `yt/ukryta-lekcja/SCHEMAT.md` (hak → „to nie słaba wola, to…” → mechanizm → dowód z badania → ukryta lekcja) albo przypowieść. Tematy nie powtarzają się z ostatnich 30 dni (sprawdź `posts/*/spec.json`) ani z bieżącego odcinka. Kroki 1a i 1b sprawdzasz codziennie dla wszystkich czterech marek. Muzyka w podsumowaniu także dla tych karuzel.
 
@@ -145,7 +145,7 @@ Teksty mogą mieć `<b>…</b>` (wyróżnienie) i `&nbsp;` (twarda spacja, np. `
 - `ukryta_carousel`: karuzela 8–10 slajdów, karta (`genre: karta`) dokładnie 1 slajd z `img` i `fs` 66–76 (twardy limit 10: przy automatycznej publikacji Instagram nie przyjmie więcej, build.py przerwie). Ścieżki `img` są względem `posts/D/`. `fs` domyślnie 64 (okładka 70, slajdy z liczbami lub dłuższym tekstem 54–58). Jeśli build zgłasza „za dużo tekstu”, skróć tekst albo zmniejsz `fs`. W tekście wolno `<em>…</em>` (żółte wyróżnienie) i `<mark>…</mark>` (żółte tło).
 ### Karuzele w stylu odcinków YT (od 6.12.2026)
 
-Bez zdjęć: tylko tekst, emoji i rysunki z kodu (`tools/yt_style.py`). Ostatni slajd każdej karuzeli to wezwanie do udostępnienia/zapisu. Pole `src` (źródła) obowiązkowe przy faktach.
+Bez zdjęć: tylko tekst, emoji i rysunki z kodu (`tools/yt_style.py`). Przedostatni slajd (ostatni w spec) to wezwanie do udostępnienia/zapisu. **Ostatni slajd „obserwuj na Instagramie + całe odcinki na YouTube” build.py dokłada sam** (decyzja Krzyśka z 6.12.2026) – nie wpisuj go do spec i licz go do limitu 10 slajdów. W opisie posta przed hashtagami dopisz linijkę „Obserwuj @<konto> i zajrzyj na kanał „<nazwa>” na YouTube.” Pole `src` (źródła) obowiązkowe przy faktach.
 
 ```json
 {"type": "bangla_yt", "slug": "czekoladowy-snieg", "time": "18:00", "src": "CBS News, Smithsonian", "caption": "…",
