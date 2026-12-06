@@ -102,10 +102,10 @@ def bangla_yt_slide(p, sl, i, n):
         if sl.get("note"):
             body += f'<div class="paper" style="left:120px;right:120px;top:{top + 560}px;transform:rotate(-1deg)">{sl["note"]}</div>'
     if sl.get("big"):
-        body += (f'<div class="big" style="left:50%;top:{top + 90}px;transform:translateX(-50%) rotate(-3deg);font-size:{sl.get("big_size", 170)}px">{sl["big"]}</div>'
-                 f'<div class="biglab" style="left:80px;right:80px;top:{top + 380}px">{sl.get("big_label", "")}</div>')
+        body += (f'<div class="big" style="left:50%;top:{top + 70}px;transform:translateX(-50%) rotate(-3deg);font-size:{sl.get("big_size", 170)}px">{sl["big"]}</div>'
+                 f'<div class="biglab" style="left:80px;right:80px;top:{top + 350}px">{sl.get("big_label", "")}</div>')
         if sl.get("note"):
-            body += f'<div class="paper" style="left:120px;right:120px;top:{top + 560}px;transform:rotate(1deg)">{sl["note"]}</div>'
+            body += f'<div class="paper" style="left:120px;right:120px;top:{top + 460}px;transform:rotate(1deg)">{sl["note"]}</div>'
     if sl.get("paper"):
         k = f'<div class="k">{sl["paper_kicker"]}</div>' if sl.get("paper_kicker") else ""
         body += f'<div class="paper" style="left:90px;right:90px;top:{top + 60}px;transform:rotate(-1.5deg)">{k}{sl["paper"]}</div>'
@@ -204,8 +204,8 @@ def ukryta_yt_slide(p, sl, i, n):
     title = f'<div class="title ch" style="font-size:{ts}px">{t}</div>' if t else ""
     pose = sl.get("pose", "hips")
     has_m = pose != "none"
-    top = sl.get("top", 380)
-    right = 380 if has_m else 84
+    top = sl.get("top", 420)
+    right = 330 if has_m else 84
     body = ""
     if sl.get("box"):
         b = sl["box"]
@@ -223,7 +223,7 @@ def ukryta_yt_slide(p, sl, i, n):
         body += f'<div class="bars ch" style="left:110px;top:{top}px;height:400px">{cols}</div>'
         top += 430
     if sl.get("lines"):
-        fs = sl.get("fs", 54)
+        fs = sl.get("fs", 60)
         dim = set(sl.get("dim", []))
         lns = "".join(f'<div class="ln{" dim" if k in dim else ""}">{x}</div>' for k, x in enumerate(sl["lines"]))
         body += f'<div class="lines ch" style="top:{top}px;right:{right}px;font-size:{fs}px">{lns}</div>'
