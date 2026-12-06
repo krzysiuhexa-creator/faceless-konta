@@ -11,6 +11,8 @@ Codziennie rano przygotuj i **zaplanuj** posty w Metricool dla czterech kont Krz
 
 **Nigdy** nie twórz postów w marce `krzysiuhexa` (blogId 8229647). Posty tworzysz jako zaplanowane z automatyczną publikacją (`draft: false`, `autoPublish: true`, tak robi build.py). Jako szkic (`draft: true`) tylko posty z `review: true`. Skoro nikt nie zatwierdza, jakość pilnujesz sam (krok 5a).
 
+> **Decyzja Krzyśka z 6.12.2026:** na @niewiemalebangla i @ukryta.lekcja zostaje **tylko format animowany** (odcinki i Shortsy/rolki z osobnego automatu YouTube, `yt/PROCEDURA-YT.md` na gałęzi `wideo`). Ta procedura dzienna **nie tworzy już żadnych postów** dla Bangli (8252917) ani Ukrytej Lekcji (8254291): bez karuzel, kart, `bangla_photo` i bez generowania zdjęć w Canvie (krok 3a pomijasz w całości). Robisz tylko Market Minute PL + EN. Kroki 1a i 1b (połączenia, wczorajsze statusy) nadal sprawdzasz dla wszystkich czterech marek. Wiersze Bangli i Ukrytej Lekcji w planie dnia i zasady ich treści niżej zostają tylko jako archiwum.
+
 ## Plan dnia (D = dzisiejsza data w Europe/Warsaw)
 
 | Godzina | Konto | Typ |
