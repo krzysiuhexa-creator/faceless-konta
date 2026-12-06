@@ -1,6 +1,6 @@
 # PROCEDURA-YT: automat odcinków YouTube (Ukryta Lekcja + Nie wiem ale bangla)
 
-Decyzja Krzysia z 22.11.2026: bank tematów akceptowany raz, **publikacja automatyczna z oknem na weto 48 h**. **Decyzja Krzysia z 6.12.2026: 2 odcinki tygodniowo na kanał, 6 Shortsów tygodniowo na kanał (3 z każdego odcinka) i jeden dzień odpoczynku bez niczego na YouTube** (plan tygodnia w pkt 3.13). Jedyny krok ręczny Krzysia: nagranie lektora w ElevenLabs i wrzucenie MP3 do `yt-inbox/` na gałęzi `main`.
+Decyzja Krzysia z 22.11.2026: bank tematów akceptowany raz, publikacja automatyczna. **Decyzja Krzysia z 6.12.2026 (zastępuje okno na weto 48 h i dzień odpoczynku): stały cykl na każdym kanale – scenariusz i produkcja w poniedziałek → odcinek we wtorek, Shortsy śr/czw/pt; scenariusz i produkcja w czwartek → odcinek w piątek, Shortsy sob/nd/pn. Czyli 2 odcinki i 6 Shortsów (także jako rolki na Instagramie) tygodniowo na kanał, w kółko.** Okno na weto to czas między produkcją a publikacją (zwykle ok. 1 dnia). Plan w pkt 3.13. Jedyny krok ręczny Krzysia: nagranie lektora w ElevenLabs i wrzucenie MP3 do `yt-inbox/` na gałęzi `main`.
 
 Odpowiadasz po polsku. Pliki z tej gałęzi (`wideo`) to kod, scenariusze i stan. Gotowe filmy idą na gałąź `media`.
 
@@ -47,7 +47,7 @@ Dla każdego kanału osobno:
 ## 3. Zadanie B: produkcja (codziennie)
 
 1. Wylistuj `yt-inbox/*.mp3` na `main` (`git ls-tree --name-only origin/main yt-inbox/`). Pomiń pliki z listy `przetworzone` w `stan.json`. Brak nowych → zakończ krótko („brak nowych nagrań”), bez podsumowania z listą.
-2. **Max 1 odcinek na przebieg.** Przy kilku nowych plikach weź najstarszy; reszta jutro.
+2. **Max 1 odcinek na kanał w przebiegu** (czyli najwyżej 2: Ukryta + Bangla, żeby oba zdążyły na najbliższy slot). Przy kilku nowych plikach tego samego kanału weź najstarszy; reszta jutro. Renderuj kanały po kolei.
 3. **Dopasowanie nagrania:** pobierz plik (`git show "origin/main:yt-inbox/<plik>" > /tmp/x.mp3`; nazwę zawsze w cudzysłowie, bywają spacje i `&`). Jeśli w `yt/<kanał>/odc<N>/granice.json` oczekującego odcinka pole `nagranie` = nazwa tego pliku, to jest ten odcinek (granice już policzone i sprawdzone). W przeciwnym razie dla każdego oczekującego odcinka uruchom `python3 -I yt/narzedzia/granice.py /tmp/x.mp3 yt/<kanał>/odc<N>/lektor.txt /tmp/granice-<kanał>.json "<plik>"`. Pasuje odcinek z `"ocena": "ok"` (dwa „ok” → mniejsza `mediana_odchylenia`; podpowiedź z nazwy: „Oscar” = Bangla, „yooyo” = Ukryta Lekcja). **Nigdy nie dopasowuj po samej liczbie długich pauz:** ElevenLabs v4 potrafi w części nagrania zrobić z `[long pause]` pauzę tak krótką jak zwykła przerwa między zdaniami (tak było w odc. 2 Ukrytej), a zwykła pauza w zdaniu bywa dłuższa od pauzy po tagu (odc. 2 Bangla). Nie pasuje do niczego → nic nie produkuj, dopisz plik do `przetworzone` z `blad`, a w podsumowaniu podaj `powod`/`stosunki` i co poprawić.
 4. **Folder odcinka:** Bangla: skopiuj wszystkie `.py` + `finish.sh` z `odc1`, zamień ścieżki `/odc1` → `/odc<N>`. Ukryta: skopiuj `.py` + `finish.sh` z **`odc2`** (ciszszy szum tła, Shortsy metodą kadrowania, `finish.sh` z −14 LUFS), zamień `/odc2` → `/odc<N>`; `boards.py` i tak piszesz od nowa. Nagranie → `odc<N>/glos/lektor.mp3`, tekst → plik TXT, z którego czyta `align.py`. Ustaw w `align.py` liczbę fragmentów i pierwsze fragmenty sekcji. **Granice fragmentów bierzesz z `granice.json`:** w `align.py` zamień wybór najdłuższych pauz (`longp = sorted(sorted(...)[:NF - 1])` i ewentualny `assert ... > 1.0`) na `longp = [tuple(p) for p in json.load(open("<ścieżka>/granice.json"))["pauzy"]]`.
 5. `align.py` → sprawdź tempo (zn/s) i tryb mapowania każdego fragmentu.
@@ -62,15 +62,15 @@ Dla każdego kanału osobno:
 12. **Pliki na `media`:** `media/<kanał>-yt-odc<N>/` → `film.mp4`, `miniaturka.jpg`, `short-s1..3.mp4`, `lektor.mp3`. Commit + push. Adresy: `https://raw.githubusercontent.com/krzysiuhexa-creator/faceless-konta/refs/heads/media/media/<kanał>-yt-odc<N>/<plik>` (sprawdź curl → 200).
 13. **Metricool** (Ukryta: blogId `8254291`; Bangla: blogId `8252917`), `createScheduledPost`, `autoPublish: true`, `draft: false` (wyjątek: niepewny fakt, czyli podany jako pewny bez 2 źródeł i bez zastrzeżenia w lektorze → `draft: true` i powód w podsumowaniu; rozbieżność źródeł nazwana wprost w lektorze to nie wyjątek, patrz pkt 0):
     - **Odcinek:** tylko `youtube`; `youtubeData = {title, type:"video", privacy:"public", tags, category:"EDUCATION", madeForKids:false, isAiGeneratedContent:true}`; `text` = opis z `opis.txt`; `videoThumbnailUrl` = miniaturka (jeśli błąd `VIDEO_THUMBNAIL_NOT_APPLICABLE`, wyślij jeszcze raz bez niej i zapisz to w podsumowaniu).
-    - **Plan tygodnia (decyzja 6.12.2026, Europe/Warsaw):**
+    - **Cykl (decyzja 6.12.2026, Europe/Warsaw), taki sam na obu kanałach:**
 
-      | Kanał | Odcinki 18:00 | Shortsy | Dzień odpoczynku |
-      |---|---|---|---|
-      | Ukryta | **środa i niedziela** | 17:30: po odcinku z niedzieli pn, wt, śr; po odcinku ze środy czw, pt, nd | **sobota** (nic na YT) |
-      | Bangla | **wtorek i sobota** | 19:00: po odcinku z wtorku śr, pt, sob; po odcinku z soboty nd, pn, wt | **czwartek** (nic na YT) |
+      | Slot odcinka (18:00) | Shortsy tego odcinka | Godz. Shortsów |
+      |---|---|---|
+      | **wtorek** | środa, czwartek, piątek | Ukryta 17:30, Bangla 19:00 |
+      | **piątek** | sobota, niedziela, poniedziałek | Ukryta 17:30, Bangla 19:00 |
 
-    - **Termin (okno na weto):** pierwszy wolny slot odcinka ≥ 48 h od teraz (sprawdź `getScheduledPosts`, czy slot nie jest zajęty przez poprzedni odcinek).
-    - **Shortsy:** 3 kolejne **dni Shortsów** po odcinku według tabeli (dzień odpoczynku zawsze pomijasz); Ukryta **17:30**, Bangla **19:00**; `providers` youtube + instagram; `youtubeData {title …#shorts, type:"short", privacy:"public", tags, category:"EDUCATION", madeForKids:false, isAiGeneratedContent:true}`; `instagramData {type:"REEL", showReelOnFeed:true, isAiGenerated:true}`; opis z CTA do całego odcinka na kanale YouTube.
+    - **Termin:** najbliższy wolny slot odcinka (wtorek lub piątek 18:00), który jest **co najmniej 6 h** po utworzeniu posta (sprawdź `getScheduledPosts`, czy slot nie jest zajęty przez poprzedni odcinek tego kanału). Produkcja z poniedziałku idzie na wtorek, z czwartku na piątek; spóźnione nagranie przesuwa odcinek na kolejny slot.
+    - **Shortsy:** 3 dni z tabeli dla slotu, w którym wychodzi odcinek; Ukryta **17:30**, Bangla **19:00**; `providers` youtube + instagram; `youtubeData {title …#shorts, type:"short", privacy:"public", tags, category:"EDUCATION", madeForKids:false, isAiGeneratedContent:true}`; `instagramData {type:"REEL", showReelOnFeed:true, isAiGenerated:true}`; opis z CTA do całego odcinka na kanale YouTube.
     - Przed utworzeniem sprawdź `getScheduledPosts` danej marki: nie twórz drugi raz tego samego i nie wstawiaj Shortsa na zajętą godzinę (wtedy dzień później).
     - Po utworzeniu potwierdź `getScheduledPosts`.
 14. **Zapis:** kod, scenariusz i `granice.json` odcinka do `yt/<kanał>/odc<N>/` (bez mp4/wav/mp3), `stan.json`: kanałowi `oczekuje = null`, dopisz do `odcinki` (odc, tytul, data publikacji, id postów Metricool), plik do `przetworzone`; w `tematy.md` `[zrobione odcN]`. Commit + push `wideo`.
