@@ -1,6 +1,6 @@
 # Nie wiem, ale bangla – „Dziwne historie” #4: wojna, w której zginęła tylko świnia
 
-Status: **czeka na nagranie** (cykl automatu z 6.12.2026: scenariusz w poniedziałek → odcinek we wtorek 18:00). 33 fragmenty, 640 słów (4281 znaków), czyli ok. 4.6 min lektora (głos: „Oscar – Energetic, Direct”, Eleven v4).
+Status: **zaplanowany w Metricool na 8.12.2026 18:00** (nagranie 7.12, produkcja tego samego dnia). 33 fragmenty, 640 słów (4281 znaków), czyli ok. 4.6 min lektora (głos: „Oscar – Energetic, Direct”, Eleven v4).
 
 **Tytuł (polecam pierwszy):**
 1. USA i Wielka Brytania prawie poszły na wojnę. O świnię.
@@ -125,7 +125,7 @@ Status: **czeka na nagranie** (cykl automatu z 6.12.2026: scenariusz w poniedzia
 
 ## Źródła (do opisu)
 - National Park Service, San Juan Island National Historical Park: „The Pig War” (15.06.1859, świnia Kompanii Zatoki Hudsona w ogródku, traktat 1846 „środkiem kanału”, dwa kanały: Haro i Rosario, Pickett z 64 żołnierzami 27.07, rozkaz Douglasa: usunąć Picketta, unikając starcia, 461 Amerykanów i 14 armat pod koniec sierpnia, słowa Baynesa, gen. Scott w październiku, wspólna okupacja 12 lat, Traktat Waszyngtoński 1871, Wilhelm I, komisja w Genewie, decyzja 21.10.1872, wymarsz Brytyjczyków 25.11.1872, jedyna ofiara: świnia).
-- NPS: „Lyman Cutlar Homestead” (nie pierwsza wizyta świni, żądanie 100 $, groźba aresztu, ok. 16 osadników).
+- NPS: strona o gospodarstwie farmera z tej historii (nie pierwsza wizyta świni, żądanie 100 $, groźba aresztu, ok. 16 osadników).
 - HistoryLink.org, Essay 5037: Pig War (świnia zarządcy farmy Kompanii, osadnicy proszą o ochronę wojska, Pickett z 66 żołnierzami, pięć brytyjskich okrętów i 2140 ludzi, 461 Amerykanów i 14 armat, obozy: amerykański na południu, angielski na północy, decyzja 21.10.1872 na korzyść USA, wymarsz 25.11.1872, Pickett później generałem Konfederacji).
 - The Canadian Encyclopedia: The Pig War (oferta 10 $, groźba aresztu, 64 żołnierzy, ponad 1000 Brytyjczyków w połowie sierpnia, słowa Baynesa, Scott w październiku 1859, komisja w Genewie, brak ofiar wśród ludzi, 14–30 osadników).
 - Smithsonian Magazine: „Boar War” (żądanie 100 $, ok. 2000 Brytyjczyków, Scott, wspólna okupacja, Pickett w Konfederacji).

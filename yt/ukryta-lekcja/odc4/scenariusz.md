@@ -1,6 +1,6 @@
 # Ukryta Lekcja, odcinek 4: „dlaczego zapominasz, po co wszedłeś do pokoju”
 
-Status: **czeka na nagranie** (cykl automatu z 6.12.2026: scenariusz w poniedziałek → odcinek we wtorek 18:00). 32 fragmenty, 754 słowa (4659 znaków), czyli ok. 5.0 min lektora (głos: klon „yooyo”, Eleven v4).
+Status: **zaplanowany w Metricool na 8.12.2026 18:00** (nagranie 7.12, produkcja tego samego dnia). 32 fragmenty, 754 słowa (4659 znaków), czyli ok. 5.0 min lektora (głos: klon „yooyo”, Eleven v4).
 
 **Tytuł:** dlaczego zapominasz, po co wszedłeś do pokoju
 **Miniatura:** maskotka stoi w progu otwartych drzwi, nad dziurką od klucza pusty dymek; żółtą kredą „PO CO?”.

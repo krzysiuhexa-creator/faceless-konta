@@ -1,0 +1,1153 @@
+{
+ "total": 327.816,
+ "frags": [
+  {
+   "id": 1,
+   "text": "Siedzisz na kanapie i nagle sobie przypominasz: ładowarka. Jest w kuchni. Wstajesz i idziesz.",
+   "t0": 0.5,
+   "t1": 6.884,
+   "map": [
+    [
+     0,
+     47,
+     0.5,
+     2.9737
+    ],
+    [
+     48,
+     58,
+     3.38927,
+     4.06034
+    ],
+    [
+     59,
+     73,
+     4.43937,
+     5.14506
+    ],
+    [
+     74,
+     93,
+     5.61379,
+     6.883587
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 2,
+   "text": "Wchodzisz do kuchni. Stajesz na środku. I nic. Pustka. Patrzysz na lodówkę, jakby to ona miała ci podpowiedzieć.",
+   "t0": 7.964,
+   "t1": 15.443,
+   "map": [
+    [
+     0,
+     20,
+     7.963587,
+     8.914577000000001
+    ],
+    [
+     21,
+     39,
+     9.259047,
+     10.286737
+    ],
+    [
+     40,
+     46,
+     10.835487,
+     11.315767
+    ],
+    [
+     47,
+     54,
+     11.694467,
+     12.149067
+    ],
+    [
+     55,
+     112,
+     12.770467,
+     15.443499000000001
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 3,
+   "text": "Na wszelki wypadek ją otwierasz. Zamykasz. Wracasz na kanapę. I dopiero tam: no tak, ładowarka.",
+   "t0": 15.973,
+   "t1": 23.044,
+   "map": [
+    [
+     0,
+     32,
+     15.973498999999999,
+     17.407398999999998
+    ],
+    [
+     33,
+     42,
+     17.794098999999996,
+     18.394298999999997
+    ],
+    [
+     43,
+     61,
+     18.848799,
+     19.784898999999996
+    ],
+    [
+     62,
+     76,
+     20.173299,
+     20.954099
+    ],
+    [
+     77,
+     95,
+     21.413798999999997,
+     23.044387999999998
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": false
+  },
+  {
+   "id": 4,
+   "text": "Znasz to? Prawie każdy to zna. I prawie każdy myśli wtedy to samo: chyba coś mi się w głowie psuje.",
+   "t0": 24.124,
+   "t1": 30.465,
+   "map": [
+    [
+     0,
+     9,
+     24.124387999999996,
+     24.663787999999997
+    ],
+    [
+     10,
+     30,
+     25.150487999999996,
+     26.264087999999997
+    ],
+    [
+     31,
+     66,
+     26.600487999999995,
+     28.450087999999997
+    ],
+    [
+     67,
+     99,
+     28.873487999999995,
+     30.465004999999994
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 5,
+   "text": "Dziś: dlaczego zapominasz, po co wszedłeś do pokoju. I co zrobić, żeby myśl przeszła z tobą przez próg.",
+   "t0": 31.545,
+   "t1": 37.824,
+   "map": [
+    [
+     0,
+     5,
+     31.545004999999993,
+     31.938804999999995
+    ],
+    [
+     6,
+     52,
+     32.375704999999996,
+     34.707905
+    ],
+    [
+     53,
+     103,
+     35.075604999999996,
+     37.823798
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 6,
+   "text": "Najpierw dobra wiadomość. To nie skleroza i nie brak skupienia. To twój mózg robi porządki. Tylko trochę za wcześnie.",
+   "t0": 38.904,
+   "t1": 46.209,
+   "map": [
+    [
+     0,
+     25,
+     38.90379799999999,
+     40.252797999999984
+    ],
+    [
+     26,
+     63,
+     40.62489799999999,
+     42.715397999999986
+    ],
+    [
+     64,
+     91,
+     43.122497999999986,
+     44.608297999999984
+    ],
+    [
+     92,
+     117,
+     44.979297999999986,
+     46.20871599999998
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 7,
+   "text": "Wyobraź sobie teatr. Twój dzień to przedstawienie, a każda chwila to osobna scena. Na scenie stoją rekwizyty: to, co robisz, o czym myślisz i co masz zrobić za minutę.",
+   "t0": 47.289,
+   "t1": 58.014,
+   "map": [
+    [
+     0,
+     20,
+     47.28871599999998,
+     48.38421599999998
+    ],
+    [
+     20,
+     46,
+     48.79661599999998,
+     50.19321599999998
+    ],
+    [
+     46,
+     83,
+     50.47151599999998,
+     52.43531599999998
+    ],
+    [
+     83,
+     110,
+     52.89021599999998,
+     54.35851599999998
+    ],
+    [
+     110,
+     141,
+     54.74151599999998,
+     56.38701599999998
+    ],
+    [
+     141,
+     167,
+     56.66781599999998,
+     58.01381399999998
+    ]
+   ],
+   "mode": "proporcja (4 zdań / 6 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 8,
+   "text": "Kiedy scena się kończy, opada kurtyna. Ekipa szybko zgarnia rekwizyty za kulisy, żeby zrobić miejsce na nowe. Nic nie ginie. Leży po prostu z tyłu, gdzie trudniej sięgnąć.",
+   "t0": 59.094,
+   "t1": 70.108,
+   "map": [
+    [
+     0,
+     40,
+     59.09381399999998,
+     61.28631399999998
+    ],
+    [
+     40,
+     106,
+     61.717613999999976,
+     65.31871399999997
+    ],
+    [
+     106,
+     119,
+     65.77411399999998,
+     66.49471399999999
+    ],
+    [
+     119,
+     162,
+     66.84641399999998,
+     69.16041399999997
+    ],
+    [
+     162,
+     171,
+     69.61971399999999,
+     70.10837599999999
+    ]
+   ],
+   "mode": "proporcja (4 zdań / 5 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 9,
+   "text": "A drzwi? Dla mózgu drzwi to właśnie kurtyna. Nowy pokój, nowa scena. A twoja ładowarka zostaje za kulisami tej poprzedniej.",
+   "t0": 71.188,
+   "t1": 78.578,
+   "map": [
+    [
+     0,
+     39,
+     71.18837599999999,
+     73.31197599999999
+    ],
+    [
+     39,
+     70,
+     73.70617599999999,
+     75.38397599999999
+    ],
+    [
+     70,
+     123,
+     75.75987599999999,
+     78.577891
+    ]
+   ],
+   "mode": "proporcja (4 zdań / 3 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 10,
+   "text": "Psychologowie nazywają taką kurtynę granicą zdarzenia. Mózg tnie ciągły dzień na kawałki, bo tak łatwiej go ogarnąć. A drzwi to bardzo wyraźne cięcie.",
+   "t0": 79.658,
+   "t1": 89.334,
+   "map": [
+    [
+     0,
+     54,
+     79.657891,
+     82.608091
+    ],
+    [
+     55,
+     116,
+     83.074291,
+     86.79759100000001
+    ],
+    [
+     117,
+     150,
+     87.159891,
+     89.334328
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 11,
+   "text": "Sprawdził to amerykański psycholog Gabriel Radvansky z Uniwersytetu Notre Dame ze swoim zespołem. W 2011 roku opisali trzy eksperymenty ze studentami.",
+   "t0": 90.414,
+   "t1": 99.621,
+   "map": [
+    [
+     0,
+     97,
+     90.41432800000001,
+     95.55282800000002
+    ],
+    [
+     98,
+     150,
+     95.97142800000002,
+     99.62083200000001
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 12,
+   "text": "W pierwszym ludzie chodzili po wirtualnym budynku z pięćdziesięcioma pięcioma pokojami. Brali przedmiot z jednego stołu i odnosili go na następny. Czasem przez drzwi, a czasem na tę samą odległość, tylko w obrębie jednego pokoju.",
+   "t0": 100.151,
+   "t1": 113.164,
+   "map": [
+    [
+     0,
+     12,
+     100.15083200000002,
+     100.78093200000002
+    ],
+    [
+     12,
+     84,
+     101.09173200000002,
+     104.71733200000003
+    ],
+    [
+     84,
+     147,
+     105.15653200000003,
+     108.33483200000003
+    ],
+    [
+     147,
+     166,
+     108.74483200000003,
+     109.67183200000002
+    ],
+    [
+     166,
+     229,
+     109.99283200000002,
+     113.16360100000003
+    ]
+   ],
+   "mode": "proporcja (3 zdań / 5 kawałków)",
+   "board_first": false
+  },
+  {
+   "id": 13,
+   "text": "Po drodze pytano ich, co niosą albo co przed chwilą odłożyli. Po przejściu przez drzwi mylili się wyraźnie częściej. W niektórych pomiarach nawet dwa, trzy razy częściej. Mimo że droga była taka sama.",
+   "t0": 114.244,
+   "t1": 126.323,
+   "map": [
+    [
+     0,
+     62,
+     114.24360100000004,
+     117.56960100000003
+    ],
+    [
+     62,
+     83,
+     118.04060100000004,
+     119.13760100000003
+    ],
+    [
+     83,
+     113,
+     119.43360100000004,
+     121.03460100000004
+    ],
+    [
+     113,
+     166,
+     121.39460100000004,
+     124.19560100000004
+    ],
+    [
+     166,
+     200,
+     124.54460100000004,
+     126.32344200000004
+    ]
+   ],
+   "mode": "proporcja (4 zdań / 5 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 14,
+   "text": "Potem to samo w prawdziwych pokojach. Przedmioty schowane w pudełkach, prawdziwe drzwi. Efekt się powtórzył.",
+   "t0": 127.403,
+   "t1": 133.335,
+   "map": [
+    [
+     0,
+     37,
+     127.40344200000006,
+     129.20744200000007
+    ],
+    [
+     38,
+     87,
+     129.55844200000007,
+     131.97344200000003
+    ],
+    [
+     88,
+     108,
+     132.37844200000006,
+     133.33465300000006
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 15,
+   "text": "A w trzecim eksperymencie część osób wracała do pokoju, w którym wszystko się zaczęło. I co? Pamięć wcale się nie poprawiała. Liczyło się to, przez ile nowych drzwi przeszli, a nie to, gdzie stali.",
+   "t0": 133.865,
+   "t1": 145.371,
+   "map": [
+    [
+     0,
+     84,
+     133.86465300000003,
+     138.15565300000003
+    ],
+    [
+     84,
+     91,
+     138.56565300000005,
+     138.91465300000004
+    ],
+    [
+     91,
+     122,
+     139.41965300000004,
+     140.97265300000004
+    ],
+    [
+     122,
+     172,
+     141.32165300000003,
+     143.87165300000004
+    ],
+    [
+     172,
+     197,
+     144.15665300000006,
+     145.37101800000005
+    ]
+   ],
+   "mode": "proporcja (4 zdań / 5 kawałków)",
+   "board_first": false
+  },
+  {
+   "id": 16,
+   "text": "Dla uczciwości: w 2021 roku inny zespół powtórzył to w goglach wirtualnej rzeczywistości. Efekt pojawił się tylko wtedy, kiedy ludzie mieli w głowie coś jeszcze, na przykład liczyli przy tym wstecz.",
+   "t0": 146.451,
+   "t1": 158.697,
+   "map": [
+    [
+     0,
+     13,
+     146.451018,
+     147.24201800000003
+    ],
+    [
+     13,
+     103,
+     147.600018,
+     152.68201800000003
+    ],
+    [
+     103,
+     167,
+     152.95901800000001,
+     156.600018
+    ],
+    [
+     167,
+     198,
+     156.94301800000002,
+     158.69727700000004
+    ]
+   ],
+   "mode": "proporcja (3 zdań / 4 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 17,
+   "text": "Czyli drzwi szkodzą najbardziej, kiedy głowa jest zapchana. A powiedzmy szczerze: kiedy nie jest?",
+   "t0": 159.227,
+   "t1": 165.26,
+   "map": [
+    [
+     0,
+     59,
+     159.22727700000002,
+     162.579277
+    ],
+    [
+     60,
+     81,
+     163.130277,
+     163.956277
+    ],
+    [
+     82,
+     97,
+     164.419277,
+     165.260027
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": false
+  },
+  {
+   "id": 18,
+   "text": "Dobra wiadomość: kurtyny nie zatrzymasz. Ale możesz przenieść rekwizyt na nową scenę. Są na to trzy sposoby.",
+   "t0": 166.34,
+   "t1": 173.137,
+   "map": [
+    [
+     0,
+     16,
+     166.340027,
+     167.167027
+    ],
+    [
+     17,
+     40,
+     167.54702699999999,
+     168.92202699999999
+    ],
+    [
+     41,
+     85,
+     169.292027,
+     171.536027
+    ],
+    [
+     86,
+     108,
+     171.934027,
+     173.13710199999997
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 19,
+   "text": "Sposób pierwszy: zanim przejdziesz przez próg, powiedz cel na głos. Krótko. Ładowarka.",
+   "t0": 174.217,
+   "t1": 180.071,
+   "map": [
+    [
+     0,
+     17,
+     174.21710199999995,
+     175.08910199999997
+    ],
+    [
+     17,
+     41,
+     175.54010199999996,
+     176.77210199999996
+    ],
+    [
+     41,
+     64,
+     177.14710199999996,
+     178.32810199999997
+    ],
+    [
+     64,
+     73,
+     178.62110199999995,
+     179.03810199999995
+    ],
+    [
+     73,
+     86,
+     179.41910199999995,
+     180.07114099999995
+    ]
+   ],
+   "mode": "proporcja (4 zdań / 5 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 20,
+   "text": "Psychologowie z kanadyjskiego Uniwersytetu Waterloo nazywają to efektem produkcji. W serii badań z 2010 roku słowa przeczytane na głos ludzie pamiętali wyraźnie lepiej niż te przeczytane po cichu.",
+   "t0": 180.601,
+   "t1": 192.807,
+   "map": [
+    [
+     0,
+     82,
+     180.60114099999993,
+     185.17714099999992
+    ],
+    [
+     83,
+     196,
+     185.64914099999993,
+     192.80687599999993
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": false
+  },
+  {
+   "id": 21,
+   "text": "Wypowiedziane słowo wyróżnia się z tła jak rekwizyt z jaskrawą naklejką. Ekipa za kurtyną go nie przeoczy. Zadanie na dziś: przy trzech wyjściach z pokoju powiedz półgłosem jedno słowo, po co idziesz.",
+   "t0": 193.337,
+   "t1": 206.352,
+   "map": [
+    [
+     0,
+     79,
+     193.3368759999999,
+     197.6878759999999
+    ],
+    [
+     79,
+     114,
+     198.1258759999999,
+     199.9978759999999
+    ],
+    [
+     114,
+     129,
+     200.5598759999999,
+     201.3868759999999
+    ],
+    [
+     129,
+     155,
+     201.8028759999999,
+     203.2378759999999
+    ],
+    [
+     155,
+     187,
+     203.5718759999999,
+     205.3048759999999
+    ],
+    [
+     187,
+     200,
+     205.6688759999999,
+     206.3519169999999
+    ]
+   ],
+   "mode": "proporcja (4 zdań / 6 kawałków)",
+   "board_first": false
+  },
+  {
+   "id": 22,
+   "text": "Sposób drugi: przez próg przechodź z jedną rzeczą w głowie. Nie z ładowarką, mailem do szefa i listą zakupów naraz.",
+   "t0": 207.432,
+   "t1": 214.834,
+   "map": [
+    [
+     0,
+     13,
+     207.43191699999988,
+     208.19491699999986
+    ],
+    [
+     14,
+     59,
+     208.66791699999987,
+     211.04691699999987
+    ],
+    [
+     60,
+     115,
+     211.43991699999987,
+     214.83408299999988
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 23,
+   "text": "Pamiętasz badanie z 2021 roku? Drzwi mieszały w pamięci dopiero wtedy, gdy głowa była zajęta czymś jeszcze. Zadanie: zanim wstaniesz, zapisz resztę spraw na kartce albo w telefonie. Do drzwi idziesz z jedną.",
+   "t0": 215.364,
+   "t1": 229.592,
+   "map": [
+    [
+     0,
+     42,
+     215.36408299999985,
+     217.82908299999986
+    ],
+    [
+     42,
+     78,
+     218.29008299999984,
+     220.31808299999983
+    ],
+    [
+     78,
+     110,
+     220.60708299999985,
+     222.47408299999984
+    ],
+    [
+     110,
+     118,
+     222.97408299999984,
+     223.45608299999984
+    ],
+    [
+     118,
+     134,
+     223.86208299999984,
+     224.77608299999983
+    ],
+    [
+     134,
+     178,
+     225.04008299999984,
+     227.55908299999984
+    ],
+    [
+     178,
+     207,
+     227.95108299999984,
+     229.59185899999986
+    ]
+   ],
+   "mode": "proporcja (5 zdań / 7 kawałków)",
+   "board_first": false
+  },
+  {
+   "id": 24,
+   "text": "Sposób trzeci, kiedy już stoisz w kuchni i nie wiesz po co. Nie zawracaj od razu. Wróć głową, nie nogami.",
+   "t0": 230.672,
+   "t1": 237.745,
+   "map": [
+    [
+     0,
+     14,
+     230.67185899999984,
+     231.49585899999983
+    ],
+    [
+     14,
+     55,
+     231.91385899999983,
+     234.17685899999984
+    ],
+    [
+     55,
+     73,
+     234.63385899999983,
+     235.69385899999983
+    ],
+    [
+     73,
+     105,
+     235.99885899999984,
+     237.74486999999982
+    ]
+   ],
+   "mode": "proporcja (3 zdań / 4 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 25,
+   "text": "W 1979 roku psycholog Steven Smith sprawdzał, jak ludzie przypominają sobie słowa w innym pokoju niż ten, w którym się ich uczyli. Ci, którzy najpierw wyobrazili sobie tamten pierwszy pokój, przypominali sobie tyle samo, co osoby badane na miejscu.",
+   "t0": 238.275,
+   "t1": 253.916,
+   "map": [
+    [
+     0,
+     61,
+     238.2748699999998,
+     241.95186999999981
+    ],
+    [
+     61,
+     144,
+     242.2228699999998,
+     247.1748699999998
+    ],
+    [
+     144,
+     248,
+     247.7148699999998,
+     253.9155909999998
+    ]
+   ],
+   "mode": "proporcja (2 zdań / 3 kawałków)",
+   "board_first": false
+  },
+  {
+   "id": 26,
+   "text": "Liczy się scena, a nie miejsce. Zadanie: następnym razem zamknij oczy na trzy sekundy. Gdzie siedziałeś? Co robiłeś? O czym pomyślałeś tuż przed wstaniem? Bardzo często rekwizyt wraca sam.",
+   "t0": 254.446,
+   "t1": 267.481,
+   "map": [
+    [
+     0,
+     31,
+     254.44559099999978,
+     256.3555909999998
+    ],
+    [
+     32,
+     40,
+     256.84159099999977,
+     257.31759099999977
+    ],
+    [
+     41,
+     86,
+     257.77959099999975,
+     260.3555909999998
+    ],
+    [
+     87,
+     104,
+     260.7925909999998,
+     261.6125909999998
+    ],
+    [
+     105,
+     116,
+     261.9365909999998,
+     262.6125909999998
+    ],
+    [
+     117,
+     154,
+     263.0275909999998,
+     264.8685909999998
+    ],
+    [
+     155,
+     188,
+     265.3385909999997,
+     267.48078399999974
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": false
+  },
+  {
+   "id": 27,
+   "text": "Maskotka gra w teatrze. Ma jedną rolę: w trzecim akcie wejść na scenę i podać królowi list.",
+   "t0": 268.561,
+   "t1": 274.743,
+   "map": [
+    [
+     0,
+     23,
+     268.56078399999984,
+     269.94178399999987
+    ],
+    [
+     24,
+     38,
+     270.2507839999999,
+     271.1147839999999
+    ],
+    [
+     39,
+     91,
+     271.4777839999999,
+     274.74310799999984
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 28,
+   "text": "Pierwszy akt, drugi akt. Kurtyna w górę, kurtyna w dół. Maskotka biega za kulisami, przestawia krzesła, pomaga przy dekoracjach.",
+   "t0": 275.273,
+   "t1": 283.179,
+   "map": [
+    [
+     0,
+     29,
+     275.27310799999987,
+     276.8371079999999
+    ],
+    [
+     29,
+     59,
+     277.1631079999999,
+     278.8051079999999
+    ],
+    [
+     59,
+     87,
+     279.24910799999986,
+     280.7271079999999
+    ],
+    [
+     87,
+     128,
+     281.0041079999999,
+     283.1785889999999
+    ]
+   ],
+   "mode": "proporcja (3 zdań / 4 kawałków)",
+   "board_first": false
+  },
+  {
+   "id": 29,
+   "text": "Trzeci akt. Wchodzi na scenę, staje przed królem. I nie pamięta po co. List ma w kieszeni, ale w głowie pustka. Cała sala czeka.",
+   "t0": 284.259,
+   "t1": 293.308,
+   "map": [
+    [
+     0,
+     12,
+     284.2585889999999,
+     284.91658899999993
+    ],
+    [
+     12,
+     28,
+     285.2805889999999,
+     286.1315889999999
+    ],
+    [
+     28,
+     47,
+     286.3935889999999,
+     287.3785889999999
+    ],
+    [
+     47,
+     67,
+     287.82758899999993,
+     288.8795889999999
+    ],
+    [
+     67,
+     85,
+     289.3825889999999,
+     290.3605889999999
+    ],
+    [
+     85,
+     106,
+     290.6435889999999,
+     291.75058899999993
+    ],
+    [
+     106,
+     128,
+     292.1695889999999,
+     293.3075389999999
+    ]
+   ],
+   "mode": "proporcja (5 zdań / 7 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 30,
+   "text": "Wtedy zamyka oczy i cofa się w myślach. Garderoba. Lustro. Ktoś wręcza jej kopertę i mówi: trzeci akt. Sięga do kieszeni. Podaje list. Sala bije brawo.",
+   "t0": 293.838,
+   "t1": 305.019,
+   "map": [
+    [
+     0,
+     40,
+     293.83753899999994,
+     296.35453899999993
+    ],
+    [
+     40,
+     65,
+     296.79553899999996,
+     298.31453899999997
+    ],
+    [
+     65,
+     91,
+     298.71353899999997,
+     300.33253899999994
+    ],
+    [
+     91,
+     103,
+     300.614539,
+     301.32553899999994
+    ],
+    [
+     103,
+     132,
+     301.73853899999995,
+     303.530539
+    ],
+    [
+     132,
+     151,
+     303.871539,
+     305.019251
+    ]
+   ],
+   "mode": "proporcja (8 zdań / 6 kawałków)",
+   "board_first": false
+  },
+  {
+   "id": 31,
+   "text": "Ukryta lekcja: nic nie zgubiłeś. Ta myśl czeka za kurtyną. Czasem wystarczy na chwilę wrócić do sceny, na której się pojawiła.",
+   "t0": 306.099,
+   "t1": 313.984,
+   "map": [
+    [
+     0,
+     14,
+     306.09925100000004,
+     306.91425100000004
+    ],
+    [
+     14,
+     68,
+     307.304251,
+     310.28925100000004
+    ],
+    [
+     68,
+     126,
+     310.74625100000003,
+     313.983981
+    ]
+   ],
+   "mode": "proporcja (4 zdań / 3 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 32,
+   "text": "Następnym razem, kiedy staniesz w kuchni z pustką w głowie, nie martw się. To tylko zmiana sceny. A w następnym odcinku: dlaczego wydaje ci się, że wszyscy na ciebie patrzą.",
+   "t0": 315.064,
+   "t1": 325.816,
+   "map": [
+    [
+     0,
+     57,
+     315.06398100000007,
+     318.05998100000005
+    ],
+    [
+     57,
+     71,
+     318.3879810000001,
+     319.0799810000001
+    ],
+    [
+     71,
+     95,
+     319.4699810000001,
+     320.7549810000001
+    ],
+    [
+     95,
+     119,
+     321.47998100000007,
+     322.6809810000001
+    ],
+    [
+     119,
+     173,
+     323.0229810000001,
+     325.8157361020409
+    ]
+   ],
+   "mode": "proporcja (4 zdań / 5 kawałków)",
+   "board_first": true
+  }
+ ]
+}

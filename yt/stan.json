@@ -5,14 +5,7 @@
     "glos": "klon „yooyo”, Eleven v4",
     "sloty_odcinka": "wtorek i piątek 18:00 (od 6.12.2026, ≥ 2 h po utworzeniu posta)",
     "sloty_shortsow": "17:30: po wtorku śr/czw/pt, po piątku sob/nd/pn",
-    "oczekuje": {
-      "odc": 4,
-      "fragmenty": 32,
-      "tytul": "dlaczego zapominasz, po co wszedłeś do pokoju",
-      "scenariusz": "yt/ukryta-lekcja/odc4/scenariusz.md",
-      "lektor": "yt/ukryta-lekcja/odc4/lektor.txt",
-      "od": "2026-12-07"
-    },
+    "oczekuje": null,
     "odcinki": [
       {
         "odc": 1,
@@ -55,6 +48,22 @@
           "2026-12-05 17:30",
           "2026-12-06 17:30"
         ]
+      },
+      {
+        "odc": 4,
+        "tytul": "dlaczego zapominasz, po co wszedłeś do pokoju",
+        "publikacja": "2026-12-08 18:00 (automat, Metricool; produkcja 7.12 na prośbę Krzysia)",
+        "odcinek_metricool": 458391729,
+        "shortsy_metricool": [
+          458392419,
+          458392442,
+          458392473
+        ],
+        "shortsy_daty": [
+          "2026-12-09 17:30",
+          "2026-12-10 17:30",
+          "2026-12-11 17:30"
+        ]
       }
     ]
   },
@@ -63,14 +72,7 @@
     "glos": "„Oscar – Energetic, Direct”, Eleven v4",
     "sloty_odcinka": "wtorek i piątek 18:00 (od 6.12.2026, ≥ 2 h po utworzeniu posta)",
     "sloty_shortsow": "19:00: po wtorku śr/czw/pt, po piątku sob/nd/pn",
-    "oczekuje": {
-      "odc": 4,
-      "fragmenty": 33,
-      "tytul": "USA i Wielka Brytania prawie poszły na wojnę. O świnię.",
-      "scenariusz": "yt/bangla/odc4/scenariusz.md",
-      "lektor": "yt/bangla/odc4/lektor.txt",
-      "od": "2026-12-07"
-    },
+    "oczekuje": null,
     "odcinki": [
       {
         "odc": 1,
@@ -113,6 +115,22 @@
           "2026-12-07 19:00",
           "2026-12-08 19:00"
         ]
+      },
+      {
+        "odc": 4,
+        "tytul": "USA i Wielka Brytania prawie poszły na wojnę. O świnię.",
+        "publikacja": "2026-12-08 18:00 (automat, Metricool; produkcja 7.12 na prośbę Krzysia)",
+        "odcinek_metricool": 458391783,
+        "shortsy_metricool": [
+          458392507,
+          458392528,
+          458392562
+        ],
+        "shortsy_daty": [
+          "2026-12-09 19:00",
+          "2026-12-10 19:00",
+          "2026-12-11 19:00"
+        ]
       }
     ]
   },
@@ -140,6 +158,18 @@
       "kanal": "bangla",
       "odc": 3,
       "data": "2026-12-02"
+    },
+    {
+      "plik": "ElevenLabs_2026-12-07T19_37_13_yooyo_ivc_s49_sim100_v4.mp3",
+      "kanal": "ukryta-lekcja",
+      "odc": 4,
+      "data": "2026-12-07"
+    },
+    {
+      "plik": "ElevenLabs_2026-12-07T19_41_09_Oscar - Energetic & Direct_pvc_s49_sim100_v4.mp3",
+      "kanal": "bangla",
+      "odc": 4,
+      "data": "2026-12-07"
     }
   ]
 }
