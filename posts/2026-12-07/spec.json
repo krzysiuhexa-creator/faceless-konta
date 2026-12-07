@@ -1,0 +1,333 @@
+{
+ "date": "2026-12-07",
+ "posts": [
+  {
+   "type": "mm_carousel",
+   "slug": "handel-23h",
+   "time": "08:30",
+   "pl": {
+    "tag": "GIEŁDA",
+    "date": "07.12.2026",
+    "src": "Źródła: Morgan Lewis, Yahoo Finance, Chip Dispatch, Newzino, BigGo",
+    "caption": "Giełda w USA prawie przestała spać 🌙📈\n\nW nocy z niedzieli na poniedziałek Nasdaq, NYSE Arca i kilka mniejszych giełd ruszyły z handlem akcjami 23 godziny na dobę, od poniedziałku do piątku. Nocna sesja trwa od 21:00 do 4:00 czasu nowojorskiego, czyli od 3:00 do 10:00 czasu polskiego. Codziennie jest godzina przerwy, a w weekend handlu nadal nie ma.\n\nGłówna giełda NYSE zostaje przy dotychczasowych godzinach. Na razie nocny handel to niewielka część rynku: ok. 0,9% obrotu akcjami w USA.\n\nPrzesuń 👉\n\nŹródła: Morgan Lewis, Yahoo Finance, Chip Dispatch, Newzino, BigGo Finance\nInformacja, nie porada inwestycyjna.\n\n#gielda #wallstreet #nasdaq #inwestowanie #rynki",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WALL STREET",
+      "title": "Akcje w USA handlowane 23 godziny na dobę",
+      "big": "23/5",
+      "big_label": "godziny na dobę / dni w tygodniu, start 6.12",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Co się zmieniło",
+      "items": [
+       "Start: noc z niedzieli na poniedziałek (6/7.12)",
+       "Nocna sesja: <b>3:00–10:00</b> czasu polskiego",
+       "Codziennie 1 godzina przerwy technicznej",
+       "Weekend bez zmian: handlu nadal brak"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Kto handluje nocą",
+      "items": [
+       "Nasdaq, NYSE Arca, Cboe EDGX, MEMX i 24X",
+       "Główna giełda NYSE zostaje przy starych godzinach",
+       "Nocą ceny w paśmie <b>±20%</b> od ceny odniesienia"
+      ],
+      "stat": "≈0,9%",
+      "stat_label": "tyle obrotu akcjami w USA przypadało dotąd na noc"
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Inwestorzy z Azji i Europy mogą handlować w swoich godzinach. Ale nocą obroty są na razie <b>małe</b>, więc ceny mogą się mocniej wahać."
+     }
+    ]
+   },
+   "en": {
+    "tag": "STOCKS",
+    "date": "Dec 7, 2026",
+    "src": "Sources: Morgan Lewis, Yahoo Finance, Chip Dispatch, Newzino, BigGo",
+    "caption": "Wall Street barely sleeps now 🌙📈\n\nOn Sunday night, Nasdaq, NYSE Arca and a few smaller exchanges started trading US stocks 23 hours a day, Monday through Friday. The overnight session runs from 9 PM to 4 AM ET. There's a one-hour daily pause, and still no trading on weekends.\n\nThe main NYSE keeps its usual hours. For now, overnight trading is a small slice of the market: about 0.9% of US stock volume.\n\nSwipe 👉\n\nSources: Morgan Lewis, Yahoo Finance, Chip Dispatch, Newzino, BigGo Finance\nInformation, not financial advice.\n\n#stocks #wallstreet #nasdaq #investing #markets",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WALL STREET",
+      "title": "US stocks now trade 23 hours a day",
+      "big": "23/5",
+      "big_label": "hours a day / days a week, from Dec 6",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "What changed",
+      "items": [
+       "Launch: Sunday night, Dec 6",
+       "Overnight session: <b>9 PM–4 AM ET</b>",
+       "One-hour technical pause every day",
+       "Weekends unchanged: still no trading"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Who trades overnight",
+      "items": [
+       "Nasdaq, NYSE Arca, Cboe EDGX, MEMX and 24X",
+       "The main NYSE keeps its old hours",
+       "Overnight prices capped at <b>±20%</b> of a reference price"
+      ],
+      "stat": "≈0.9%",
+      "stat_label": "share of US stock volume traded overnight so far"
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "Investors in Asia and Europe can trade in their own hours. But overnight volume is still <b>thin</b>, so prices can swing more."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "sroda-fed-nvidia",
+   "time": "12:00",
+   "pl": {
+    "tag": "GOSPODARKA",
+    "date": "07.12.2026",
+    "src": "Źródła: Kalshi (za: Investin), Pomegra, Wisevoter, FNArena, Tradingkey",
+    "caption": "Środa 9.12 to najważniejszy dzień tygodnia na rynkach 🗓️🇺🇸\n\nTego dnia amerykański bank centralny (Fed) ogłosi decyzję w sprawie stóp. Dziś ich przedział to 3,75–4,00%. Rynki wyceniają na ok. 94–95% podwyżkę o 0,25 pp, do 4,00–4,25%. W tle inflacja: wskaźnik PCE w październiku wyniósł 3,8% rok do roku.\n\nTego samego dnia mija termin, do którego Nvidia chce złożyć opóźniony raport kwartalny. W piątek kurs spółki spadł o 7,81%.\n\nPrzesuń 👉\n\nŹródła: Kalshi (za: Investin), Pomegra, Wisevoter, FNArena, Tradingkey, Portfolio Terminal\nInformacja, nie porada inwestycyjna.\n\n#fed #stopyprocentowe #nvidia #gielda #rynki",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "TEN TYDZIEŃ",
+      "title": "Środa 9.12: decyzja Fedu i raport Nvidii",
+      "big": "≈94%",
+      "big_label": "szans na podwyżkę stóp w USA wg rynku (6.12)",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Fed: co wiadomo",
+      "items": [
+       "Dziś przedział stóp: <b>3,75–4,00%</b>",
+       "Rynek wycenia podwyżkę o 0,25 pp, do 4,00–4,25%",
+       "Inflacja PCE w październiku: <b>3,8%</b> r/r"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Nvidia: termin raportu",
+      "items": [
+       "Raportu kwartalnego (10-Q) nie złożyła na czas",
+       "Chce go złożyć <b>do środy 9.12</b>",
+       "W piątek 4.12 kurs spadł o 7,81%"
+      ],
+      "stat": "≈5%",
+      "stat_label": "rentowność 10-letnich obligacji USA (piątek)"
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Wyższe stopy w USA zwykle <b>umacniają dolara</b> i ciążą akcjom oraz krypto. Środa może poruszyć rynkami także w Polsce."
+     }
+    ]
+   },
+   "en": {
+    "tag": "ECONOMY",
+    "date": "Dec 7, 2026",
+    "src": "Sources: Kalshi (via Investin), Pomegra, Wisevoter, FNArena, Tradingkey",
+    "caption": "Wednesday, Dec 9 is the big day for markets this week 🗓️🇺🇸\n\nThe Federal Reserve announces its rate decision that day. The current range is 3.75–4.00%. Markets price a roughly 94–95% chance of a 0.25-point hike to 4.00–4.25%. In the background: PCE inflation hit 3.8% year over year in October.\n\nThe same day is Nvidia's target date to file its delayed quarterly report. The stock fell 7.81% on Friday.\n\nSwipe 👉\n\nSources: Kalshi (via Investin), Pomegra, Wisevoter, FNArena, Tradingkey, Portfolio Terminal\nInformation, not financial advice.\n\n#fed #interestrates #nvidia #stocks #markets",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "THIS WEEK",
+      "title": "Wednesday, Dec 9: the Fed and Nvidia's report",
+      "big": "≈94%",
+      "big_label": "market-implied odds of a US rate hike (Dec 6)",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "The Fed: what we know",
+      "items": [
+       "Current range: <b>3.75–4.00%</b>",
+       "Markets price a 0.25-pt hike to 4.00–4.25%",
+       "October PCE inflation: <b>3.8%</b> YoY"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Nvidia: filing deadline",
+      "items": [
+       "Missed the deadline for its 10-Q report",
+       "Plans to file <b>by Wednesday, Dec 9</b>",
+       "Stock fell 7.81% on Friday, Dec 4"
+      ],
+      "stat": "≈5%",
+      "stat_label": "US 10-year Treasury yield (Friday)"
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "Higher US rates usually <b>lift the dollar</b> and weigh on stocks and crypto. Wednesday could move markets worldwide."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_numbers",
+   "slug": "btc-odbicie",
+   "time": "15:30",
+   "pl": {
+    "tag": "KRYPTO",
+    "date": "07.12.2026",
+    "kicker": "BITCOIN W LICZBACH",
+    "value": "≈46&#8239;000&nbsp;$",
+    "value_label": "stan na 7.12, ok. 2:00: ponad 46 tys. $",
+    "chart": {
+     "points": [
+      40907,
+      46000
+     ],
+     "labels": [
+      "dołek, sob. 5.12",
+      "pon. 7.12, 2:00"
+     ]
+    },
+    "rows": [
+     [
+      "vs 24 h wcześniej",
+      "ponad +6%",
+      "upc"
+     ],
+     [
+      "Ethereum",
+      "ponad 1400 $",
+      "upc"
+     ],
+     [
+      "Dołek z soboty",
+      "ok. 40,9 tys. $",
+      "dn"
+     ]
+    ],
+    "src": "Źródła: CoinMarketCap (za: IT Times), Phemex, Bloomberg, CoinDesk",
+    "caption": "Bitcoin odbija po weekendowym tąpnięciu 📊🪙\n\nW poniedziałek ok. 2:00 czasu polskiego bitcoin kosztował ponad 46 tys. $, o ponad 6% więcej niż dobę wcześniej. Ethereum wróciło powyżej 1400 $.\n\nW sobotę 5.12 BTC na chwilę spadł do ok. 40,9 tys. $. Odbicie zbiegło się z uspokajającymi sygnałami w sprawie zagrożeń AI dla szyfrowania. Rynek wciąż jest bardzo nerwowy.\n\nJak myślisz, to trwałe odbicie? 👇\n\nŹródła: CoinMarketCap (za: IT Times), Phemex, Bloomberg, CoinDesk\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #krypto #btc #ethereum #rynki"
+   },
+   "en": {
+    "tag": "CRYPTO",
+    "date": "Dec 7, 2026",
+    "kicker": "BITCOIN BY THE NUMBERS",
+    "value": "≈$46,000",
+    "value_label": "as of Dec 7, ~2 AM CET: above $46K",
+    "chart": {
+     "points": [
+      40907,
+      46000
+     ],
+     "labels": [
+      "low, Sat Dec 5",
+      "Mon Dec 7, 2 AM"
+     ]
+    },
+    "rows": [
+     [
+      "vs 24h earlier",
+      "over +6%",
+      "upc"
+     ],
+     [
+      "Ethereum",
+      "above $1,400",
+      "upc"
+     ],
+     [
+      "Saturday low",
+      "about $40.9K",
+      "dn"
+     ]
+    ],
+    "src": "Sources: CoinMarketCap (via IT Times), Phemex, Bloomberg, CoinDesk",
+    "caption": "Bitcoin bounces back after the weekend slide 📊🪙\n\nAround 2 AM CET on Monday, bitcoin traded above $46K, up more than 6% from a day earlier. Ether climbed back above $1,400.\n\nOn Saturday, Dec 5, BTC briefly fell to about $40.9K. The rebound came as concerns about AI threats to encryption eased. The market is still very jumpy.\n\nDo you think this bounce will last? 👇\n\nSources: CoinMarketCap (via IT Times), Phemex, Bloomberg, CoinDesk\nInformation, not financial advice.\n\n#bitcoin #crypto #btc #ethereum #markets"
+   }
+  },
+  {
+   "type": "bangla_yt",
+   "slug": "wojna-z-emu",
+   "time": "18:00",
+   "src": "Britannica, History Hit, NatGeo",
+   "caption": "W 1932 r. Australia wysłała wojsko na wojnę z ptakami. I przegrała 🪖🐦\n\nOk. 20 000 emu weszło na pola pszenicy w Australii Zachodniej. Na ptaki ruszyło wojsko z dwoma karabinami maszynowymi Lewis i 10 000 naboi. Stada się rozbiegały, karabin się zaciął, a ciężarówka nie dawała rady w pościgu.\n\nNa koniec dowódca, major Meredith, chwalił przeciwnika: według niego emu szły na karabiny maszynowe „niezniszczalne jak czołgi”. A dziś emu razem z kangurem trzyma herb Australii.\n\nCały odcinek: kanał „Nie wiem, ale bangla” na YouTube.\n\nWyślij to komuś, kto zawsze mówi, że da radę ze wszystkim 👇\n\nŹródła: Encyclopaedia Britannica, History Hit, National Geographic, Wikipedia, Parlament Australii\n\nObserwuj @niewiemalebangla i zajrzyj na kanał „Nie wiem, ale bangla” na YouTube.\n\n#historia #ciekawostki #emu #australia #niewiemalebangla",
+   "slides": [
+    {
+     "head": "Wojna z emu, 1932",
+     "sub": "Australia wysłała wojsko na ptaki",
+     "chip": "dziwne historie",
+     "cards": [
+      [
+       "🪖",
+       "2 karabiny maszynowe"
+      ],
+      [
+       "📦",
+       "10 000 naboi"
+      ],
+      [
+       "🪶",
+       "ok. 20 000 emu"
+      ]
+     ],
+     "stamp": "serio"
+    },
+    {
+     "head": "Co poszło nie tak?",
+     "chip": "runda 1",
+     "list": [
+      [
+       "🌾",
+       "Emu weszły na <b>pola pszenicy</b>"
+      ],
+      [
+       "💨",
+       "Stada <b>rozbiegały się</b> na boki"
+      ],
+      [
+       "⚙️",
+       "Przy zasadzce <b>karabin się zaciął</b>"
+      ],
+      [
+       "🚚",
+       "Ciężarówka za wolna, <b>celować się nie dało</b>"
+      ]
+     ]
+    },
+    {
+     "head": "Major był pod wrażeniem",
+     "chip": "zwrot",
+     "paper_kicker": "major Meredith o emu, w skrócie",
+     "paper": "Szły na karabiny maszynowe <b>niezniszczalne jak czołgi</b>."
+    },
+    {
+     "head": "Wynik meczu",
+     "chip": "koniec",
+     "big": "1:0",
+     "big_label": "dla emu (chyba)",
+     "note": "Dziś emu razem z kangurem trzyma <b>herb Australii</b>."
+    },
+    {
+     "head": "Cały odcinek",
+     "chip": "youtube",
+     "paper_kicker": "cała historia, obie rundy",
+     "paper": "Kanał <b>„Nie wiem, ale bangla”</b> na YouTube."
+    },
+    {
+     "head": "Wyślij to komuś",
+     "cta": "kto zawsze mówi, że <b>da radę</b> ze wszystkim",
+     "cta_small": "nawet z emu"
+    }
+   ]
+  }
+ ]
+}
