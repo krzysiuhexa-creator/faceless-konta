@@ -1,0 +1,368 @@
+{
+ "date": "2026-12-08",
+ "posts": [
+  {
+   "type": "mm_carousel",
+   "slug": "tesla-spacex",
+   "time": "08:30",
+   "pl": {
+    "tag": "BIZNES",
+    "date": "08.12.2026",
+    "mood": "down",
+    "src": "Źródła: ABC News, Fox Business, StockTitan, Motley Fool",
+    "caption": "Tesla i SpaceX nie będą jedną firmą. Przynajmniej na razie 🚗🚀\n\nW poniedziałek przed sesją Tesla podała w raporcie do amerykańskiej komisji SEC, że rozmowy o połączeniu ze SpaceX się zakończyły. Specjalne komitety obu spółek nie doszły do porozumienia co do warunków, m.in. wyceny, i zostały rozwiązane.\n\nKurs Tesli spadł tego dnia o 10,36%. Cała Wall Street była na minusie: Nasdaq stracił ok. 1,5%, a Nvidia 5,7%. W środę 9.12 rynek czeka na decyzję Fedu w sprawie stóp.\n\nPrzesuń 👉\n\nŹródła: ABC News, Fox Business, StockTitan, Motley Fool\nInformacja, nie porada inwestycyjna.\n\n#tesla #spacex #gielda #wallstreet #rynki",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "TESLA × SPACEX",
+      "title": "Tesla i SpaceX kończą rozmowy o połączeniu",
+      "big": "−10,4%",
+      "big_label": "kurs Tesli w poniedziałek 7.12",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "Co się stało",
+      "items": [
+       "Tesla podała to w raporcie do SEC przed sesją",
+       "Brak zgody co do warunków, m.in. <b>wyceny</b>",
+       "Specjalne komitety obu spółek rozwiązano"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Wall Street w poniedziałek",
+      "items": [
+       "Nasdaq <b>ok. −1,5%</b>",
+       "S&P 500 ok. −1,0%",
+       "Dow Jones ok. −0,7%",
+       "Nvidia −5,7%"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Połączenie dwóch firm Elona Muska na razie upadło. Teraz rynek czeka na <b>środową decyzję Fedu</b> (9.12)."
+     }
+    ]
+   },
+   "en": {
+    "tag": "BUSINESS",
+    "date": "Dec 8, 2026",
+    "mood": "down",
+    "src": "Sources: ABC News, Fox Business, StockTitan, Motley Fool",
+    "caption": "Tesla and SpaceX won't become one company. At least not for now 🚗🚀\n\nBefore Monday's open, Tesla said in an SEC filing that merger talks with SpaceX had ended. The special committees of both companies couldn't agree on terms, including valuation, and were dissolved.\n\nTesla stock fell 10.36% that day. All of Wall Street was in the red: the Nasdaq lost about 1.5% and Nvidia 5.7%. On Wednesday, Dec 9, markets await the Fed's rate decision.\n\nSwipe 👉\n\nSources: ABC News, Fox Business, StockTitan, Motley Fool\nInformation, not financial advice.\n\n#tesla #spacex #stocks #wallstreet #markets",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "TESLA × SPACEX",
+      "title": "Tesla and SpaceX end merger talks",
+      "big": "−10.4%",
+      "big_label": "Tesla stock on Monday, Dec 7",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "What happened",
+      "items": [
+       "Tesla disclosed it in an SEC filing before the open",
+       "No agreement on terms, including <b>valuation</b>",
+       "Both companies' special committees dissolved"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Wall Street on Monday",
+      "items": [
+       "Nasdaq <b>about −1.5%</b>",
+       "S&P 500 about −1.0%",
+       "Dow Jones about −0.7%",
+       "Nvidia −5.7%"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "A combination of two Elon Musk companies is off the table for now. Next up: the <b>Fed decision on Wednesday</b> (Dec 9)."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "wig20-4200",
+   "time": "12:00",
+   "pl": {
+    "tag": "GPW",
+    "date": "08.12.2026",
+    "src": "Źródła: Biznes24 (PAP), Inwestycje.pl, XYZ",
+    "caption": "WIG20 zamknął poniedziałek powyżej 4200 pkt 📈🇵🇱\n\nIndeks największych spółek GPW wzrósł 7.12 o 0,57%, do 4208,02 pkt. Szeroki WIG zyskał 0,37%. W górę ciągnęły spółki handlowe: Pepco (+2,9%), LPP (+2,8%) i Modivo (+2,0%). Najmocniej traciły energetyczne Tauron (−2,6%) i PGE (−1,9%).\n\nMniejsze spółki lekko spadały: mWIG40 −0,18%, sWIG80 −0,23%. Największy obrót był na akcjach Allegro: 347 mln zł.\n\nPrzesuń 👉\n\nŹródła: Biznes24 (PAP), Inwestycje.pl, XYZ\nInformacja, nie porada inwestycyjna.\n\n#gpw #wig20 #gielda #inwestowanie #rynki",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "GPW",
+      "title": "WIG20 zamknął się powyżej 4200 pkt",
+      "big": "+0,57%",
+      "big_label": "WIG20 w poniedziałek 7.12: 4208 pkt",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Kto ciągnął w górę",
+      "items": [
+       "Pepco <b>+2,9%</b>",
+       "LPP +2,8%",
+       "Modivo +2,0%"
+      ],
+      "stat": "347 mln zł",
+      "stat_label": "obrót akcjami Allegro, najwyższy na sesji"
+     },
+     {
+      "kind": "bullets",
+      "title": "Kto ciążył",
+      "items": [
+       "Tauron <b>−2,6%</b>",
+       "PGE −1,9%",
+       "mWIG40 −0,18%, sWIG80 −0,23%"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Duże spółki rosły, mniejsze lekko traciły. Rosły głównie <b>spółki handlowe</b>, słabsza była energetyka."
+     }
+    ]
+   },
+   "en": {
+    "tag": "POLAND",
+    "date": "Dec 8, 2026",
+    "src": "Sources: Biznes24 (PAP), Inwestycje.pl, XYZ",
+    "caption": "Poland's WIG20 closed Monday above 4,200 points 📈🇵🇱\n\nThe index of Warsaw's largest companies rose 0.57% on Dec 7, to 4,208.02. The broad WIG gained 0.37%. Retailers led the way: Pepco (+2.9%), LPP (+2.8%) and Modivo (+2.0%). Utilities Tauron (−2.6%) and PGE (−1.9%) fell the most.\n\nSmaller companies slipped: mWIG40 −0.18%, sWIG80 −0.23%. Allegro had the highest turnover: PLN 347M.\n\nSwipe 👉\n\nSources: Biznes24 (PAP), Inwestycje.pl, XYZ\nInformation, not financial advice.\n\n#poland #wig20 #stocks #investing #markets",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WARSAW STOCK EXCHANGE",
+      "title": "WIG20 closes above 4,200 points",
+      "big": "+0.57%",
+      "big_label": "WIG20 on Monday, Dec 7: 4,208",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Who led the gains",
+      "items": [
+       "Pepco <b>+2.9%</b>",
+       "LPP +2.8%",
+       "Modivo +2.0%"
+      ],
+      "stat": "PLN 347M",
+      "stat_label": "Allegro turnover, the session's highest"
+     },
+     {
+      "kind": "bullets",
+      "title": "Who weighed",
+      "items": [
+       "Tauron <b>−2.6%</b>",
+       "PGE −1.9%",
+       "mWIG40 −0.18%, sWIG80 −0.23%"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "Large caps rose while smaller stocks slipped. <b>Retailers</b> led, while utilities lagged."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_numbers",
+   "slug": "btc-tydzien-fed",
+   "time": "15:30",
+   "pl": {
+    "tag": "KRYPTO",
+    "date": "08.12.2026",
+    "kicker": "BITCOIN W LICZBACH",
+    "value": "≈47&#8239;100&nbsp;$",
+    "value_label": "stan na 8.12, ok. 4:50 (CoinDesk)",
+    "chart": {
+     "points": [
+      126080,
+      40844,
+      47137
+     ],
+     "labels": [
+      "rekord, X 2025",
+      "dołek, sob. 5.12",
+      "wt. 8.12, 4:50"
+     ]
+    },
+    "rows": [
+     [
+      "Dołek z soboty 5.12",
+      "ok. 40,8 tys. $",
+      "dn"
+     ],
+     [
+      "Od sobotniego dołka",
+      "ok. +15%",
+      "upc"
+     ],
+     [
+      "Miniony tydzień",
+      "ok. −23%",
+      "dn"
+     ],
+     [
+      "Od rekordu z X 2025",
+      "ok. −63%",
+      "dn"
+     ]
+    ],
+    "src": "Źródła: CoinDesk, crypto.news, Motley Fool",
+    "caption": "Bitcoin przed tygodniem decyzji 📊🪙\n\nWe wtorek ok. 4:50 czasu polskiego bitcoin kosztował ok. 47,1 tys. $. To ok. 15% więcej niż w sobotni dołek (ok. 40,8 tys. $), ale wciąż ok. 63% mniej niż rekord z października 2025 r. (ok. 126 tys. $). Miniony tydzień BTC zakończył spadkiem o ok. 23%.\n\nW środę 9.12 Fed ogłosi decyzję w sprawie stóp procentowych w USA.\n\nJak myślisz, co zrobi bitcoin po decyzji Fedu? 👇\n\nŹródła: CoinDesk, crypto.news, Motley Fool\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #krypto #btc #fed #rynki"
+   },
+   "en": {
+    "tag": "CRYPTO",
+    "date": "Dec 8, 2026",
+    "kicker": "BITCOIN BY THE NUMBERS",
+    "value": "≈$47,100",
+    "value_label": "as of Dec 8, ~4:50 AM CET (CoinDesk)",
+    "chart": {
+     "points": [
+      126080,
+      40844,
+      47137
+     ],
+     "labels": [
+      "record, Oct 2025",
+      "low, Sat Dec 5",
+      "Tue Dec 8, 4:50"
+     ]
+    },
+    "rows": [
+     [
+      "Saturday low, Dec 5",
+      "about $40.8K",
+      "dn"
+     ],
+     [
+      "From Saturday's low",
+      "about +15%",
+      "upc"
+     ],
+     [
+      "Last week",
+      "about −23%",
+      "dn"
+     ],
+     [
+      "From Oct 2025 record",
+      "about −63%",
+      "dn"
+     ]
+    ],
+    "src": "Sources: CoinDesk, crypto.news, Motley Fool",
+    "caption": "Bitcoin heads into a big week 📊🪙\n\nAround 4:50 AM CET on Tuesday, bitcoin traded at about $47.1K. That's roughly 15% above Saturday's low (about $40.8K), but still about 63% below the October 2025 record (about $126K). BTC ended last week down about 23%.\n\nOn Wednesday, Dec 9, the Fed announces its US rate decision.\n\nWhat do you think bitcoin does after the Fed? 👇\n\nSources: CoinDesk, crypto.news, Motley Fool\nInformation, not financial advice.\n\n#bitcoin #crypto #btc #fed #markets"
+   }
+  },
+  {
+   "type": "ukryta_yt",
+   "slug": "efekt-ikea",
+   "time": "19:00",
+   "src": "Norton, Mochon, Ariely, Journal of Consumer Psychology (2012)",
+   "caption": "Dlaczego to, co robisz samodzielnie, wydaje ci się lepsze, niż jest? 🪛\n\nTo efekt IKEA. W badaniu z 2012 r. osoby, które same złożyły proste pudełko z IKEA, chciały za nie zapłacić średnio o 63% więcej niż osoby, które dostały takie samo, ale gotowe. Z origami było podobnie: twórcy wyceniali swoje figurki prawie tak wysoko jak dzieła ekspertów.\n\nJest jeden warunek. Kto przerwał składanie przed końcem, cenił pudełko wyraźnie niżej. Wysiłek dodaje wartości dopiero wtedy, gdy rzecz jest skończona.\n\nTo dlatego tak bronimy swoich pomysłów, projektów i krzywych półek. Czasem warto zapytać kogoś z boku, ile to naprawdę jest warte.\n\nŹródła: Norton, Mochon, Ariely, „The IKEA effect: When labor leads to love”, Journal of Consumer Psychology (2012); Wikipedia: IKEA effect\n\nObserwuj @ukryta.lekcja i zajrzyj na kanał „Ukryta Lekcja” na YouTube.\n\n#ukrytalekcja #psychologia #efektikea #nawyki #motywacja",
+   "slides": [
+    {
+     "title": "dlaczego <em>twoja</em> krzywa półka jest najpiękniejsza",
+     "lines": [
+      "skręcasz ją trzy godziny.",
+      "jedna śrubka zostaje.",
+      "a i tak jej nie oddasz."
+     ],
+     "pose": "think"
+    },
+    {
+     "title": "to nie <em>gust.</em>",
+     "lines": [
+      "to efekt ikea.",
+      "bardziej cenimy to,",
+      "co zrobiliśmy sami."
+     ],
+     "pose": "point"
+    },
+    {
+     "kicker": "eksperyment, 2012",
+     "title": "pudełka z ikea",
+     "box": {
+      "n": "52",
+      "l": "osoby w badaniu"
+     },
+     "lines": [
+      "jedni składali sami.",
+      "drudzy dostali gotowe.",
+      "potem licytowali."
+     ],
+     "pose": "point"
+    },
+    {
+     "title": "kto dał więcej?",
+     "bars": {
+      "a": [
+       "gotowe",
+       "0,48 $",
+       48
+      ],
+      "b": [
+       "złożone samemu",
+       "0,78 $",
+       78
+      ]
+     },
+     "lines": [
+      "o <em>63%</em> więcej za to samo pudełko."
+     ],
+     "pose": "wow"
+    },
+    {
+     "kicker": "drugi test: origami",
+     "title": "papierowe figurki",
+     "lines": [
+      "twórcy za swoje: 0,23 $.",
+      "inni za te same: 0,05 $.",
+      "za mistrzowskie: 0,27 $.",
+      "swoje wycenili <em>prawie jak mistrz.</em>"
+     ],
+     "pose": "shrug"
+    },
+    {
+     "title": "ale jest <em>haczyk</em>",
+     "lines": [
+      "kto nie dokończył składania,",
+      "cenił pudełko niżej.",
+      "liczy się skończona praca."
+     ],
+     "pose": "think"
+    },
+    {
+     "title": "<em>ukryta lekcja:</em>",
+     "lines": [
+      "kochamy to,",
+      "w co włożyliśmy pracę.",
+      "kończ, co zaczynasz.",
+      "a swoje oceniaj z dystansem."
+     ],
+     "pose": "wave"
+    },
+    {
+     "title": "wyślij to komuś,",
+     "lines": [
+      "kto od lat broni",
+      "swojego <em>krzywego regału.</em>"
+     ],
+     "pose": "wave"
+    }
+   ]
+  }
+ ]
+}
