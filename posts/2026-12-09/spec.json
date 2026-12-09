@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-09",
+ "posts": [
+  {"type": "mm_carousel", "slug": "modivo-cvc", "time": "08:30",
+   "pl": {"tag": "GPW", "date": "09.12.2026", "mood": "down",
+     "src": "Źródła: komunikat Modivo (XTB, Forex Club), XYZ, Investing.com (ISBnews)",
+     "caption": "Modivo oddaje połowę HalfPrice. Giełda nie była zachwycona 🛍️📉\n\nW poniedziałek po sesji Modivo (dawniej CCC) ogłosiło wstępne porozumienie z funduszem CVC Capital Partners. Powstanie wspólna spółka 50/50, do której trafią sieci HalfPrice i ShockPrice. Cały segment wyceniono na 5 mld zł (EV), z możliwością wzrostu do 5,5 mld zł przy dobrych wynikach w 2027 r. Porozumienie nie jest wiążące, a spółka nie podała, ile gotówki dostanie.\n\nWe wtorek kurs Modivo na otwarciu rósł, ale sesję zakończył spadkiem o ponad 9%. Cały WIG20 stracił 1,64%, do 4138,85 pkt. LPP spadło o 3,07%.\n\nPrzesuń 👉\n\nŹródła: komunikat Modivo (za XTB i Forex Club), XYZ, Investing.com (ISBnews), Biznes24\nInformacja, nie porada inwestycyjna.\n\n#gpw #modivo #halfprice #wig20 #gielda",
+     "slides": [
+      {"kind": "cover", "kicker": "MODIVO × CVC", "title": "Modivo oddaje połowę HalfPrice funduszowi CVC", "big": "5 mld zł", "big_label": "wycena segmentu off-price (EV, 100%)", "down": false},
+      {"kind": "bullets", "title": "Co ogłoszono", "items": ["Wspólna spółka <b>50/50</b> z CVC Capital Partners", "Trafią do niej HalfPrice i ShockPrice", "Do 5,5 mld zł przy dobrych wynikach w 2027 r.", "Porozumienie wstępne, niewiążące"]},
+      {"kind": "bullets", "title": "Reakcja giełdy we wtorek", "items": ["Modivo: <b>spadek o ponad 9%</b>", "LPP −3,07%", "WIG20 −1,64%, do 4138,85 pkt"]},
+      {"kind": "why", "title": "Dlaczego to ważne", "text": "Off-price to najszybciej rosnąca część Modivo. Inwestorów martwi, że spółka <b>nie podała</b>, ile gotówki dostanie za połowę."}
+     ]},
+   "en": {"tag": "POLAND", "date": "Dec 9, 2026", "mood": "down",
+     "src": "Sources: Modivo filing (via XTB, Forex Club), XYZ, Investing.com (ISBnews)",
+     "caption": "Modivo is handing half of HalfPrice to CVC. Investors weren't thrilled 🛍️📉\n\nAfter Monday's session, Polish retailer Modivo (formerly CCC) announced a preliminary deal with CVC Capital Partners. The two will form a 50/50 joint venture holding its off-price chains HalfPrice and ShockPrice. The whole segment is valued at PLN 5B (EV), rising to PLN 5.5B if 2027 results hit a target. The deal is non-binding, and Modivo didn't say how much cash it will receive.\n\nModivo shares opened higher on Tuesday but closed down more than 9%. Poland's WIG20 fell 1.64% to 4,138.85. LPP lost 3.07%.\n\nSwipe 👉\n\nSources: Modivo filing (via XTB and Forex Club), XYZ, Investing.com (ISBnews), Biznes24\nInformation, not financial advice.\n\n#poland #modivo #halfprice #wig20 #stocks",
+     "slides": [
+      {"kind": "cover", "kicker": "MODIVO × CVC", "title": "Modivo hands half of HalfPrice to CVC", "big": "PLN 5B", "big_label": "off-price segment valuation (EV, 100%)", "down": false},
+      {"kind": "bullets", "title": "The deal", "items": ["A <b>50/50</b> joint venture with CVC Capital Partners", "It will hold HalfPrice and ShockPrice", "Up to PLN 5.5B if 2027 results hit a target", "Preliminary and non-binding"]},
+      {"kind": "bullets", "title": "Market reaction on Tuesday", "items": ["Modivo: <b>down 9%+</b> at the close", "LPP −3.07%", "WIG20 −1.64%, to 4,138.85"]},
+      {"kind": "why", "title": "Why it matters", "text": "Off-price is Modivo's fastest-growing business. Investors worry the company <b>didn't say</b> how much cash it gets for half of it."}
+     ]}},
+
+  {"type": "mm_carousel", "slug": "wall-street-odbicie", "time": "12:00",
+   "pl": {"tag": "GIEŁDA", "date": "09.12.2026",
+     "src": "Źródła: Yahoo Finance, VistaP Global",
+     "caption": "Wall Street odbiła się dzień przed decyzją Fedu 📈🇺🇸\n\nWe wtorek 8.12 wszystkie trzy główne indeksy w USA zakończyły dzień na plusie: Nasdaq +0,84% (24 026 pkt), Dow Jones +0,63% (50 739 pkt), S&P 500 +0,48% (7257 pkt). Po poniedziałkowych spadkach w górę szły spółki od oprogramowania i cyberbezpieczeństwa: SailPoint zyskał ok. 11%.\n\nDziś o 20:00 czasu polskiego Fed ogłosi decyzję w sprawie stóp.\n\nPrzesuń 👉\n\nŹródła: Yahoo Finance, VistaP Global\nInformacja, nie porada inwestycyjna.\n\n#wallstreet #nasdaq #gielda #fed #rynki",
+     "slides": [
+      {"kind": "cover", "kicker": "WALL STREET", "title": "Odbicie w USA dzień przed decyzją Fedu", "big": "+0,84%", "big_label": "Nasdaq we wtorek 8.12", "down": false},
+      {"kind": "bullets", "title": "Indeksy we wtorek", "items": ["Nasdaq <b>+0,84%</b>, 24&nbsp;026 pkt", "Dow Jones +0,63%, 50&nbsp;739 pkt", "S&P 500 +0,48%, 7257 pkt"]},
+      {"kind": "bullets", "title": "Kto ciągnął w górę", "items": ["SailPoint <b>ok. +11%</b>", "Spółki od cyberbezpieczeństwa", "Spółki od oprogramowania"]},
+      {"kind": "why", "title": "Dlaczego to ważne", "text": "Po poniedziałkowych spadkach rynek odrobił część strat. Dziś o <b>20:00 czasu polskiego</b> decyzja Fedu."}
+     ]},
+   "en": {"tag": "STOCKS", "date": "Dec 9, 2026",
+     "src": "Sources: Yahoo Finance, VistaP Global",
+     "caption": "Wall Street bounced back a day before the Fed decision 📈🇺🇸\n\nOn Tuesday, Dec 8, all three major US indexes closed higher: the Nasdaq +0.84% (24,026), the Dow +0.63% (50,739) and the S&P 500 +0.48% (7,257). After Monday's losses, software and cybersecurity stocks led: SailPoint gained about 11%.\n\nToday at 2 p.m. ET the Fed announces its rate decision.\n\nSwipe 👉\n\nSources: Yahoo Finance, VistaP Global\nInformation, not financial advice.\n\n#wallstreet #nasdaq #stocks #fed #markets",
+     "slides": [
+      {"kind": "cover", "kicker": "WALL STREET", "title": "US stocks rebound a day before the Fed", "big": "+0.84%", "big_label": "Nasdaq on Tuesday, Dec 8", "down": false},
+      {"kind": "bullets", "title": "Tuesday's close", "items": ["Nasdaq <b>+0.84%</b>, 24,026", "Dow Jones +0.63%, 50,739", "S&P 500 +0.48%, 7,257"]},
+      {"kind": "bullets", "title": "Who led", "items": ["SailPoint <b>about +11%</b>", "Cybersecurity stocks", "Software stocks"]},
+      {"kind": "why", "title": "Why it matters", "text": "Stocks recovered part of Monday's losses. The <b>Fed decision</b> comes today at 2 p.m. ET."}
+     ]}},
+
+  {"type": "mm_numbers", "slug": "fed-decyzja", "time": "15:30",
+   "pl": {"tag": "FED", "date": "09.12.2026", "kicker": "DECYZJA FEDU W LICZBACH",
+     "value": "4,00–4,25%", "value_label": "oczekiwany przedział stóp w USA po decyzji",
+     "rows": [["Przedział teraz", "3,75–4,00%", ""], ["Szansa na +0,25 pkt proc. (rynek)", "ponad 90%", ""], ["Ekonomiści w sondażu Reutersa", "93 z 93: podwyżka", ""], ["Decyzja (czas polski)", "dziś, 20:00", ""]],
+     "src": "Źródła: CME FedWatch, Reuters (za Political.org, HNGN, The Boston Report), crypto.news",
+     "caption": "Dziś Fed najpewniej znowu podniesie stopy 🏦🇺🇸\n\nO 20:00 czasu polskiego amerykański bank centralny ogłosi decyzję w sprawie stóp procentowych. Rynki terminowe dają ponad 90% szans na podwyżkę o 0,25 pkt proc., z 3,75–4,00% do 4,00–4,25%. Wszyscy 93 ekonomiści w sondażu Reutersa spodziewają się właśnie takiej podwyżki.\n\nByłaby to druga podwyżka w tym roku, po wrześniowej. Potem konferencja prasowa prezesa Fedu Kevina Warsha.\n\nJak myślisz, co zrobią rynki po decyzji? 👇\n\nŹródła: CME FedWatch, Reuters (za Political.org, HNGN i The Boston Report), crypto.news\nInformacja, nie porada inwestycyjna.\n\n#fed #stopyprocentowe #gielda #rynki #usa"},
+   "en": {"tag": "FED", "date": "Dec 9, 2026", "kicker": "FED DECISION BY THE NUMBERS",
+     "value": "4.00–4.25%", "value_label": "expected US rate range after today",
+     "rows": [["Current range", "3.75–4.00%", ""], ["Odds of +25 bp (markets)", "over 90%", ""], ["Economists in Reuters poll", "93 of 93: hike", ""], ["Decision time", "today, 2 p.m. ET", ""]],
+     "src": "Sources: CME FedWatch, Reuters (via Political.org, HNGN, The Boston Report), crypto.news",
+     "caption": "The Fed is expected to raise rates again today 🏦🇺🇸\n\nAt 2 p.m. ET the US central bank announces its rate decision. Futures markets price over a 90% chance of a quarter-point hike, from 3.75–4.00% to 4.00–4.25%. All 93 economists in a Reuters poll expect exactly that.\n\nIt would be the second hike this year, after September's. Chair Kevin Warsh holds a press conference afterwards.\n\nHow do you think markets react? 👇\n\nSources: CME FedWatch, Reuters (via Political.org, HNGN and The Boston Report), crypto.news\nInformation, not financial advice.\n\n#fed #interestrates #stocks #markets #usa"}},
+
+  {"type": "bangla_yt", "slug": "wyspa-bazancia", "time": "18:00",
+   "src": "Wikipedia, The Local Spain, Connexion France, Euronews",
+   "caption": "Ta wyspa co pół roku zmienia państwo 🏝️🇪🇸🇫🇷\n\nWyspa Bażancia leży na rzece Bidasoa, na granicy Hiszpanii i Francji. Ma ok. 200 m długości i 40 m szerokości, nikt na niej nie mieszka. Od 1 lutego do 31 lipca należy do Hiszpanii, od 1 sierpnia do 31 stycznia do Francji. Właśnie teraz jest francuska.\n\nW 1659 r. podpisano na niej pokój pirenejski, a Ludwik XIV poznał tam swoją przyszłą żonę, hiszpańską infantkę Marię Teresę. Pilnują jej dwaj „wicekrólowie”: komendanci marynarki z San Sebastián i z Bayonne.\n\nWyślij to komuś, kto nie umie się zdecydować 👇\n\nŹródła: Wikipedia, The Local Spain, Connexion France, Euronews\n\nObserwuj @niewiemalebangla i zajrzyj na kanał „Nie wiem, ale bangla” na YouTube.\n\n#ciekawostki #historia #hiszpania #francja #niewiemalebangla",
+   "slides": [
+    {"head": "Wyspa na zmianę", "sub": "pół roku hiszpańska, pół roku francuska", "chip": "dziwne miejsca", "cards": [["🇪🇸", "luty–lipiec"], ["🇫🇷", "sierpień–styczeń"], ["🏝️", "ok. 200 m długości"]], "stamp": "serio"},
+    {"head": "Co to za wyspa?", "chip": "fakty", "list": [["🌊", "Leży na rzece <b>Bidasoa</b>, na granicy"], ["📏", "Ok. <b>200 × 40 m</b>, mniej niż hektar"], ["🚫", "Nikt tu nie mieszka, wstęp <b>zamknięty</b>"], ["🇫🇷", "Teraz jest francuska, do <b>31 stycznia</b>"]]},
+    {"head": "Tu podpisano pokój", "chip": "historia", "big": "1659", "big_label": "pokój pirenejski", "note": "Ludwik XIV poznał tu <b>przyszłą żonę</b>, Marię Teresę."},
+    {"head": "Kto tu rządzi?", "chip": "zwrot", "paper_kicker": "dwóch wicekrólów, w skrócie", "paper": "Komendanci marynarki z <b>San Sebastián</b> i z <b>Bayonne</b>. Serio, taki tytuł."},
+    {"head": "Wyślij to komuś", "cta": "kto nie umie się <b>zdecydować</b>", "cta_small": "jak ta wyspa (chyba)"}
+   ]}
+ ]
+}
