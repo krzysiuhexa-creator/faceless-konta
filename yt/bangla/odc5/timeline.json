@@ -1,0 +1,1034 @@
+{
+ "total": 358.509,
+ "frags": [
+  {
+   "id": 1,
+   "text": "Paryż, rok 1911. Ktoś wynosi z Luwru obraz. I przez ponad dobę nikt tego nie zauważa.",
+   "t0": 0.6,
+   "t1": 8.909,
+   "map": [
+    [
+     0,
+     29,
+     0.6,
+     3.17692
+    ],
+    [
+     29,
+     52,
+     3.51005,
+     5.52129
+    ],
+    [
+     52,
+     68,
+     5.92476,
+     7.12664
+    ],
+    [
+     68,
+     85,
+     7.386369999999999,
+     8.908634999999999
+    ]
+   ],
+   "mode": "interp (3z/4k)"
+  },
+  {
+   "id": 2,
+   "text": "A potem tysiące ludzi stoją w kolejce. Nie do obrazu. Do pustej ściany.",
+   "t0": 9.409,
+   "t1": 15.101,
+   "map": [
+    [
+     0,
+     38,
+     9.408634999999997,
+     12.132874999999997
+    ],
+    [
+     39,
+     53,
+     12.492674999999997,
+     13.418874999999996
+    ],
+    [
+     54,
+     71,
+     13.775974999999997,
+     15.101070999999997
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 3,
+   "text": "Ten obraz to Mona Lisa. I zanim ją ukradli, wcale nie była aż tak sławna.",
+   "t0": 15.601,
+   "t1": 20.971,
+   "map": [
+    [
+     0,
+     73,
+     15.601070999999996,
+     20.971086999999997
+    ]
+   ],
+   "mode": "interp (2z/1k)"
+  },
+  {
+   "id": 4,
+   "text": "Dziś: jak złodziej w fartuchu zrobił z niej największą gwiazdę świata. Zupełnie przy okazji.",
+   "t0": 21.471,
+   "t1": 27.837,
+   "map": [
+    [
+     0,
+     5,
+     21.471086999999997,
+     21.919987
+    ],
+    [
+     6,
+     70,
+     22.109586999999998,
+     26.279586999999996
+    ],
+    [
+     71,
+     92,
+     26.624686999999998,
+     27.837172
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 5,
+   "text": "Najpierw szybko. Mona Lisę namalował Leonardo da Vinci na początku szesnastego wieku. Leonardo sam zabrał ją do Francji. Potem kupił ją francuski król i tak obraz w końcu trafił do Luwru.",
+   "t0": 28.767,
+   "t1": 40.859,
+   "map": [
+    [
+     0,
+     17,
+     28.767172,
+     29.733271999999996
+    ],
+    [
+     17,
+     79,
+     30.034072,
+     33.909272
+    ],
+    [
+     79,
+     187,
+     34.184472,
+     40.85878699999999
+    ]
+   ],
+   "mode": "interp (4z/3k)"
+  },
+  {
+   "id": 6,
+   "text": "W 1911 roku znawcy ją cenili. Ale dla zwykłych turystów to był po prostu kolejny portret na ścianie. Żadnych tłumów. Żadnych kolejek.",
+   "t0": 41.359,
+   "t1": 51.169,
+   "map": [
+    [
+     0,
+     101,
+     41.358787,
+     48.501287
+    ],
+    [
+     101,
+     117,
+     48.855886999999996,
+     49.828587
+    ],
+    [
+     117,
+     133,
+     50.049986999999994,
+     51.168558
+    ]
+   ],
+   "mode": "interp (4z/3k)"
+  },
+  {
+   "id": 7,
+   "text": "A teraz nasz bohater. Vincenzo Peruggia, Włoch, złota rączka. Wcześniej pracował w Luwrze. I wiesz, co tam robił? Montował szklane osłony na obrazy. Między innymi na Mona Lisę.",
+   "t0": 51.669,
+   "t1": 65.334,
+   "map": [
+    [
+     0,
+     22,
+     51.668558,
+     53.435857999999996
+    ],
+    [
+     22,
+     48,
+     53.682857999999996,
+     55.228958
+    ],
+    [
+     48,
+     62,
+     55.439657999999994,
+     56.019757999999996
+    ],
+    [
+     62,
+     81,
+     56.206357999999994,
+     57.396158
+    ],
+    [
+     81,
+     100,
+     57.635258,
+     59.279258
+    ],
+    [
+     100,
+     114,
+     59.580557999999996,
+     60.499258
+    ],
+    [
+     114,
+     149,
+     60.746658,
+     63.186558
+    ],
+    [
+     149,
+     176,
+     63.513358,
+     65.334375
+    ]
+   ],
+   "mode": "interp (6z/8k)"
+  },
+  {
+   "id": 8,
+   "text": "Poniedziałek, dwudziesty pierwszy sierpnia 1911 roku. W poniedziałki Luwr jest zamknięty dla zwiedzających. W środku tylko pracownicy.",
+   "t0": 66.264,
+   "t1": 75.648,
+   "map": [
+    [
+     0,
+     53,
+     66.264375,
+     70.37847500000001
+    ],
+    [
+     54,
+     107,
+     70.67857500000001,
+     73.70007500000001
+    ],
+    [
+     108,
+     134,
+     73.981075,
+     75.648441
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 9,
+   "text": "Według większości relacji Peruggia wszedł do muzeum dzień wcześniej i przenocował w schowku. Dla uczciwości: on sam twierdził później, że wszedł rano, normalnie, razem z robotnikami.",
+   "t0": 76.148,
+   "t1": 87.403,
+   "map": [
+    [
+     0,
+     93,
+     76.14844100000002,
+     81.59374100000001
+    ],
+    [
+     93,
+     182,
+     82.06394100000001,
+     87.40317800000001
+    ]
+   ],
+   "mode": "interp (3z/2k)"
+  },
+  {
+   "id": 10,
+   "text": "Rano ma na sobie biały fartuch, taki sam, jaki nosi cała obsługa. Podchodzi do ściany i zdejmuje obraz z czterech haczyków. Nikt nic nie mówi. Wygląda jak pracownik. Bo właściwie był pracownikiem.",
+   "t0": 87.903,
+   "t1": 101.308,
+   "map": [
+    [
+     0,
+     65,
+     87.90317800000003,
+     92.15277800000003
+    ],
+    [
+     66,
+     123,
+     92.47617800000003,
+     96.15867800000004
+    ],
+    [
+     124,
+     142,
+     96.54757800000003,
+     97.69657800000003
+    ],
+    [
+     143,
+     165,
+     98.00437800000003,
+     99.23067800000003
+    ],
+    [
+     166,
+     196,
+     99.54727800000003,
+     101.30814400000003
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 11,
+   "text": "Na klatce schodowej dla obsługi wyjmuje obraz z ramy i ze szklanej osłony. Mona Lisa jest namalowana na desce, a nie na płótnie, więc nie da się jej zwinąć. Chowa ją pod fartuch.",
+   "t0": 101.808,
+   "t1": 113.019,
+   "map": [
+    [
+     0,
+     74,
+     101.80814400000004,
+     106.33064400000004
+    ],
+    [
+     75,
+     156,
+     106.67264400000005,
+     111.43464400000005
+    ],
+    [
+     157,
+     178,
+     111.79964400000004,
+     113.01866200000005
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 12,
+   "text": "I teraz klasyka. Drzwi na dole są zamknięte. Peruggia odkręca klamkę. A drzwi dalej ani drgną.",
+   "t0": 113.519,
+   "t1": 119.286,
+   "map": [
+    [
+     0,
+     26,
+     113.51866200000006,
+     115.06966200000006
+    ],
+    [
+     26,
+     62,
+     115.36066200000006,
+     117.19666200000006
+    ],
+    [
+     62,
+     94,
+     117.40366200000005,
+     119.28586400000006
+    ]
+   ],
+   "mode": "interp (4z/3k)"
+  },
+  {
+   "id": 13,
+   "text": "I wtedy pojawia się hydraulik. Widzi faceta w fartuchu, który mocuje się z drzwiami. Myśli: kolega z pracy się zatrzasnął. I mu otwiera. Najbardziej pomocny hydraulik w historii sztuki.",
+   "t0": 119.786,
+   "t1": 129.9,
+   "map": [
+    [
+     0,
+     44,
+     119.78586400000007,
+     121.78986400000008
+    ],
+    [
+     44,
+     85,
+     122.14686400000008,
+     124.23886400000008
+    ],
+    [
+     85,
+     137,
+     124.46586400000008,
+     127.24786400000008
+    ],
+    [
+     137,
+     149,
+     127.62086400000008,
+     128.0538640000001
+    ],
+    [
+     149,
+     185,
+     128.34586400000006,
+     129.8999680000001
+    ]
+   ],
+   "mode": "interp (6z/5k)"
+  },
+  {
+   "id": 14,
+   "text": "Przez cały poniedziałek nikt nie zauważa, że obrazu nie ma. Pusta ściana? Pewnie zdjęli do zdjęć albo do czyszczenia. Normalka.",
+   "t0": 130.83,
+   "t1": 140.145,
+   "map": [
+    [
+     0,
+     11,
+     130.82996800000006,
+     131.67496800000006
+    ],
+    [
+     11,
+     60,
+     131.94596800000005,
+     134.93096800000006
+    ],
+    [
+     60,
+     81,
+     135.32296800000006,
+     136.71396800000005
+    ],
+    [
+     81,
+     118,
+     136.89496800000006,
+     138.90896800000004
+    ],
+    [
+     118,
+     127,
+     139.30096800000007,
+     140.14476800000006
+    ]
+   ],
+   "mode": "interp (4z/5k)"
+  },
+  {
+   "id": 15,
+   "text": "Dopiero we wtorek przychodzi malarz, który chce malować w tej sali. Patrzy na pustą ścianę i pyta strażnika: a gdzie Mona Lisa? Strażnik idzie sprawdzić. Szuka. Szuka. Szuka.",
+   "t0": 140.645,
+   "t1": 151.531,
+   "map": [
+    [
+     0,
+     48,
+     140.64476800000003,
+     143.65376800000004
+    ],
+    [
+     48,
+     109,
+     144.00476800000004,
+     147.40776800000003
+    ],
+    [
+     109,
+     154,
+     147.69176800000002,
+     150.18876800000004
+    ],
+    [
+     154,
+     174,
+     150.50476800000004,
+     151.53111300000003
+    ]
+   ],
+   "mode": "interp (7z/4k)"
+  },
+  {
+   "id": 16,
+   "text": "Od kradzieży minęło ponad dwadzieścia cztery godziny. Dla uczciwości: źródła mówią o dwudziestu sześciu albo dwudziestu ośmiu.",
+   "t0": 152.031,
+   "t1": 159.962,
+   "map": [
+    [
+     0,
+     26,
+     152.031113,
+     153.462113
+    ],
+    [
+     26,
+     38,
+     153.745113,
+     154.371113
+    ],
+    [
+     38,
+     54,
+     154.685113,
+     155.414113
+    ],
+    [
+     54,
+     70,
+     155.737113,
+     156.64011299999999
+    ],
+    [
+     70,
+     126,
+     157.013113,
+     159.961832
+    ]
+   ],
+   "mode": "interp (3z/5k)"
+  },
+  {
+   "id": 17,
+   "text": "I wtedy wybucha afera. Luwr zamknięty na tydzień. Policja przeszukuje ludzi na granicach i na statkach. Gazety na całym świecie dają to na pierwsze strony.",
+   "t0": 160.892,
+   "t1": 175.567,
+   "map": [
+    [
+     0,
+     155,
+     160.89183199999997,
+     175.56724499999999
+    ]
+   ],
+   "mode": "interp (4z/1k)"
+  },
+  {
+   "id": 18,
+   "text": "Na ramie zostaje odcisk palca. Ale według relacji ówczesna policyjna kartoteka nie pozwala dopasować go do nikogo.",
+   "t0": 176.067,
+   "t1": 183.83,
+   "map": [
+    [
+     0,
+     114,
+     176.06724499999996,
+     183.82960099999997
+    ]
+   ],
+   "mode": "interp (2z/1k)"
+  },
+  {
+   "id": 19,
+   "text": "Podejrzani? Proszę bardzo. Aresztowany zostaje poeta Guillaume Apollinaire, bo wcześniej jego znajomy wynosił z Luwru małe rzeźby. Na przesłuchanie trafia też jego kumpel, młody malarz. Pablo Picasso.",
+   "t0": 184.33,
+   "t1": 197.984,
+   "map": [
+    [
+     0,
+     12,
+     184.32960099999994,
+     185.01460099999994
+    ],
+    [
+     12,
+     131,
+     185.36460099999994,
+     192.97860099999994
+    ],
+    [
+     131,
+     186,
+     193.26660099999992,
+     196.46660099999994
+    ],
+    [
+     186,
+     200,
+     196.82160099999993,
+     197.98387999999994
+    ]
+   ],
+   "mode": "interp (5z/4k)"
+  },
+  {
+   "id": 20,
+   "text": "Obaj wychodzą, bo z Mona Lisą nie mieli nic wspólnego. Ale Picasso jako podejrzany o kradzież Mona Lisy? Tego nie wymyśliłby żaden scenarzysta.",
+   "t0": 198.484,
+   "t1": 207.989,
+   "map": [
+    [
+     0,
+     54,
+     198.4838799999999,
+     201.90687999999992
+    ],
+    [
+     55,
+     104,
+     202.1678799999999,
+     205.3798799999999
+    ],
+    [
+     105,
+     143,
+     205.7098799999999,
+     207.98934699999992
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 21,
+   "text": "A teraz najdziwniejsze. Kiedy Luwr znów się otwiera, ludzie przychodzą tłumami. Tysiące osób. Żeby zobaczyć… pustą ścianę. I cztery haczyki.",
+   "t0": 208.919,
+   "t1": 217.508,
+   "map": [
+    [
+     0,
+     35,
+     208.9193469999999,
+     210.8303469999999
+    ],
+    [
+     35,
+     123,
+     211.0793469999999,
+     216.2423469999999
+    ],
+    [
+     123,
+     140,
+     216.5233469999999,
+     217.5075309999999
+    ]
+   ],
+   "mode": "interp (6z/3k)"
+  },
+  {
+   "id": 22,
+   "text": "Wśród nich jest Franz Kafka, ze swoim przyjacielem Maksem Brodem. Kafka. Ogląda pustą ścianę. Bardziej po kafkowsku się nie da.",
+   "t0": 218.008,
+   "t1": 225.564,
+   "map": [
+    [
+     0,
+     29,
+     218.00753099999986,
+     219.14953099999985
+    ],
+    [
+     29,
+     51,
+     219.76353099999986,
+     221.00153099999986
+    ],
+    [
+     51,
+     127,
+     221.40853099999987,
+     225.56364399999987
+    ]
+   ],
+   "mode": "interp (4z/3k)"
+  },
+  {
+   "id": 23,
+   "text": "Mona Lisa jest nagle wszędzie. W gazetach, na pocztówkach, w kabaretowych piosenkach i w żartach. Ludzie, którzy wcześniej o niej nie słyszeli, nagle znają ten uśmiech.",
+   "t0": 226.064,
+   "t1": 241.948,
+   "map": [
+    [
+     0,
+     10,
+     226.06364399999984,
+     226.64464399999983
+    ],
+    [
+     10,
+     31,
+     226.83264399999985,
+     228.73364399999983
+    ],
+    [
+     31,
+     59,
+     229.08664399999984,
+     230.88464399999984
+    ],
+    [
+     59,
+     125,
+     231.28864399999983,
+     237.45964399999983
+    ],
+    [
+     125,
+     168,
+     237.67764399999984,
+     241.94802699999985
+    ]
+   ],
+   "mode": "interp (3z/5k)"
+  },
+  {
+   "id": 24,
+   "text": "Jest tylko jeden problem. Obrazu nie ma. A Peruggia? Siedzi w swoim pokoju w Paryżu. Mona Lisa leży w drewnianym kufrze z podwójnym dnem.",
+   "t0": 242.878,
+   "t1": 252.802,
+   "map": [
+    [
+     0,
+     25,
+     242.87802699999983,
+     244.37402699999984
+    ],
+    [
+     26,
+     40,
+     244.81202699999983,
+     245.89002699999983
+    ],
+    [
+     41,
+     52,
+     246.41802699999982,
+     247.10002699999984
+    ],
+    [
+     53,
+     84,
+     247.52302699999984,
+     249.31302699999983
+    ],
+    [
+     85,
+     137,
+     249.52002699999983,
+     252.80154599999983
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 25,
+   "text": "Policja nawet z nim rozmawia, bo przecież pracował w muzeum. I na tym się kończy. Nikt nie zagląda do kufra.",
+   "t0": 253.302,
+   "t1": 260.047,
+   "map": [
+    [
+     0,
+     60,
+     253.3015459999998,
+     256.4945459999998
+    ],
+    [
+     61,
+     81,
+     256.9215459999998,
+     258.0155459999998
+    ],
+    [
+     82,
+     108,
+     258.3845459999998,
+     260.04675499999985
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 26,
+   "text": "Mija rok. Mija drugi. W sumie dwa lata i cztery miesiące Mona Lisa przeleżała w kufrze.",
+   "t0": 260.547,
+   "t1": 267.068,
+   "map": [
+    [
+     0,
+     9,
+     260.5467549999999,
+     261.2417549999999
+    ],
+    [
+     10,
+     21,
+     261.5477549999999,
+     262.37075499999986
+    ],
+    [
+     22,
+     87,
+     262.6067549999999,
+     267.0683449999999
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 27,
+   "text": "Koniec 1913 roku. Peruggia pisze do antykwariusza we Florencji. Podpisuje się „Leonardo”. Serio. I proponuje: oddam Mona Lisę Włochom. Za pięćset tysięcy lirów.",
+   "t0": 267.998,
+   "t1": 281.008,
+   "map": [
+    [
+     0,
+     64,
+     267.998345,
+     272.9593449999999
+    ],
+    [
+     64,
+     90,
+     273.24934499999995,
+     275.12634499999996
+    ],
+    [
+     90,
+     97,
+     275.3873449999999,
+     275.93634499999996
+    ],
+    [
+     97,
+     110,
+     276.14834499999995,
+     277.08334499999995
+    ],
+    [
+     110,
+     135,
+     277.3923449999999,
+     278.97834499999993
+    ],
+    [
+     135,
+     160,
+     279.18134499999996,
+     281.00799399999994
+    ]
+   ],
+   "mode": "interp (7z/6k)"
+  },
+  {
+   "id": 28,
+   "text": "Antykwariusz zabiera ze sobą dyrektora galerii Uffizi. Oglądają obraz. Sprawdzają. To ona. Prawdziwa. Niedługo potem Peruggia jest już w rękach policji.",
+   "t0": 281.508,
+   "t1": 292.34,
+   "map": [
+    [
+     0,
+     47,
+     281.507994,
+     284.613994
+    ],
+    [
+     47,
+     83,
+     284.82399399999997,
+     287.02399399999996
+    ],
+    [
+     83,
+     91,
+     287.34399399999995,
+     287.98799399999996
+    ],
+    [
+     91,
+     102,
+     288.250994,
+     289.022994
+    ],
+    [
+     102,
+     152,
+     289.37999399999995,
+     292.33961800000003
+    ]
+   ],
+   "mode": "interp (6z/5k)"
+  },
+  {
+   "id": 29,
+   "text": "Dlaczego to zrobił? Mówił, że z patriotyzmu. Był przekonany, że obraz ukradł Włochom Napoleon. A to nieprawda: Mona Lisa była we Francji ponad dwieście lat przed narodzinami Napoleona. Dla uczciwości: śledczy uważali też, że po prostu chciał zarobić.",
+   "t0": 292.84,
+   "t1": 308.669,
+   "map": [
+    [
+     0,
+     20,
+     292.8396180000001,
+     293.80561800000004
+    ],
+    [
+     20,
+     100,
+     294.07861800000006,
+     299.00461800000005
+    ],
+    [
+     100,
+     185,
+     299.29561800000005,
+     304.34061800000006
+    ],
+    [
+     185,
+     250,
+     304.69961800000004,
+     308.66894500000006
+    ]
+   ],
+   "mode": "interp (7z/4k)"
+  },
+  {
+   "id": 30,
+   "text": "Wyrok: rok i piętnaście dni więzienia. Dla uczciwości: według różnych źródeł odsiedział siedem albo osiem miesięcy. A we Włoszech wielu podobno uważało go za bohatera.",
+   "t0": 309.169,
+   "t1": 320.173,
+   "map": [
+    [
+     0,
+     7,
+     309.1689450000001,
+     309.6669450000001
+    ],
+    [
+     7,
+     39,
+     309.99194500000016,
+     311.9139450000001
+    ],
+    [
+     39,
+     116,
+     312.27394500000014,
+     316.79094500000014
+    ],
+    [
+     116,
+     167,
+     317.03994500000016,
+     320.17316500000015
+    ]
+   ],
+   "mode": "interp (5z/4k)"
+  },
+  {
+   "id": 31,
+   "text": "A Mona Lisa? Najpierw pokazują ją we Włoszech, między innymi we Florencji. W styczniu 1914 roku wraca do Luwru. I w pierwsze dwa dni ogląda ją ponad sto tysięcy ludzi.",
+   "t0": 321.103,
+   "t1": 333.19,
+   "map": [
+    [
+     0,
+     13,
+     321.1031650000002,
+     321.81116500000024
+    ],
+    [
+     13,
+     61,
+     322.16016500000023,
+     325.6101650000002
+    ],
+    [
+     61,
+     167,
+     325.8291650000002,
+     333.1902920000002
+    ]
+   ],
+   "mode": "interp (4z/3k)"
+  },
+  {
+   "id": 32,
+   "text": "Dziś co roku stoją do niej miliony. Za kuloodporną szybą. A wszystko zaczęło się od złodzieja w fartuchu i bardzo pomocnego hydraulika. Dziwna historia? Nie wiem. Ale bangla.",
+   "t0": 333.69,
+   "t1": 347.738,
+   "map": [
+    [
+     0,
+     35,
+     333.6902920000003,
+     336.5872920000003
+    ],
+    [
+     36,
+     57,
+     336.9232920000003,
+     338.4852920000003
+    ],
+    [
+     58,
+     135,
+     338.8742920000003,
+     343.8442920000003
+    ],
+    [
+     136,
+     152,
+     344.4012920000003,
+     345.3672920000003
+    ],
+    [
+     153,
+     162,
+     345.79929200000026,
+     346.3842920000003
+    ],
+    [
+     163,
+     174,
+     346.7152920000003,
+     347.7380540000003
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 33,
+   "text": "Wyślij to komuś, kto zawsze mówi, że nikt nie zauważy. A w następnym odcinku: kogut, który żył półtora roku bez głowy.",
+   "t0": 348.238,
+   "t1": 357.309,
+   "map": [
+    [
+     0,
+     54,
+     348.2380540000004,
+     351.99605400000036
+    ],
+    [
+     55,
+     77,
+     352.65105400000033,
+     353.98505400000033
+    ],
+    [
+     78,
+     118,
+     354.42705400000034,
+     357.3087070612248
+    ]
+   ],
+   "mode": "zdania"
+  }
+ ]
+}

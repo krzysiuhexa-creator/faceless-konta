@@ -5,14 +5,7 @@
     "glos": "klon „yooyo”, Eleven v4",
     "sloty_odcinka": "wtorek i piątek 18:00 (od 6.12.2026, ≥ 2 h po utworzeniu posta)",
     "sloty_shortsow": "17:30: po wtorku śr/czw/pt, po piątku sob/nd/pn",
-    "oczekuje": {
-      "odc": 5,
-      "fragmenty": 32,
-      "tytul": "dlaczego wydaje ci się, że wszyscy na ciebie patrzą",
-      "scenariusz": "yt/ukryta-lekcja/odc5/scenariusz.md",
-      "lektor": "yt/ukryta-lekcja/odc5/lektor.txt",
-      "od": "2026-12-10"
-    },
+    "oczekuje": null,
     "odcinki": [
       {
         "odc": 1,
@@ -71,6 +64,22 @@
           "2026-12-10 17:30",
           "2026-12-11 17:30"
         ]
+      },
+      {
+        "odc": 5,
+        "tytul": "dlaczego wydaje ci się, że wszyscy na ciebie patrzą",
+        "publikacja": "2026-12-11 18:00 (automat, Metricool)",
+        "odcinek_metricool": 463013539,
+        "shortsy_metricool": [
+          463013833,
+          463013853,
+          463013880
+        ],
+        "shortsy_daty": [
+          "2026-12-12 17:30",
+          "2026-12-13 17:30",
+          "2026-12-14 17:30"
+        ]
       }
     ]
   },
@@ -79,14 +88,7 @@
     "glos": "„Oscar – Energetic, Direct”, Eleven v4",
     "sloty_odcinka": "wtorek i piątek 18:00 (od 6.12.2026, ≥ 2 h po utworzeniu posta)",
     "sloty_shortsow": "19:00: po wtorku śr/czw/pt, po piątku sob/nd/pn",
-    "oczekuje": {
-      "odc": 5,
-      "fragmenty": 33,
-      "tytul": "Ukradli Mona Lisę. I dopiero wtedy stała się sławna.",
-      "scenariusz": "yt/bangla/odc5/scenariusz.md",
-      "lektor": "yt/bangla/odc5/lektor.txt",
-      "od": "2026-12-10"
-    },
+    "oczekuje": null,
     "odcinki": [
       {
         "odc": 1,
@@ -145,6 +147,22 @@
           "2026-12-10 19:00",
           "2026-12-11 19:00"
         ]
+      },
+      {
+        "odc": 5,
+        "tytul": "Ukradli Mona Lisę. I dopiero wtedy stała się sławna.",
+        "publikacja": "2026-12-11 18:00 (automat, Metricool)",
+        "odcinek_metricool": 463026915,
+        "shortsy_metricool": [
+          463026942,
+          463026962,
+          463027002
+        ],
+        "shortsy_daty": [
+          "2026-12-12 19:00",
+          "2026-12-13 19:00",
+          "2026-12-14 19:00"
+        ]
       }
     ]
   },
@@ -184,6 +202,18 @@
       "kanal": "bangla",
       "odc": 4,
       "data": "2026-12-07"
+    },
+    {
+      "plik": "ElevenLabs_2026-12-10T19_55_47_yooyo_ivc_s50_sim75_v4.mp3",
+      "kanal": "ukryta-lekcja",
+      "odc": 5,
+      "data": "2026-12-10"
+    },
+    {
+      "plik": "ElevenLabs_2026-12-10T19_59_55_Oscar - Energetic & Direct_pvc_s50_sim75_v4.mp3",
+      "kanal": "bangla",
+      "odc": 5,
+      "data": "2026-12-10"
     }
   ]
 }

@@ -1,0 +1,1051 @@
+{
+ "total": 326.691,
+ "frags": [
+  {
+   "id": 1,
+   "text": "Wchodzisz do sklepu i zahaczasz butem o próg. Nie przewracasz się. Robisz tylko taki mały, głupi podskok.",
+   "t0": 0.5,
+   "t1": 7.094,
+   "map": [
+    [
+     0,
+     45,
+     0.5,
+     3.13542
+    ],
+    [
+     46,
+     66,
+     3.52052,
+     4.4726099999999995
+    ],
+    [
+     67,
+     105,
+     4.7763,
+     7.0944400000000005
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 2,
+   "text": "I od razu czujesz to na karku: wszyscy widzieli. Kasjerka. Pan przy pieczywie. Chłopak z koszykiem.",
+   "t0": 8.174,
+   "t1": 14.925,
+   "map": [
+    [
+     0,
+     30,
+     8.17444,
+     9.8535
+    ],
+    [
+     31,
+     48,
+     10.2479,
+     11.2606
+    ],
+    [
+     49,
+     58,
+     11.8276,
+     12.4295
+    ],
+    [
+     59,
+     78,
+     12.8275,
+     13.683300000000001
+    ],
+    [
+     79,
+     99,
+     13.9663,
+     14.92466
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 3,
+   "text": "Przez następne pięć minut chodzisz między półkami jak tajny agent. Udajesz, że nic się nie stało. A w głowie leci powtórka. W zwolnionym tempie.",
+   "t0": 16.005,
+   "t1": 24.775,
+   "map": [
+    [
+     0,
+     66,
+     16.004659999999998,
+     19.475759999999998
+    ],
+    [
+     67,
+     97,
+     19.85026,
+     21.522959999999998
+    ],
+    [
+     98,
+     123,
+     21.926959999999998,
+     23.358759999999997
+    ],
+    [
+     124,
+     144,
+     23.68706,
+     24.775199999999998
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 4,
+   "text": "Albo plama na koszuli. Pryszcz na czole. Głos, który zadrżał na spotkaniu. Masz wrażenie, że świeci jak neon.",
+   "t0": 25.855,
+   "t1": 34.242,
+   "map": [
+    [
+     0,
+     11,
+     25.855199999999996,
+     26.5373
+    ],
+    [
+     11,
+     28,
+     26.835099999999997,
+     27.854199999999995
+    ],
+    [
+     28,
+     42,
+     28.325499999999998,
+     29.2187
+    ],
+    [
+     42,
+     73,
+     29.7309,
+     31.613
+    ],
+    [
+     73,
+     109,
+     32.120599999999996,
+     34.24156
+    ]
+   ],
+   "mode": "proporcja (4 zdań / 5 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 5,
+   "text": "Dziś: dlaczego wydaje ci się, że wszyscy na ciebie patrzą. I jak wyłączyć transmisję, której nikt nie ogląda.",
+   "t0": 35.322,
+   "t1": 42.324,
+   "map": [
+    [
+     0,
+     5,
+     35.32156,
+     35.71496
+    ],
+    [
+     6,
+     58,
+     36.200359999999996,
+     39.01356
+    ],
+    [
+     59,
+     109,
+     39.38106,
+     42.32445
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 6,
+   "text": "Najpierw dobra wiadomość. To nie próżność i nie przewrażliwienie. Psychologowie mają na to nazwę: efekt reflektora. I ma go prawie każdy.",
+   "t0": 43.404,
+   "t1": 52.104,
+   "map": [
+    [
+     0,
+     25,
+     43.40445,
+     44.831149999999994
+    ],
+    [
+     26,
+     65,
+     45.15215,
+     47.21405
+    ],
+    [
+     66,
+     97,
+     47.546749999999996,
+     49.07915
+    ],
+    [
+     98,
+     115,
+     49.40255,
+     50.518249999999995
+    ],
+    [
+     116,
+     137,
+     50.827749999999995,
+     52.10422
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 7,
+   "text": "Wyobraź sobie, że każdy chodzi z telefonem włączonym na przednią kamerę. Na ekranie widzisz siebie. Duże. Na samym środku. Każdą plamę i każdy włos.",
+   "t0": 53.184,
+   "t1": 62.836,
+   "map": [
+    [
+     0,
+     72,
+     53.184219999999996,
+     56.87732
+    ],
+    [
+     73,
+     99,
+     57.231519999999996,
+     58.64322
+    ],
+    [
+     100,
+     105,
+     58.96122,
+     59.41862
+    ],
+    [
+     106,
+     122,
+     59.66872,
+     60.656819999999996
+    ],
+    [
+     123,
+     148,
+     60.95332,
+     62.83599
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 8,
+   "text": "Tylko że wszyscy wokół też mają włączoną przednią kamerę. Kasjerka widzi na środku siebie. Pan przy pieczywie siebie. A ty? Jesteś gdzieś w tle. Mały i rozmazany, przy krawędzi kadru.",
+   "t0": 63.916,
+   "t1": 75.799,
+   "map": [
+    [
+     0,
+     56,
+     63.915990000000015,
+     67.01889000000003
+    ],
+    [
+     56,
+     89,
+     67.36099000000002,
+     69.14339000000001
+    ],
+    [
+     89,
+     116,
+     69.44639000000001,
+     70.92659
+    ],
+    [
+     116,
+     123,
+     71.25299000000001,
+     71.64929000000001
+    ],
+    [
+     123,
+     142,
+     72.04099000000002,
+     73.04419000000001
+    ],
+    [
+     142,
+     165,
+     73.32609000000002,
+     74.56589000000002
+    ],
+    [
+     165,
+     183,
+     74.82439000000002,
+     75.79922000000002
+    ]
+   ],
+   "mode": "proporcja (6 zdań / 7 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 9,
+   "text": "Mózg nie umie przełączyć się na cudzą kamerę. Bierze twój obraz i tylko trochę go poprawia. Za mało. Psychologowie opisują to jako kotwicę i za słabą korektę.",
+   "t0": 76.879,
+   "t1": 87.139,
+   "map": [
+    [
+     0,
+     45,
+     76.87922000000002,
+     79.22482000000002
+    ],
+    [
+     46,
+     91,
+     79.51232000000002,
+     82.20862000000001
+    ],
+    [
+     92,
+     100,
+     82.56312000000001,
+     83.06812000000002
+    ],
+    [
+     101,
+     158,
+     83.43932000000002,
+     87.13879000000001
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 10,
+   "text": "Dlatego to, co u ciebie jest na pierwszym planie, u innych najczęściej jest szumem w tle. Jeśli w ogóle to widzą.",
+   "t0": 87.669,
+   "t1": 94.274,
+   "map": [
+    [
+     0,
+     89,
+     87.66879000000003,
+     92.67929000000002
+    ],
+    [
+     90,
+     113,
+     93.00459000000004,
+     94.27353000000004
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": false
+  },
+  {
+   "id": 11,
+   "text": "Sprawdził to w 2000 roku amerykański psycholog Thomas Gilovich z Uniwersytetu Cornella, razem z Victorią Medvec i Kennethem Savitskym.",
+   "t0": 95.354,
+   "t1": 103.198,
+   "map": [
+    [
+     0,
+     134,
+     95.35353000000005,
+     103.19776000000005
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 12,
+   "text": "Studenci zakładali koszulkę z twarzą piosenkarza, którego ich rówieśnicy uważali wtedy za szczyt obciachu. W takiej koszulce wchodzili na chwilę do sali pełnej innych studentów.",
+   "t0": 104.278,
+   "t1": 113.975,
+   "map": [
+    [
+     0,
+     106,
+     104.27776000000006,
+     110.08076000000005
+    ],
+    [
+     107,
+     177,
+     110.42976000000006,
+     113.97455000000006
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 13,
+   "text": "Potem padało pytanie: jak myślisz, ile osób zauważyło twoją koszulkę? Odpowiedź: mniej więcej połowa.",
+   "t0": 114.505,
+   "t1": 121.262,
+   "map": [
+    [
+     0,
+     21,
+     114.50455000000008,
+     115.65655000000008
+    ],
+    [
+     22,
+     69,
+     116.05155000000008,
+     118.86455000000008
+    ],
+    [
+     70,
+     80,
+     119.27855000000008,
+     119.81355000000008
+    ],
+    [
+     81,
+     101,
+     120.13655000000007,
+     121.26201000000007
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": false
+  },
+  {
+   "id": 14,
+   "text": "A ile zauważyło naprawdę? Około jednej czwartej. Mniej więcej dwa razy mniej, niż się wydawało.",
+   "t0": 121.792,
+   "t1": 127.697,
+   "map": [
+    [
+     0,
+     25,
+     121.79201000000008,
+     123.30101000000009
+    ],
+    [
+     26,
+     48,
+     123.71101000000009,
+     124.98201000000007
+    ],
+    [
+     49,
+     95,
+     125.28101000000008,
+     127.69695000000009
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": false
+  },
+  {
+   "id": 15,
+   "text": "I nie chodzi tylko o wstyd. Kiedy zakładali koszulkę, z której byli dumni, też przeceniali, ile osób ją zauważy. Reflektor świeci tak samo na wpadki, jak na sukcesy.",
+   "t0": 128.777,
+   "t1": 138.563,
+   "map": [
+    [
+     0,
+     27,
+     128.77695000000008,
+     130.18695000000008
+    ],
+    [
+     28,
+     112,
+     130.51395000000008,
+     135.1489500000001
+    ],
+    [
+     113,
+     165,
+     135.42995000000008,
+     138.5630800000001
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 16,
+   "text": "Dwa lata później Gilovich sprawdził to z innym zespołem na gorszych dniach wyglądu: włosy, ciuchy. Ludzie byli przekonani, że inni widzą te wahania dużo wyraźniej, niż widzieli naprawdę.",
+   "t0": 139.643,
+   "t1": 150.35,
+   "map": [
+    [
+     0,
+     83,
+     139.64308000000008,
+     144.01108000000008
+    ],
+    [
+     84,
+     98,
+     144.28808000000006,
+     145.32908000000006
+    ],
+    [
+     99,
+     186,
+     145.60008000000008,
+     150.35022000000006
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 17,
+   "text": "Cudzej kamery nie włączysz. Ale możesz nauczyć się zerkać na siebie z cudzego kadru. Są na to trzy sposoby.",
+   "t0": 151.43,
+   "t1": 158.046,
+   "map": [
+    [
+     0,
+     24,
+     151.43022000000005,
+     152.86122000000006
+    ],
+    [
+     24,
+     107,
+     153.11922000000004,
+     158.04611000000006
+    ]
+   ],
+   "mode": "proporcja (3 zdań / 2 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 18,
+   "text": "Sposób pierwszy: policz i podziel. Kiedy w głowie pojawia się „wszyscy widzieli”, zatrzymaj się. Ile osób naprawdę patrzyło w twoją stronę? Policz konkretne twarze.",
+   "t0": 159.126,
+   "t1": 169.821,
+   "map": [
+    [
+     0,
+     16,
+     159.12611000000004,
+     160.13511000000005
+    ],
+    [
+     17,
+     34,
+     160.53611000000004,
+     161.59711000000004
+    ],
+    [
+     35,
+     96,
+     162.02611000000005,
+     165.49511000000004
+    ],
+    [
+     97,
+     139,
+     165.91111000000004,
+     168.09211000000005
+    ],
+    [
+     140,
+     164,
+     168.49411000000003,
+     169.82111000000003
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 19,
+   "text": "Pamiętasz koszulkę? Ludzie zgadywali, że zauważyła ją połowa sali, a zauważyło mniej więcej o połowę mniej. Twój mózg nie zrobił korekty do końca, więc zrób ją za niego.",
+   "t0": 170.351,
+   "t1": 180.827,
+   "map": [
+    [
+     0,
+     15,
+     170.35111,
+     171.23411000000002
+    ],
+    [
+     15,
+     63,
+     171.63711,
+     174.28911000000002
+    ],
+    [
+     63,
+     106,
+     174.57011000000003,
+     176.97811000000002
+    ],
+    [
+     106,
+     169,
+     177.34711000000001,
+     180.82749
+    ]
+   ],
+   "mode": "proporcja (3 zdań / 4 kawałków)",
+   "board_first": false
+  },
+  {
+   "id": 20,
+   "text": "Zadanie na dziś: przy najbliższym „wszyscy widzieli” policz osoby, które mogły to zobaczyć, i podziel wynik na dwa. To nie jest prawo natury. To po prostu korekta, której nie zrobiła twoja głowa.",
+   "t0": 181.357,
+   "t1": 192.586,
+   "map": [
+    [
+     0,
+     16,
+     181.35748999999998,
+     182.23848999999998
+    ],
+    [
+     16,
+     121,
+     182.63849,
+     188.25449
+    ],
+    [
+     121,
+     195,
+     188.61449,
+     192.58559
+    ]
+   ],
+   "mode": "proporcja (4 zdań / 3 kawałków)",
+   "board_first": false
+  },
+  {
+   "id": 21,
+   "text": "Sposób drugi: przełącz się na kamerę widza. Zadaj sobie pytanie: co ja myślę, kiedy ktoś obok mnie się potknie?",
+   "t0": 193.666,
+   "t1": 200.756,
+   "map": [
+    [
+     0,
+     13,
+     193.66558999999998,
+     194.50759
+    ],
+    [
+     14,
+     43,
+     194.88759,
+     196.40958999999998
+    ],
+    [
+     44,
+     64,
+     196.79259,
+     197.73658999999998
+    ],
+    [
+     65,
+     111,
+     198.12659,
+     200.75638999999998
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 22,
+   "text": "W 2001 roku Kenneth Savitsky, Nicholas Epley i Thomas Gilovich sprawdzili to w czterech badaniach. Ludzie zaliczali wpadki: towarzyskie gafy albo porażki w zadaniach na myślenie przy innych. I za każdym razem spodziewali się ostrzejszych ocen, niż wystawiali im obserwatorzy.",
+   "t0": 201.286,
+   "t1": 218.115,
+   "map": [
+    [
+     0,
+     98,
+     201.28638999999995,
+     207.73338999999996
+    ],
+    [
+     99,
+     123,
+     208.12438999999995,
+     209.42838999999995
+    ],
+    [
+     124,
+     190,
+     209.71438999999995,
+     213.25038999999995
+    ],
+    [
+     191,
+     275,
+     213.56938999999994,
+     218.11549999999997
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": false
+  },
+  {
+   "id": 23,
+   "text": "Dlaczego? Ty widzisz tylko swoją wpadkę. Widz widzi też okoliczności: trudne zadanie, zmęczenie, zwykły pech. Zadanie: przy następnej wpadce zapytaj, jak oceniłbyś kogoś innego w tej samej sytuacji. Zwykle łagodnie.",
+   "t0": 218.645,
+   "t1": 234.231,
+   "map": [
+    [
+     0,
+     9,
+     218.64549999999994,
+     219.19649999999993
+    ],
+    [
+     10,
+     40,
+     219.65549999999993,
+     221.65249999999995
+    ],
+    [
+     41,
+     69,
+     221.98549999999994,
+     223.82749999999993
+    ],
+    [
+     70,
+     109,
+     224.11049999999994,
+     226.60449999999994
+    ],
+    [
+     110,
+     118,
+     227.05149999999995,
+     227.54249999999993
+    ],
+    [
+     119,
+     198,
+     227.86949999999993,
+     232.66549999999992
+    ],
+    [
+     199,
+     215,
+     233.06149999999994,
+     234.23091999999994
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": false
+  },
+  {
+   "id": 24,
+   "text": "Sposób trzeci: nazwij to. Głośno albo w myślach: to tylko efekt reflektora. Brzmi zbyt prosto? Sprawdźmy.",
+   "t0": 235.311,
+   "t1": 242.955,
+   "map": [
+    [
+     0,
+     14,
+     235.31091999999992,
+     236.18691999999993
+    ],
+    [
+     15,
+     25,
+     236.51491999999993,
+     237.1769199999999
+    ],
+    [
+     26,
+     48,
+     237.48991999999993,
+     238.82391999999993
+    ],
+    [
+     49,
+     75,
+     239.12791999999993,
+     240.77491999999992
+    ],
+    [
+     76,
+     94,
+     241.17291999999992,
+     242.08591999999993
+    ],
+    [
+     95,
+     105,
+     242.45591999999994,
+     242.95488999999995
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 25,
+   "text": "W 2003 roku Savitsky i Gilovich kazali studentom wygłosić krótkie przemówienie prawie bez przygotowania. Części z nich powiedzieli wcześniej o pokrewnym złudzeniu: że zdenerwowanie widać z zewnątrz dużo słabiej, niż nam się wydaje.",
+   "t0": 243.485,
+   "t1": 257.458,
+   "map": [
+    [
+     0,
+     104,
+     243.48488999999995,
+     249.9648899999999
+    ],
+    [
+     105,
+     163,
+     250.3018899999999,
+     253.1188899999999
+    ],
+    [
+     164,
+     231,
+     253.38688999999994,
+     257.45807999999994
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": false
+  },
+  {
+   "id": 26,
+   "text": "Ci studenci oceniali swoje wystąpienia lepiej i czuli się spokojniej. A co najciekawsze: słuchacze też ocenili ich lepiej. Zadanie: przed następną rozmową, która cię stresuje, powiedz sobie jedno zdanie: widzą mnie dużo słabiej, niż myślę.",
+   "t0": 257.988,
+   "t1": 272.454,
+   "map": [
+    [
+     0,
+     69,
+     257.98807999999997,
+     261.78707999999995
+    ],
+    [
+     69,
+     123,
+     262.1340799999999,
+     265.08007999999995
+    ],
+    [
+     123,
+     133,
+     265.54607999999996,
+     266.04707999999994
+    ],
+    [
+     133,
+     200,
+     266.34307999999993,
+     270.00307999999995
+    ],
+    [
+     200,
+     239,
+     270.35607999999996,
+     272.45375999999993
+    ]
+   ],
+   "mode": "proporcja (6 zdań / 5 kawałków)",
+   "board_first": false
+  },
+  {
+   "id": 27,
+   "text": "Maskotka idzie na wesele kuzyna. Rano, przy kawie: chlap. Plama na samym środku koszuli.",
+   "t0": 273.534,
+   "t1": 279.656,
+   "map": [
+    [
+     0,
+     32,
+     273.53376,
+     275.41175999999996
+    ],
+    [
+     33,
+     50,
+     275.80375999999995,
+     276.83376
+    ],
+    [
+     51,
+     57,
+     277.11675999999994,
+     277.58075999999994
+    ],
+    [
+     58,
+     88,
+     277.91275999999993,
+     279.65640999999994
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 28,
+   "text": "Przez cały wieczór trzyma przed sobą szklankę soku. Na każdym zdjęciu stoi bokiem. Kiedy grają jej ulubioną piosenkę, zostaje przy stole, żeby nikt nie zobaczył plamy.",
+   "t0": 280.186,
+   "t1": 289.594,
+   "map": [
+    [
+     0,
+     51,
+     280.18640999999997,
+     282.84740999999997
+    ],
+    [
+     52,
+     82,
+     283.11241,
+     284.74841
+    ],
+    [
+     83,
+     167,
+     285.10041,
+     289.59412000000003
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": false
+  },
+  {
+   "id": 29,
+   "text": "Pod koniec nocy kuzyn siada obok i mówi: szkoda, że nie tańczyłaś. Myślałem, że się nudzisz.",
+   "t0": 290.674,
+   "t1": 296.039,
+   "map": [
+    [
+     0,
+     46,
+     290.6741200000001,
+     293.18212000000005
+    ],
+    [
+     46,
+     92,
+     293.53112000000004,
+     296.03871000000004
+    ]
+   ],
+   "mode": "proporcja (3 zdań / 2 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 30,
+   "text": "Maskotka spogląda w dół. Plama dawno wyschła. Nikt jej nie widział. Tylko ona patrzyła na nią przez cały wieczór.",
+   "t0": 296.569,
+   "t1": 303.446,
+   "map": [
+    [
+     0,
+     24,
+     296.56871000000007,
+     297.93271000000004
+    ],
+    [
+     24,
+     67,
+     298.33871000000005,
+     300.6977100000001
+    ],
+    [
+     67,
+     113,
+     300.9717100000001,
+     303.4458400000001
+    ]
+   ],
+   "mode": "proporcja (4 zdań / 3 kawałków)",
+   "board_first": false
+  },
+  {
+   "id": 31,
+   "text": "Ukryta lekcja: każdy patrzy we własny kadr. A skoro nikt cię nie ogląda, możesz spokojnie zatańczyć.",
+   "t0": 304.526,
+   "t1": 311.028,
+   "map": [
+    [
+     0,
+     14,
+     304.52584000000013,
+     305.3548400000001
+    ],
+    [
+     15,
+     43,
+     305.7098400000001,
+     307.4838400000001
+    ],
+    [
+     44,
+     100,
+     307.7478400000001,
+     311.0281300000001
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 32,
+   "text": "Następnym razem, kiedy poczujesz na sobie wszystkie oczy, przypomnij sobie przednią kamerę. Na środku jesteś tylko na swoim ekranie. A w następnym odcinku: dlaczego zapominasz to, czego się uczyłeś.",
+   "t0": 312.108,
+   "t1": 324.691,
+   "map": [
+    [
+     0,
+     91,
+     312.10813000000013,
+     316.94213000000013
+    ],
+    [
+     92,
+     132,
+     317.43713000000014,
+     319.89413000000013
+    ],
+    [
+     133,
+     155,
+     320.5391300000001,
+     321.8011300000001
+    ],
+    [
+     156,
+     198,
+     322.19213000000013,
+     324.69131367346955
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  }
+ ]
+}
