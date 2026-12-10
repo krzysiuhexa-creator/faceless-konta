@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-10",
+ "posts": [
+  {"type": "mm_carousel", "slug": "fed-podwyzka-grudzien", "time": "08:30",
+   "pl": {"tag": "FED", "date": "10.12.2026",
+     "src": "Źródła: HNGN, VistaP Global, The Library (raport z zamknięcia), Yahoo Finance",
+     "caption": "Fed podniósł stopy i zapowiada, że to nie koniec 🏦🇺🇸\n\nW środę wieczorem amerykański bank centralny podniósł stopy procentowe o 0,25 pkt proc., do przedziału 4,00–4,25%. Decyzja była jednogłośna (12 do 0). To druga podwyżka w tym roku.\n\nWedług nowych prognoz Fedu w 2027 r. mogą przyjść co najmniej dwie kolejne podwyżki, a mediana stopy na koniec 2027 r. to ok. 4,6%. Indeksy w USA zamknęły dzień prawie bez zmian.\n\nPrzesuń 👉\n\nŹródła: HNGN, VistaP Global, The Library (raport z zamknięcia sesji), Yahoo Finance\nInformacja, nie porada inwestycyjna.\n\n#fed #stopyprocentowe #gielda #rynki #usa",
+     "slides": [
+      {"kind": "cover", "kicker": "FED", "title": "Fed znowu podnosi stopy procentowe w USA", "big": "4,25%", "big_label": "górna granica stóp po decyzji z 9.12", "down": false},
+      {"kind": "bullets", "title": "Co zdecydowano", "items": ["Podwyżka o <b>0,25 pkt proc.</b>", "Przedział 4,00–4,25% (było 3,75–4,00%)", "Głosowanie jednogłośne: 12 do 0", "Druga podwyżka w tym roku"]},
+      {"kind": "bullets", "title": "Co dalej według Fedu", "items": ["W 2027 r. co najmniej <b>2 podwyżki</b>", "Stopa na koniec 2027 r.: ok. 4,6%", "Inflacja bazowa PCE w 2027 r.: 2,7%"]},
+      {"kind": "bullets", "title": "Reakcja Wall Street", "items": ["S&P 500 +0,01%, 7258 pkt", "Dow Jones −0,01%, 50&nbsp;735 pkt", "Nasdaq <b>+0,16%</b>, 24&nbsp;063 pkt"]},
+      {"kind": "why", "title": "Dlaczego to ważne", "text": "Wyższe stopy w USA to droższy kredyt. Fed sygnalizuje, że w 2027 r. może <b>podnosić je dalej</b>."}
+     ]},
+   "en": {"tag": "FED", "date": "Dec 10, 2026",
+     "src": "Sources: HNGN, VistaP Global, The Library (closing report), Yahoo Finance",
+     "caption": "The Fed raised rates and says it may not be done 🏦🇺🇸\n\nOn Wednesday the US central bank raised rates by a quarter point to a 4.00–4.25% range. The vote was unanimous (12-0). It's the second hike this year.\n\nThe Fed's new projections point to at least two more hikes in 2027, with a median rate of about 4.6% at the end of 2027. US stocks closed almost unchanged.\n\nSwipe 👉\n\nSources: HNGN, VistaP Global, The Library (closing report), Yahoo Finance\nInformation, not financial advice.\n\n#fed #interestrates #stocks #markets #usa",
+     "slides": [
+      {"kind": "cover", "kicker": "FED", "title": "The Fed raises US interest rates again", "big": "4.25%", "big_label": "upper end of the range after Dec 9", "down": false},
+      {"kind": "bullets", "title": "The decision", "items": ["A <b>quarter-point</b> hike", "Range 4.00–4.25% (was 3.75–4.00%)", "Unanimous vote: 12-0", "Second hike this year"]},
+      {"kind": "bullets", "title": "What the Fed projects", "items": ["At least <b>2 more hikes</b> in 2027", "Rate at end of 2027: about 4.6%", "Core PCE inflation in 2027: 2.7%"]},
+      {"kind": "bullets", "title": "Wall Street's reaction", "items": ["S&P 500 +0.01%, 7,258", "Dow Jones −0.01%, 50,735", "Nasdaq <b>+0.16%</b>, 24,063"]},
+      {"kind": "why", "title": "Why it matters", "text": "Higher US rates mean pricier credit. The Fed signals it may <b>keep raising</b> them in 2027."}
+     ]}},
+
+  {"type": "mm_carousel", "slug": "micron-skup", "time": "12:00",
+   "pl": {"tag": "BIZNES", "date": "10.12.2026",
+     "src": "Źródła: VistaP Global, The Library (raport z zamknięcia), Briefs Finance",
+     "caption": "Micron zyskał ponad 11% w jeden dzień 💾📈\n\nW środę akcje producenta pamięci Micron Technology podrożały o 11,13%, do 739,08 $. Powód: wygasło dwuletnie ograniczenie dużego skupu własnych akcji, które było związane z dotacjami z amerykańskiej ustawy CHIPS Act. Spółka ma program skupu o wartości ok. 35 mld $.\n\nSpółki od chipów rosły tego dnia o ponad 3%. Wyniki kwartalne Micron poda 17 grudnia.\n\nPrzesuń 👉\n\nŹródła: VistaP Global, The Library (raport z zamknięcia sesji), Briefs Finance\nInformacja, nie porada inwestycyjna.\n\n#micron #chipy #wallstreet #gielda #akcje",
+     "slides": [
+      {"kind": "cover", "kicker": "MICRON", "title": "Micron +11% w jeden dzień. Chodzi o skup akcji", "big": "+11,13%", "big_label": "kurs w środę 9.12", "down": false},
+      {"kind": "bullets", "title": "Co się stało", "items": ["Kurs na zamknięciu: <b>739,08 $</b>", "Wygasło 2-letnie ograniczenie skupu akcji", "Było związane z dotacjami z CHIPS&nbsp;Act", "Program skupu: ok. 35 mld $"]},
+      {"kind": "bullets", "title": "Co dalej", "items": ["Spółki od chipów: ponad +3% w środę", "Wyniki kwartalne Micron: <b>17 grudnia</b>"]},
+      {"kind": "why", "title": "Dlaczego to ważne", "text": "Po dwóch latach Micron znowu może wydawać duże kwoty na <b>skup własnych akcji</b>."}
+     ]},
+   "en": {"tag": "BUSINESS", "date": "Dec 10, 2026",
+     "src": "Sources: VistaP Global, The Library (closing report), Briefs Finance",
+     "caption": "Micron jumped more than 11% in a single day 💾📈\n\nOn Wednesday, memory maker Micron Technology rose 11.13% to $739.08. The reason: a two-year restriction on large share buybacks, tied to US CHIPS Act funding, expired. The company has a buyback program worth about $35B.\n\nChip stocks gained more than 3% on the day. Micron reports quarterly results on Dec 17.\n\nSwipe 👉\n\nSources: VistaP Global, The Library (closing report), Briefs Finance\nInformation, not financial advice.\n\n#micron #semiconductors #wallstreet #stocks #investing",
+     "slides": [
+      {"kind": "cover", "kicker": "MICRON", "title": "Micron +11% in one day. It's about buybacks", "big": "+11.13%", "big_label": "stock move on Wednesday, Dec 9", "down": false},
+      {"kind": "bullets", "title": "What happened", "items": ["Closing price: <b>$739.08</b>", "A 2-year buyback restriction expired", "It was tied to CHIPS Act funding", "Buyback program: about $35B"]},
+      {"kind": "bullets", "title": "What's next", "items": ["Chip stocks: up 3%+ on Wednesday", "Micron earnings: <b>Dec 17</b>"]},
+      {"kind": "why", "title": "Why it matters", "text": "After two years, Micron can again spend big on <b>buying back its own shares</b>."}
+     ]}},
+
+  {"type": "mm_numbers", "slug": "btc-50k", "time": "15:30",
+   "pl": {"tag": "KRYPTO", "date": "10.12.2026", "kicker": "BITCOIN W LICZBACH",
+     "value": "≈50&nbsp;000&nbsp;$", "value_label": "stan w nocy 9/10.12",
+     "chart": {"points": [59000, 40833, 50030], "labels": ["2.12", "dołek 5.12", "10.12"]},
+     "rows": [["Dołek 5.12", "poniżej 41&nbsp;000&nbsp;$", "dn"], ["Zmiana w 24 h", "ok. +6%", "upc"], ["Od rekordu z X 2025", "ok. −60%", "dn"], ["Ethereum", "ok. 1500&nbsp;$", ""]],
+     "src": "Źródła: Yahoo Finance, FXStreet, Bloomingbit, Crypto News Flash",
+     "caption": "Bitcoin wrócił do 50 000 $ 🪙📈\n\nW sobotę 5.12 kurs spadł poniżej 41 000 $. Rynek wystraszyła praca badaczy Google Quantum AI o tym, ile mocy obliczeniowej trzeba, żeby złamać klucz bitcoina. Takich komputerów na razie nie ma.\n\nW środę bitcoin wrócił powyżej 50 000 $, a w nocy kosztował ok. 50 000 $, ok. 6% więcej niż dobę wcześniej. Do rekordu z października 2025 r. (ponad 125 000 $) wciąż brakuje ok. 60%.\n\nMyślisz, że to odbicie się utrzyma? 👇\n\nŹródła: Yahoo Finance, FXStreet, Bloomingbit, Crypto News Flash\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #krypto #btc #kryptowaluty #rynki"},
+   "en": {"tag": "CRYPTO", "date": "Dec 10, 2026", "kicker": "BITCOIN BY THE NUMBERS",
+     "value": "≈$50,000", "value_label": "overnight Dec 9/10",
+     "chart": {"points": [59000, 40833, 50030], "labels": ["Dec 2", "low Dec 5", "Dec 10"]},
+     "rows": [["Low on Dec 5", "below $41,000", "dn"], ["24h change", "about +6%", "upc"], ["From Oct 2025 record", "about −60%", "dn"], ["Ethereum", "about $1,500", ""]],
+     "src": "Sources: Yahoo Finance, FXStreet, Bloomingbit, Crypto News Flash",
+     "caption": "Bitcoin is back at $50,000 🪙📈\n\nOn Saturday, Dec 5, it fell below $41,000. The market was spooked by a Google Quantum AI paper estimating how much computing power it would take to crack a bitcoin key. Such computers don't exist yet.\n\nOn Wednesday bitcoin climbed back above $50,000, and overnight it traded around $50,000, about 6% higher than a day earlier. It's still roughly 60% below its October 2025 record (above $125,000).\n\nDo you think the bounce holds? 👇\n\nSources: Yahoo Finance, FXStreet, Bloomingbit, Crypto News Flash\nInformation, not financial advice.\n\n#bitcoin #crypto #btc #cryptocurrency #markets"}},
+
+  {"type": "mm_carousel", "slug": "lululemon-prognoza", "time": "19:30",
+   "pl": {"tag": "BIZNES", "date": "10.12.2026", "mood": "down",
+     "src": "Źródła: raport Lululemon (SEC), Yahoo Finance, Investing.com",
+     "caption": "Lululemon tnie prognozę i kończy z butami 👟📉\n\nW III kwartale przychody Lululemon spadły o 9% rok do roku, do ok. 2,3 mld $. W obu Amerykach sprzedaż spadła o 16%, za granicą wzrosła o 8%. Zysk na akcję wyniósł 1,74 $ wobec 2,59 $ rok wcześniej.\n\nFirma obniżyła prognozę na cały rok: przychody 10,26–10,36 mld $, czyli o 7–8% mniej niż rok temu. Do połowy 2027 r. przestanie sprzedawać buty. W środę akcje mocno taniały.\n\nPrzesuń 👉\n\nŹródła: raport kwartalny Lululemon (SEC), Yahoo Finance, Investing.com\nInformacja, nie porada inwestycyjna.\n\n#lululemon #wallstreet #gielda #moda #akcje",
+     "slides": [
+      {"kind": "cover", "kicker": "LULULEMON", "title": "Lululemon tnie prognozę i rezygnuje z butów", "big": "−9%", "big_label": "przychody w III kwartale rok do roku", "down": true},
+      {"kind": "bullets", "title": "Wyniki kwartału", "items": ["Przychody: ok. <b>2,3 mld $</b>", "Obie Ameryki: −16%", "Rynki zagraniczne: +8%", "Zysk na akcję: 1,74 $ (rok temu 2,59&nbsp;$)"]},
+      {"kind": "bullets", "title": "Nowa prognoza na rok", "items": ["Przychody: 10,26–10,36 mld $", "To spadek o <b>7–8%</b> rok do roku", "Koniec sprzedaży butów w I poł. 2027 r."]},
+      {"kind": "why", "title": "Dlaczego to ważne", "text": "W środę akcje <b>mocno taniały</b>. Inwestorzy źle przyjęli cięcie prognozy."}
+     ]},
+   "en": {"tag": "BUSINESS", "date": "Dec 10, 2026", "mood": "down",
+     "src": "Sources: Lululemon release (SEC), Yahoo Finance, Investing.com",
+     "caption": "Lululemon cuts its outlook and quits footwear 👟📉\n\nThird-quarter revenue fell 9% year over year to about $2.3B. Sales in the Americas dropped 16%, while international grew 8%. EPS came in at $1.74, versus $2.59 a year earlier.\n\nThe company lowered its full-year outlook to $10.26–10.36B in revenue, a 7–8% decline. It will stop selling footwear in the first half of 2027. Shares fell sharply on Wednesday.\n\nSwipe 👉\n\nSources: Lululemon earnings release (SEC), Yahoo Finance, Investing.com\nInformation, not financial advice.\n\n#lululemon #wallstreet #stocks #retail #earnings",
+     "slides": [
+      {"kind": "cover", "kicker": "LULULEMON", "title": "Lululemon cuts its outlook and drops footwear", "big": "−9%", "big_label": "Q3 revenue, year over year", "down": true},
+      {"kind": "bullets", "title": "The quarter", "items": ["Revenue: about <b>$2.3B</b>", "Americas: −16%", "International: +8%", "EPS: $1.74 (a year ago&nbsp;$2.59)"]},
+      {"kind": "bullets", "title": "New full-year outlook", "items": ["Revenue: $10.26–10.36B", "A <b>7–8%</b> decline year over year", "Footwear exit in the first half of 2027"]},
+      {"kind": "why", "title": "Why it matters", "text": "Shares <b>fell sharply</b> on Wednesday. Investors didn't like the outlook cut."}
+     ]}},
+
+  {"type": "ukryta_yt", "slug": "blad-planowania", "time": "19:00",
+   "src": "Buehler, Griffin, Ross, Journal of Personality and Social Psychology (1994)",
+   "caption": "Dlaczego wszystko trwa dłużej, niż planujesz? ⏳\n\nTo błąd planowania. W badaniu z 1994 r. studenci psychologii mieli ocenić, ile zajmie im praca dyplomowa. Średnio planowali 33,9 dnia. Naprawdę zajęło im to średnio 55,5 dnia, a w zaplanowanym terminie skończyło tylko ok. 30% z nich.\n\nNajciekawsze: nawet ich „najgorszy scenariusz” (średnio 48,6 dnia) okazał się za krótki. Planując, wyobrażamy sobie, jak praca pójdzie gładko, a pomijamy to, jak naprawdę szło nam poprzednio.\n\nDlatego zanim powiesz „to zajmie godzinkę”, przypomnij sobie, ile trwało to ostatnim razem. To nie słaba wola. Tak działa nasza głowa.\n\nŹródła: Buehler, Griffin, Ross, „Exploring the »planning fallacy«”, Journal of Personality and Social Psychology (1994); Wikipedia: Planning fallacy\n\nObserwuj @ukryta.lekcja i zajrzyj na kanał „Ukryta Lekcja” na YouTube.\n\n#ukrytalekcja #psychologia #bladplanowania #produktywnosc #nawyki",
+   "slides": [
+    {"title": "dlaczego wszystko trwa <em>dłużej,</em> niż planujesz", "lines": ["„to zajmie mi godzinkę.”", "mija całe popołudnie.", "znasz to?"], "pose": "think"},
+    {"title": "to nie <em>lenistwo.</em>", "lines": ["to błąd planowania.", "planujemy najlepszy scenariusz,", "a życie idzie zwykłym."], "pose": "point"},
+    {"kicker": "eksperyment, 1994", "title": "studenci i praca dyplomowa", "box": {"n": "37", "l": "studentów psychologii"}, "lines": ["mieli ocenić, kiedy skończą.", "potem sprawdzono,", "ile trwało to naprawdę."], "pose": "point"},
+    {"title": "plan kontra życie", "bars": {"a": ["plan", "33,9 dnia", 33.9], "b": ["naprawdę", "55,5 dnia", 55.5]}, "lines": ["średnio o <em>3 tygodnie</em> dłużej."], "pose": "wow"},
+    {"kicker": "najgorszy scenariusz", "title": "nawet on był <em>za krótki</em>", "lines": ["„a gdyby wszystko poszło źle?”", "średnio: 48,6 dnia.", "naprawdę: 55,5 dnia."], "pose": "shrug"},
+    {"title": "tylko <em>3 na 10</em>", "lines": ["skończyło w terminie,", "który sami sobie dali."], "pose": "think"},
+    {"title": "dlaczego tak robimy?", "lines": ["patrzymy na <em>plan,</em>", "a nie na to,", "jak szło nam poprzednio."], "pose": "hips"},
+    {"title": "<em>ukryta lekcja:</em>", "lines": ["zanim powiesz „godzinka”,", "przypomnij sobie,", "ile trwało to ostatnio.", "i dopiero wtedy planuj."], "pose": "wave"},
+    {"title": "wyślij to komuś,", "lines": ["kto zawsze mówi", "„będę za <em>5 minut</em>”."], "pose": "wave"}
+   ]}
+ ]
+}
