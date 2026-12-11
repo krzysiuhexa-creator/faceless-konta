@@ -1,0 +1,434 @@
+{
+ "date": "2026-12-11",
+ "posts": [
+  {
+   "type": "mm_carousel",
+   "slug": "wall-street-czwartek",
+   "time": "08:30",
+   "pl": {
+    "tag": "GIEŁDA",
+    "date": "11.12.2026",
+    "mood": "down",
+    "src": "Źródła: AP / Yahoo Finance, VistaP Global, CBS News, Portfolio Terminal",
+    "caption": "Dow Jones stracił prawie 1600 punktów w jeden dzień 📉🇺🇸\n\nW czwartek wszystkie główne indeksy w USA spadły o ok. 3%. Dow Jones zamknął się na poziomie 49 148,59 pkt (−3,13%), S&P 500 na 7046,57 pkt (−2,91%), a Nasdaq na 23 334,34 pkt (−3,03%).\n\nPowód: dane o inflacji. Ceny w USA w listopadzie były o 3,7% wyższe niż rok wcześniej, a inflacja bazowa wyniosła 2,9%. Inwestorzy boją się, że Fed, który dzień wcześniej podniósł stopy, będzie je podnosił dalej. Indeks strachu VIX wzrósł do ok. 26 pkt.\n\nPrzesuń 👉\n\nŹródła: AP / Yahoo Finance, VistaP Global, CBS News, Portfolio Terminal\nInformacja, nie porada inwestycyjna.\n\n#wallstreet #gielda #inflacja #dowjones #rynki",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WALL STREET",
+      "title": "Czarny czwartek: Dow Jones traci prawie 1600 pkt",
+      "big": "−3,13%",
+      "big_label": "Dow Jones w czwartek 10.12",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "Jak zamknęły się indeksy",
+      "items": [
+       "Dow Jones: <b>49&nbsp;148,59 pkt</b> (−1587 pkt)",
+       "S&P 500: 7046,57 pkt (−2,91%)",
+       "Nasdaq: 23&nbsp;334,34 pkt (−3,03%)",
+       "Russell 2000: −2,99%"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Co wystraszyło rynek",
+      "items": [
+       "Inflacja w USA w listopadzie: <b>3,7%</b> r/r",
+       "Inflacja bazowa: 2,9% r/r",
+       "Dzień wcześniej Fed podniósł stopy",
+       "Rynek boi się kolejnych podwyżek"
+      ],
+      "stat": "≈26 pkt",
+      "stat_label": "indeks strachu VIX"
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Uporczywa inflacja to argument za <b>wyższymi stopami</b>, a droższy kredyt zwykle ciąży akcjom."
+     }
+    ]
+   },
+   "en": {
+    "tag": "STOCKS",
+    "date": "Dec 11, 2026",
+    "mood": "down",
+    "src": "Sources: AP / Yahoo Finance, VistaP Global, CBS News, Portfolio Terminal",
+    "caption": "The Dow lost almost 1,600 points in a single day 📉🇺🇸\n\nOn Thursday all major US indexes fell about 3%. The Dow closed at 49,148.59 (−3.13%), the S&P 500 at 7,046.57 (−2.91%) and the Nasdaq at 23,334.34 (−3.03%).\n\nThe trigger: inflation data. US prices in November were 3.7% higher than a year earlier, and core inflation came in at 2.9%. Investors worry the Fed, which raised rates a day earlier, will keep hiking. The VIX fear gauge rose to about 26.\n\nSwipe 👉\n\nSources: AP / Yahoo Finance, VistaP Global, CBS News, Portfolio Terminal\nInformation, not financial advice.\n\n#wallstreet #stocks #inflation #dowjones #markets",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WALL STREET",
+      "title": "Black Thursday: the Dow drops almost 1,600 points",
+      "big": "−3.13%",
+      "big_label": "Dow Jones on Thursday, Dec 10",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "Where indexes closed",
+      "items": [
+       "Dow Jones: <b>49,148.59</b> (−1,587 pts)",
+       "S&P 500: 7,046.57 (−2.91%)",
+       "Nasdaq: 23,334.34 (−3.03%)",
+       "Russell 2000: −2.99%"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "What spooked the market",
+      "items": [
+       "US inflation in November: <b>3.7%</b> y/y",
+       "Core inflation: 2.9% y/y",
+       "The Fed hiked rates a day earlier",
+       "Fear of more rate hikes"
+      ],
+      "stat": "≈26",
+      "stat_label": "VIX fear gauge"
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "Sticky inflation is an argument for <b>higher rates</b>, and pricier credit usually weighs on stocks."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "broadcom-ai",
+   "time": "12:00",
+   "pl": {
+    "tag": "BIZNES",
+    "date": "11.12.2026",
+    "src": "Źródła: Broadcom (raport kwartalny), BigGo Finance, AP / Yahoo Finance, Portfolio Terminal",
+    "caption": "Broadcom: sprzedaż chipów do AI wzrosła o 245% 🤖💾\n\nProducent chipów Broadcom podał wyniki za IV kwartał roku obrotowego 2026. Przychody wyniosły 35,4 mld $, o 97% więcej niż rok wcześniej. Z tego 22,3 mld $ to półprzewodniki do sztucznej inteligencji (+245% rok do roku).\n\nNa kolejny kwartał firma spodziewa się ok. 38,7 mld $ przychodów, w tym ok. 26 mld $ z chipów do AI. W czwartek, gdy prawie cała giełda w USA spadała, akcje Broadcomu poszły w górę.\n\nPrzesuń 👉\n\nŹródła: Broadcom (raport kwartalny), BigGo Finance, AP / Yahoo Finance, Portfolio Terminal\nInformacja, nie porada inwestycyjna.\n\n#broadcom #ai #chipy #wallstreet #akcje",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "BROADCOM",
+      "title": "Chipy do AI ciągną wyniki Broadcomu w górę",
+      "big": "+245%",
+      "big_label": "przychody z chipów do AI, rok do roku",
+      "down": false
+     },
+     {
+      "kind": "bars",
+      "title": "Przychody w kwartale",
+      "a_label": "rok temu",
+      "a_value": "18,0 mld $",
+      "a": 18.0,
+      "b_label": "teraz",
+      "b_value": "35,4 mld $",
+      "b": 35.4,
+      "note": "Wzrost o 97%. Z tego 22,3 mld $ to chipy do AI."
+     },
+     {
+      "kind": "bullets",
+      "title": "Co dalej",
+      "items": [
+       "Prognoza na kolejny kwartał: <b>ok. 38,7 mld $</b>",
+       "W tym chipy do AI: ok. 26 mld $",
+       "Akcje w czwartek <b>na plusie</b>, choć rynek spadał"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Popyt na infrastrukturę do AI wciąż rośnie, a Broadcom jest jednym z <b>głównych dostawców</b> chipów."
+     }
+    ]
+   },
+   "en": {
+    "tag": "BUSINESS",
+    "date": "Dec 11, 2026",
+    "src": "Sources: Broadcom (earnings release), BigGo Finance, AP / Yahoo Finance, Portfolio Terminal",
+    "caption": "Broadcom: AI chip sales up 245% 🤖💾\n\nChipmaker Broadcom reported results for the fourth quarter of fiscal 2026. Revenue was $35.4B, up 97% from a year earlier. Of that, $22.3B came from AI semiconductors (+245% year over year).\n\nFor the next quarter the company expects about $38.7B in revenue, including about $26B from AI chips. On Thursday, while almost the whole US market fell, Broadcom shares rose.\n\nSwipe 👉\n\nSources: Broadcom (earnings release), BigGo Finance, AP / Yahoo Finance, Portfolio Terminal\nInformation, not financial advice.\n\n#broadcom #ai #semiconductors #wallstreet #stocks",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "BROADCOM",
+      "title": "AI chips push Broadcom's results higher",
+      "big": "+245%",
+      "big_label": "AI chip revenue, year over year",
+      "down": false
+     },
+     {
+      "kind": "bars",
+      "title": "Quarterly revenue",
+      "a_label": "a year ago",
+      "a_value": "$18.0B",
+      "a": 18.0,
+      "b_label": "now",
+      "b_value": "$35.4B",
+      "b": 35.4,
+      "note": "Up 97%. $22.3B of it came from AI chips."
+     },
+     {
+      "kind": "bullets",
+      "title": "What's next",
+      "items": [
+       "Next-quarter outlook: <b>about $38.7B</b>",
+       "Of which AI chips: about $26B",
+       "Shares <b>rose</b> Thursday as the market fell"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "Demand for AI infrastructure keeps growing, and Broadcom is one of the <b>key chip suppliers</b>."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_numbers",
+   "slug": "btc-ponizej-48k",
+   "time": "15:30",
+   "pl": {
+    "tag": "KRYPTO",
+    "date": "11.12.2026",
+    "kicker": "BITCOIN W LICZBACH",
+    "mood": "down",
+    "value": "≈47&nbsp;000&nbsp;$",
+    "value_label": "stan w nocy 10/11.12",
+    "chart": {
+     "points": [
+      40833,
+      50030,
+      47000
+     ],
+     "labels": [
+      "dołek 5.12",
+      "10.12",
+      "11.12"
+     ]
+    },
+    "rows": [
+     [
+      "Zmiana w ok. 24 h",
+      "ok. −5%",
+      "dn"
+     ],
+     [
+      "Dołek 5.12",
+      "poniżej 41&nbsp;000&nbsp;$",
+      "dn"
+     ],
+     [
+      "Od rekordu z X 2025",
+      "ok. −60%",
+      "dn"
+     ],
+     [
+      "Ethereum",
+      "ok. 1450&nbsp;$",
+      ""
+     ]
+    ],
+    "src": "Źródła: TokenPost, MarketAlleys, Bloomingbit, VistaP Global",
+    "caption": "Bitcoin znów poniżej 48 000 $ 🪙📉\n\nW środę kurs wrócił powyżej 50 000 $, ale odbicie nie potrwało długo. W nocy z czwartku na piątek bitcoin kosztował ok. 47 000 $, ok. 5% mniej niż dobę wcześniej. Ethereum: ok. 1450 $.\n\nKryptowaluty spadały razem z giełdą w USA, po danych o inflacji (3,7% rok do roku) i podwyżce stóp przez Fed. Dołek z soboty 5.12 to niecałe 41 000 $, a do rekordu z października 2025 r. (ponad 125 000 $) brakuje ok. 60%.\n\nJak myślisz, co dalej? 👇\n\nŹródła: TokenPost, MarketAlleys, Bloomingbit, VistaP Global\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #krypto #btc #kryptowaluty #rynki"
+   },
+   "en": {
+    "tag": "CRYPTO",
+    "date": "Dec 11, 2026",
+    "kicker": "BITCOIN BY THE NUMBERS",
+    "mood": "down",
+    "value": "≈$47,000",
+    "value_label": "overnight Dec 10/11",
+    "chart": {
+     "points": [
+      40833,
+      50030,
+      47000
+     ],
+     "labels": [
+      "low Dec 5",
+      "Dec 10",
+      "Dec 11"
+     ]
+    },
+    "rows": [
+     [
+      "Change in about 24h",
+      "about −5%",
+      "dn"
+     ],
+     [
+      "Low on Dec 5",
+      "below $41,000",
+      "dn"
+     ],
+     [
+      "From Oct 2025 record",
+      "about −60%",
+      "dn"
+     ],
+     [
+      "Ethereum",
+      "about $1,450",
+      ""
+     ]
+    ],
+    "src": "Sources: TokenPost, MarketAlleys, Bloomingbit, VistaP Global",
+    "caption": "Bitcoin is back below $48,000 🪙📉\n\nOn Wednesday it climbed back above $50,000, but the bounce didn't last. Overnight into Friday bitcoin traded around $47,000, about 5% lower than a day earlier. Ethereum: about $1,450.\n\nCrypto fell along with US stocks after the inflation data (3.7% year over year) and the Fed's rate hike. Saturday's low (Dec 5) was just under $41,000, and the October 2025 record (above $125,000) is still about 60% away.\n\nWhat do you think comes next? 👇\n\nSources: TokenPost, MarketAlleys, Bloomingbit, VistaP Global\nInformation, not financial advice.\n\n#bitcoin #crypto #btc #cryptocurrency #markets"
+   }
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "wig20-czwartek",
+   "time": "19:30",
+   "pl": {
+    "tag": "GPW",
+    "date": "11.12.2026",
+    "mood": "down",
+    "src": "Źródła: PAP Biznes, Strefa Inwestorów, Inwestycje.pl, XYZ",
+    "caption": "WIG20 spadł o ponad 2%. Na plusie tylko jedna spółka 📉🇵🇱\n\nW czwartek WIG20 zamknął się na poziomie 4070 pkt (−2,03%), a szeroki WIG spadł o 1,68%. Najmocniej traciło KGHM (−5,32%). 19 z 20 spółek z WIG20 skończyło dzień na minusie.\n\nJedynym wyjątkiem był CD Projekt: +1,53%, do 291,60 zł. Mniejsze spółki trzymały się lepiej: mWIG40 −0,75%, sWIG80 −0,12%.\n\nPrzesuń 👉\n\nŹródła: PAP Biznes, Strefa Inwestorów, Inwestycje.pl, XYZ\nInformacja, nie porada inwestycyjna.\n\n#gpw #wig20 #gielda #kghm #cdprojekt",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "GPW",
+      "title": "WIG20 traci ponad 2%, na plusie tylko CD Projekt",
+      "big": "−2,03%",
+      "big_label": "WIG20 w czwartek 10.12, 4070 pkt",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "Jak zamknęły się indeksy",
+      "items": [
+       "WIG20: <b>4070 pkt</b> (−2,03%)",
+       "WIG: 154&nbsp;343,80 pkt (−1,68%)",
+       "mWIG40: −0,75%",
+       "sWIG80: −0,12%"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Kto zyskał, kto stracił",
+      "items": [
+       "KGHM: <b>−5,32%</b>, najmocniej w WIG20",
+       "19 z 20 spółek WIG20 na minusie",
+       "CD Projekt: +1,53%, do 291,60 zł"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Spadki objęły prawie wszystkie duże spółki. Największe firmy traciły <b>mocniej niż mniejsze</b>."
+     }
+    ]
+   },
+   "en": {
+    "tag": "POLAND",
+    "date": "Dec 11, 2026",
+    "mood": "down",
+    "src": "Sources: PAP Biznes, Strefa Inwestorów, Inwestycje.pl, XYZ",
+    "caption": "Poland's WIG20 fell more than 2%. Only one stock gained 📉🇵🇱\n\nOn Thursday the Warsaw blue-chip index WIG20 closed at 4,070 (−2.03%), and the broad WIG fell 1.68%. Copper miner KGHM dropped the most (−5.32%). 19 of the 20 WIG20 stocks ended the day lower.\n\nThe only exception was CD Projekt, the maker of The Witcher: +1.53% to PLN 291.60. Smaller companies held up better: mWIG40 −0.75%, sWIG80 −0.12%.\n\nSwipe 👉\n\nSources: PAP Biznes, Strefa Inwestorów, Inwestycje.pl, XYZ\nInformation, not financial advice.\n\n#poland #wig20 #stocks #kghm #cdprojekt",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WARSAW",
+      "title": "WIG20 drops 2%+, only CD Projekt gains",
+      "big": "−2.03%",
+      "big_label": "WIG20 on Thursday, Dec 10, at 4,070",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "Where indexes closed",
+      "items": [
+       "WIG20: <b>4,070</b> (−2.03%)",
+       "WIG: 154,343.80 (−1.68%)",
+       "mWIG40: −0.75%",
+       "sWIG80: −0.12%"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Winners and losers",
+      "items": [
+       "KGHM: <b>−5.32%</b>, worst in WIG20",
+       "19 of 20 WIG20 stocks fell",
+       "CD Projekt: +1.53% to PLN 291.60"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "The sell-off hit almost every blue chip. The biggest companies fell <b>more than smaller ones</b>."
+     }
+    ]
+   }
+  },
+  {
+   "type": "bangla_yt",
+   "slug": "big-ben-pensy",
+   "time": "18:00",
+   "src": "UK Parliament, Mental Floss, Smithsonian, NPR",
+   "caption": "Najsłynniejszy zegar świata regulują… stare monety 🕰️🪙\n\nNa wahadle Wielkiego Zegara w Westminsterze (tego od Big Bena) leży stosik starych brytyjskich pensów. Gdy zegarmistrzowie dołożą jedną monetę, zegar przyspiesza o ok. 0,4 sekundy na dobę. Gdy zdejmą, zwalnia.\n\nI czasem trzeba go poprawiać: w 2015 r. dzwon wybijał godziny nawet o 6 sekund za późno. A kiedyś stado szpaków usiadło na wskazówce minutowej i spowolniło zegar o ok. 4,5 minuty.\n\nWyślij to komuś, kto zawsze się spóźnia 👇\n\nŹródła: UK Parliament, Mental Floss, Smithsonian Magazine, NPR\n\nObserwuj @niewiemalebangla i zajrzyj na kanał „Nie wiem, ale bangla” na YouTube.\n\n#ciekawostki #londyn #bigben #zegar #niewiemalebangla",
+   "slides": [
+    {
+     "head": "Big Ben i monety",
+     "sub": "zegar regulują stare pensy",
+     "chip": "dziwne historie",
+     "cards": [
+      [
+       "🪙",
+       "stare pensy"
+      ],
+      [
+       "🕰️",
+       "na wahadle"
+      ],
+      [
+       "⏱️",
+       "0,4 s na dobę"
+      ]
+     ],
+     "stamp": "serio"
+    },
+    {
+     "head": "Jak to działa?",
+     "chip": "mechanizm",
+     "list": [
+      [
+       "🪙",
+       "Na wahadle leży <b>stosik starych pensów</b>"
+      ],
+      [
+       "➕",
+       "Dołożysz monetę: zegar <b>przyspiesza</b>"
+      ],
+      [
+       "➖",
+       "Zdejmiesz monetę: zegar <b>zwalnia</b>"
+      ],
+      [
+       "🔧",
+       "Tak robi się <b>drobne poprawki</b>"
+      ]
+     ]
+    },
+    {
+     "head": "Jedna moneta",
+     "chip": "liczba",
+     "big": "0,4 s",
+     "big_label": "tyle zegar zyskuje na dobę",
+     "note": "Mało? Ten zegar wybija godziny <b>całemu Londynowi</b>."
+    },
+    {
+     "head": "Wpadki zegara",
+     "chip": "zwrot",
+     "paper_kicker": "z archiwum, w skrócie",
+     "paper": "W 2015 r. dzwon spóźniał się nawet o <b>6 sekund</b>. A kiedyś szpaki usiadły na wskazówce i spowolniły zegar o <b>ok. 4,5 minuty</b>."
+    },
+    {
+     "head": "Wyślij to komuś",
+     "cta": "kto zawsze się <b>spóźnia</b>",
+     "cta_small": "może też potrzebuje pensa (chyba)"
+    }
+   ]
+  }
+ ]
+}
