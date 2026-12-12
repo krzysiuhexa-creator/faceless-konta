@@ -1,0 +1,482 @@
+{
+ "date": "2026-12-12",
+ "posts": [
+  {
+   "type": "mm_carousel",
+   "slug": "wall-street-tydzien-grudzien",
+   "time": "08:30",
+   "pl": {
+    "tag": "GIEŁDA",
+    "date": "12.12.2026",
+    "mood": "down",
+    "src": "Źródła: VistaP Global, The Company Chronicle, CEO Economy",
+    "caption": "S&P 500 stracił w tym tygodniu ponad 3% 📉🇺🇸\n\nTydzień na Wall Street zakończył się na minusie: S&P 500 −3,16%, Dow Jones −3,48%, Nasdaq −2,48%. S&P 500 jest już 9,6% poniżej rekordu z 6 października. Spadek o 10% od szczytu to tzw. korekta.\n\nW piątek część strat udało się odrobić. Indeks firm od półprzewodników zyskał 4,2%, Broadcom poszedł w górę o 8,7%, a Micron o 6,6%. W dół ciągnęły za to spółki naftowe, bo ropa potaniała o ok. 6%.\n\nPrzesuń 👉\n\nŹródła: VistaP Global, The Company Chronicle, CEO Economy\nInformacja, nie porada inwestycyjna.\n\n#wallstreet #gielda #sp500 #nasdaq #rynki",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WALL STREET",
+      "title": "S&P 500 kończy tydzień ponad 3% na minusie",
+      "big": "−3,16%",
+      "big_label": "S&P 500 w tygodniu 7–11.12",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "Bilans tygodnia",
+      "items": [
+       "S&P 500: <b>7066,17 pkt</b> (−3,16%)",
+       "Dow Jones: 48&nbsp;993,88 pkt (−3,48%)",
+       "Nasdaq: 23&nbsp;587,96 pkt (−2,48%)",
+       "Russell 2000: −4,57%"
+      ]
+     },
+     {
+      "kind": "bars",
+      "title": "Daleko do rekordu?",
+      "a_label": "rekord 6.10",
+      "a_value": "7818,93",
+      "a": 7818.93,
+      "b_label": "piątek 11.12",
+      "b_value": "7066,17",
+      "b": 7066.17,
+      "note": "S&P 500 jest 9,6% pod szczytem. Od 10% mówi się o <b>korekcie</b>."
+     },
+     {
+      "kind": "bullets",
+      "title": "Piątek: chipy w górę",
+      "items": [
+       "Indeks półprzewodników: +4,2%",
+       "Broadcom: +8,7%, Micron: +6,6%",
+       "Ropa WTI: <b>ok. −6%</b>",
+       "Exxon: −5,3%, Chevron: −5,5%"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Podwyżka stóp przez Fed i wysoka inflacja wciąż ciążą rynkom. Piątkowe odbicie nie zmieniło <b>słabego bilansu</b> tygodnia."
+     }
+    ]
+   },
+   "en": {
+    "tag": "STOCKS",
+    "date": "Dec 12, 2026",
+    "mood": "down",
+    "src": "Sources: VistaP Global, The Company Chronicle, CEO Economy",
+    "caption": "The S&P 500 lost more than 3% this week 📉🇺🇸\n\nWall Street ended the week in the red: S&P 500 −3.16%, Dow −3.48%, Nasdaq −2.48%. The S&P 500 is now 9.6% below its Oct 6 record. A 10% drop from the peak is what's called a correction.\n\nOn Friday some of the losses were recovered. The semiconductor index gained 4.2%, Broadcom rose 8.7% and Micron 6.6%. Oil companies dragged instead, as crude fell about 6%.\n\nSwipe 👉\n\nSources: VistaP Global, The Company Chronicle, CEO Economy\nInformation, not financial advice.\n\n#wallstreet #stocks #sp500 #nasdaq #markets",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WALL STREET",
+      "title": "The S&P 500 ends the week down more than 3%",
+      "big": "−3.16%",
+      "big_label": "S&P 500, week of Dec 7–11",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "The week in numbers",
+      "items": [
+       "S&P 500: <b>7,066.17</b> (−3.16%)",
+       "Dow Jones: 48,993.88 (−3.48%)",
+       "Nasdaq: 23,587.96 (−2.48%)",
+       "Russell 2000: −4.57%"
+      ]
+     },
+     {
+      "kind": "bars",
+      "title": "How far from the record?",
+      "a_label": "record Oct 6",
+      "a_value": "7,818.93",
+      "a": 7818.93,
+      "b_label": "Fri Dec 11",
+      "b_value": "7,066.17",
+      "b": 7066.17,
+      "note": "The S&P 500 is 9.6% below its peak. A 10% drop is called a <b>correction</b>."
+     },
+     {
+      "kind": "bullets",
+      "title": "Friday: chips bounce",
+      "items": [
+       "Semiconductor index: +4.2%",
+       "Broadcom: +8.7%, Micron: +6.6%",
+       "WTI crude: <b>about −6%</b>",
+       "Exxon: −5.3%, Chevron: −5.5%"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "The Fed's rate hike and high inflation still weigh on markets. Friday's bounce didn't change a <b>weak week</b>."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "ropa-minus-6",
+   "time": "12:00",
+   "review": true,
+   "pl": {
+    "tag": "SUROWCE",
+    "date": "12.12.2026",
+    "mood": "down",
+    "src": "Źródła: Reuters / Euronext, Yahoo Finance, VistaP Global, The Company Chronicle",
+    "caption": "Ropa potaniała o ok. 6% w jeden dzień 🛢️📉\n\nW piątek 11.12 ropa naftowa w USA (WTI) kosztowała na zamknięciu ok. 77 $ za baryłkę, najmniej od sierpnia. Brent też stracił ok. 6%.\n\nAnalitycy wiążą spadek z nadzieją na uspokojenie konfliktu z Iranem: Izba Reprezentantów USA poparła rezolucję ograniczającą udział USA w wojnie, a w Izraelu zmienił się premier. Do tego dochodzą obawy o słabszy popyt na ropę. Średnia cena benzyny w USA spadła do 3,45 $ za galon.\n\nPrzesuń 👉\n\nŹródła: Reuters / Euronext, Yahoo Finance, VistaP Global, The Company Chronicle\nInformacja, nie porada inwestycyjna.\n\n#ropa #surowce #paliwa #rynki #gospodarka",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "ROPA NAFTOWA",
+      "title": "Ropa najtańsza od sierpnia",
+      "big": "≈−6%",
+      "big_label": "ropa WTI i Brent w piątek 11.12",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "Co się stało",
+      "items": [
+       "WTI na zamknięciu: <b>ok. 77 $</b> za baryłkę",
+       "Najniżej od sierpnia",
+       "Benzyna w USA: 3,45 $ za galon",
+       "Exxon −5,3%, Chevron −5,5%"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Skąd spadek",
+      "items": [
+       "Izba Reprezentantów USA za ograniczeniem udziału w wojnie z Iranem",
+       "Zmiana premiera w Izraelu",
+       "Obawy o słabszy popyt na ropę"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Tańsza ropa może obniżyć ceny paliw i inflację. Analitycy podkreślają, że rynek liczy na pokój, ale <b>konflikt trwa</b>."
+     }
+    ]
+   },
+   "en": {
+    "tag": "COMMODITIES",
+    "date": "Dec 12, 2026",
+    "mood": "down",
+    "src": "Sources: Reuters / Euronext, Yahoo Finance, VistaP Global, The Company Chronicle",
+    "caption": "Oil fell about 6% in a single day 🛢️📉\n\nOn Friday, Dec 11, US crude (WTI) closed at about $77 a barrel, the lowest since August. Brent also lost about 6%.\n\nAnalysts link the drop to hopes of de-escalation with Iran: the US House backed a resolution to limit US involvement in the war, and Israel got a new prime minister. Add worries about weaker oil demand. The US average gasoline price fell to $3.45 a gallon.\n\nSwipe 👉\n\nSources: Reuters / Euronext, Yahoo Finance, VistaP Global, The Company Chronicle\nInformation, not financial advice.\n\n#oil #commodities #energy #markets #economy",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "CRUDE OIL",
+      "title": "Oil hits its lowest level since August",
+      "big": "≈−6%",
+      "big_label": "WTI and Brent on Friday, Dec 11",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "What happened",
+      "items": [
+       "WTI close: <b>about $77</b> a barrel",
+       "Lowest since August",
+       "US gasoline: $3.45 a gallon",
+       "Exxon −5.3%, Chevron −5.5%"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Why it fell",
+      "items": [
+       "US House backed limits on the war with Iran",
+       "Israel got a new prime minister",
+       "Worries about weaker oil demand"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "Cheaper oil can lower fuel prices and inflation. Analysts stress markets are pricing in peace, but <b>the conflict goes on</b>."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_numbers",
+   "slug": "btc-weekend-47k",
+   "time": "15:30",
+   "pl": {
+    "tag": "KRYPTO",
+    "date": "12.12.2026",
+    "kicker": "BITCOIN W LICZBACH",
+    "value": "≈47&nbsp;000&nbsp;$",
+    "value_label": "stan na 12.12, ok. 2:00",
+    "chart": {
+     "points": [
+      40833,
+      45620,
+      47160
+     ],
+     "labels": [
+      "dołek 5.12",
+      "dołek 11.12",
+      "12.12"
+     ]
+    },
+    "rows": [
+     [
+      "Piątkowy dołek",
+      "ok. 45&nbsp;600&nbsp;$",
+      "dn"
+     ],
+     [
+      "Dołek z 5.12",
+      "poniżej 41&nbsp;000&nbsp;$",
+      "dn"
+     ],
+     [
+      "Od rekordu z X 2025",
+      "ponad −60%",
+      "dn"
+     ],
+     [
+      "Ethereum",
+      "ok. 1450&nbsp;$",
+      ""
+     ]
+    ],
+    "src": "Źródła: CoinGecko, Cointelegraph, VistaP Global",
+    "caption": "Bitcoin w weekend trzyma się ok. 47 000 $ 🪙\n\nW piątek kurs spadł na chwilę do ok. 45 600 $, ale później odrobił większość strat. W nocy z piątku na sobotę bitcoin kosztował ok. 47 000 $. Ethereum: ok. 1450 $.\n\nTydzień temu, w sobotę 5.12, bitcoin był poniżej 41 000 $. Do rekordu z października 2025 r. (ponad 125 000 $) wciąż brakuje ponad 60%.\n\nJak myślisz, co dalej? 👇\n\nŹródła: CoinGecko, Cointelegraph, VistaP Global\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #krypto #btc #kryptowaluty #rynki"
+   },
+   "en": {
+    "tag": "CRYPTO",
+    "date": "Dec 12, 2026",
+    "kicker": "BITCOIN BY THE NUMBERS",
+    "value": "≈$47,000",
+    "value_label": "as of Dec 12, ~2:00 CET",
+    "chart": {
+     "points": [
+      40833,
+      45620,
+      47160
+     ],
+     "labels": [
+      "low Dec 5",
+      "low Dec 11",
+      "Dec 12"
+     ]
+    },
+    "rows": [
+     [
+      "Friday's low",
+      "about $45,600",
+      "dn"
+     ],
+     [
+      "Low on Dec 5",
+      "below $41,000",
+      "dn"
+     ],
+     [
+      "From Oct 2025 record",
+      "over −60%",
+      "dn"
+     ],
+     [
+      "Ethereum",
+      "about $1,450",
+      ""
+     ]
+    ],
+    "src": "Sources: CoinGecko, Cointelegraph, VistaP Global",
+    "caption": "Bitcoin holds around $47,000 over the weekend 🪙\n\nOn Friday it briefly fell to about $45,600 but later recovered most of the loss. Overnight into Saturday bitcoin traded around $47,000. Ethereum: about $1,450.\n\nA week ago, on Saturday Dec 5, bitcoin was below $41,000. The October 2025 record (above $125,000) is still more than 60% away.\n\nWhat do you think comes next? 👇\n\nSources: CoinGecko, Cointelegraph, VistaP Global\nInformation, not financial advice.\n\n#bitcoin #crypto #btc #cryptocurrency #markets"
+   }
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "wig20-4000",
+   "time": "19:30",
+   "pl": {
+    "tag": "GPW",
+    "date": "12.12.2026",
+    "mood": "down",
+    "src": "Źródła: Inwestycje.pl, Giełda360, ISBnews",
+    "caption": "WIG20 zamknął tydzień tuż nad granicą 4000 pkt 📉🇵🇱\n\nW piątek WIG20 spadł o 1,53%, do 4007,53 pkt. To druga z rzędu słaba sesja: w czwartek indeks stracił ok. 2%, więc w dwa dni ubyło mu ok. 3,5%. Szeroki WIG spadł o 1,32%.\n\nNajmocniej z dużych spółek tracił Orlen (−4,21%). Na plusie był m.in. Kruk (+6,7%) i Dino Polska (+2,67%).\n\nPrzesuń 👉\n\nŹródła: Inwestycje.pl, Giełda360, ISBnews\nInformacja, nie porada inwestycyjna.\n\n#gpw #wig20 #gielda #orlen #inwestowanie",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "GPW",
+      "title": "WIG20 kończy tydzień tuż nad 4000 pkt",
+      "big": "−1,53%",
+      "big_label": "WIG20 w piątek 11.12",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "Jak zamknęły się indeksy",
+      "items": [
+       "WIG20: <b>4007,53 pkt</b> (−1,53%)",
+       "WIG: 152&nbsp;305,10 pkt (−1,32%)",
+       "mWIG40: −0,94%",
+       "sWIG80: −0,44%"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Kto w górę, kto w dół",
+      "items": [
+       "Kruk: +6,7%",
+       "Dino Polska: +2,67%",
+       "Orlen: <b>−4,21%</b>",
+       "WIG20 w dwie sesje: ok. −3,5%"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "4000 pkt to ważna psychologicznie granica. Inwestorzy będą patrzeć, czy WIG20 <b>utrzyma ją</b> w przyszłym tygodniu."
+     }
+    ]
+   },
+   "en": {
+    "tag": "POLAND",
+    "date": "Dec 12, 2026",
+    "mood": "down",
+    "src": "Sources: Inwestycje.pl, Giełda360, ISBnews",
+    "caption": "Poland's WIG20 ended the week just above 4,000 📉🇵🇱\n\nOn Friday the Warsaw blue-chip index WIG20 fell 1.53% to 4,007.53. It was the second weak session in a row: on Thursday the index lost about 2%, so it shed about 3.5% in two days. The broad WIG fell 1.32%.\n\nFuel giant Orlen fell the most among big companies (−4.21%). Gainers included debt collector Kruk (+6.7%) and grocery chain Dino Polska (+2.67%).\n\nSwipe 👉\n\nSources: Inwestycje.pl, Giełda360, ISBnews\nInformation, not financial advice.\n\n#poland #wig20 #stocks #orlen #investing",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WARSAW STOCK EXCHANGE",
+      "title": "WIG20 ends the week just above 4,000",
+      "big": "−1.53%",
+      "big_label": "WIG20 on Friday, Dec 11",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "Where indexes closed",
+      "items": [
+       "WIG20: <b>4,007.53</b> (−1.53%)",
+       "WIG: 152,305.10 (−1.32%)",
+       "mWIG40: −0.94%",
+       "sWIG80: −0.44%"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Winners and losers",
+      "items": [
+       "Kruk: +6.7%",
+       "Dino Polska: +2.67%",
+       "Orlen: <b>−4.21%</b>",
+       "WIG20 over two sessions: about −3.5%"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "4,000 is a key psychological level. Investors will watch whether the WIG20 <b>holds it</b> next week."
+     }
+    ]
+   }
+  },
+  {
+   "type": "ukryta_yt",
+   "slug": "efekt-reflektora-skrot",
+   "time": "19:00",
+   "src": "Gilovich, Medvec, Savitsky, Journal of Personality and Social Psychology (2000)",
+   "caption": "Dlaczego wydaje ci się, że wszyscy na ciebie patrzą? 🔦\n\nTo efekt reflektora. W badaniu z 2000 r. studenci z Uniwersytetu Cornella wchodzili do sali w koszulce z piosenkarzem, który wśród ich rówieśników uchodził za obciach. Zgadywali, że koszulkę zauważy mniej więcej połowa obecnych. Zauważyło ok. 23%, czyli mniej więcej dwa razy mniej.\n\nTak działa nasza głowa: na własnym ekranie widzimy siebie wielko i na środku, a w cudzym kadrze jesteśmy małą postacią w tle. Mózg zaczyna od naszej perspektywy i za słabo ją poprawia. Co ciekawe, z koszulką, z której byli dumni, było podobnie: też przeceniali, ile osób ją zauważy.\n\nTo skrót najnowszego odcinka. W całym odcinku są jeszcze kolejne badania i 3 sposoby, żeby spojrzeć na siebie z cudzego kadru.\n\nŹródła: Gilovich, Medvec, Savitsky, „The spotlight effect in social judgment”, Journal of Personality and Social Psychology (2000); Psychology Today, „Stuck in Your Own Spotlight Misery” (2022)\n\nObserwuj @ukryta.lekcja i zajrzyj na kanał „Ukryta Lekcja” na YouTube.\n\n#ukrytalekcja #psychologia #efektreflektora #pewnoscsiebie #samorozwoj",
+   "slides": [
+    {
+     "title": "dlaczego wydaje ci się, że <em>wszyscy</em> patrzą",
+     "lines": [
+      "potykasz się w progu sklepu.",
+      "nic się nie stało.",
+      "a i tak czujesz: wszyscy widzieli."
+     ],
+     "pose": "think"
+    },
+    {
+     "title": "to nie <em>próżność.</em>",
+     "lines": [
+      "to efekt reflektora.",
+      "ma go prawie każdy."
+     ],
+     "pose": "point"
+    },
+    {
+     "kicker": "jak w telefonie",
+     "title": "przednia kamera",
+     "lines": [
+      "na swoim ekranie jesteś",
+      "duży i na samym środku.",
+      "w cudzym kadrze:",
+      "<em>mała kropka w tle.</em>"
+     ],
+     "pose": "hips"
+    },
+    {
+     "kicker": "eksperyment, 2000",
+     "title": "obciachowa koszulka",
+     "box": {
+      "n": "2000",
+      "l": "Uniwersytet Cornella"
+     },
+     "lines": [
+      "studenci wchodzili do sali",
+      "w koszulce z piosenkarzem,",
+      "który uchodził za obciach."
+     ],
+     "pose": "point"
+    },
+    {
+     "title": "ile osób zauważyło?",
+     "bars": {
+      "a": [
+       "zgadywali",
+       "ok. 50%",
+       50
+      ],
+      "b": [
+       "naprawdę",
+       "ok. 23%",
+       23
+      ]
+     },
+     "lines": [
+      "mniej więcej <em>dwa razy mniej.</em>"
+     ],
+     "pose": "wow"
+    },
+    {
+     "title": "i działa w <em>obie strony</em>",
+     "lines": [
+      "koszulka, z której byli dumni?",
+      "też przeceniali,",
+      "ile osób ją zauważy."
+     ],
+     "pose": "shrug"
+    },
+    {
+     "title": "<em>ukryta lekcja:</em>",
+     "lines": [
+      "każdy patrzy we własny kadr.",
+      "skoro nikt cię nie ogląda,",
+      "możesz spokojnie zatańczyć."
+     ],
+     "pose": "wave"
+    },
+    {
+     "title": "wyślij to komuś,",
+     "lines": [
+      "kto po każdej wpadce",
+      "myśli, że <em>wszyscy widzieli.</em>",
+      "cały odcinek: kanał",
+      "„ukryta lekcja” na youtube."
+     ],
+     "pose": "wave"
+    }
+   ]
+  }
+ ]
+}
