@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-13",
+ "posts": [
+  {"type": "mm_carousel", "slug": "btc-9-tygodni", "time": "08:30",
+   "pl": {"tag": "KRYPTO", "date": "13.12.2026", "mood": "down",
+     "src": "Źródła: 24/7 Wall St., Bitcoin.com News, CryptoTicker, CoinGecko",
+     "caption": "Bitcoin ma za sobą 9 spadkowych tygodni z rzędu 📉🪙\n\nOd października każdy tydzień na bitcoinie kończył się na minusie. Tak długa seria zdarzyła się wcześniej tylko raz, w 2022 r. Od początku serii kurs spadł o ok. 45%, a 5.12 dotknął ok. 40 800 $.\n\nW nocy z niedzieli na poniedziałek (ok. 0:59 czasu polskiego) zamyka się kolejny tydzień. Jeśli kurs będzie wtedy poniżej zamknięcia z 6.12 (ok. 46 400–46 500 $, zależnie od giełdy), będzie to 10. spadkowy tydzień z rzędu, czego jeszcze nie było. W sobotę po południu bitcoin kosztował ok. 48 000 $.\n\nJak myślisz, uda się przerwać serię? 👇\n\nŹródła: 24/7 Wall St., Bitcoin.com News, CryptoTicker, CoinGecko\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #krypto #btc #kryptowaluty #rynki",
+     "slides": [
+      {"kind": "cover", "kicker": "BITCOIN", "title": "Bitcoin o krok od rekordu. Niechlubnego", "big": "9", "big_label": "spadkowych tygodni z rzędu", "down": true},
+      {"kind": "bullets", "title": "Co się stało", "items": ["Od października każdy tydzień <b>na minusie</b>", "Tak długa seria była wcześniej tylko w 2022 r.", "Od początku serii: ok. −45%", "Dołek 5.12: ok. 40&nbsp;800&nbsp;$"]},
+      {"kind": "bars", "title": "Dziś w nocy rozstrzygnięcie", "a_label": "zamknięcie 6.12", "a_value": "≈46&nbsp;400&nbsp;$", "a": 46400, "b_label": "sobota 12.12", "b_value": "≈48&nbsp;000&nbsp;$", "b": 48000, "note": "Tydzień zamyka się ok. 0:59 w nocy. Poniżej poziomu z 6.12 to <b>10. tydzień</b> spadków."},
+      {"kind": "why", "title": "Dlaczego to ważne", "text": "Dziesięciu spadkowych tygodni z rzędu bitcoin jeszcze nie miał. Indeks nastrojów rynku to <b>7 na 100</b>, czyli skrajny strach."}
+     ]},
+   "en": {"tag": "CRYPTO", "date": "Dec 13, 2026", "mood": "down",
+     "src": "Sources: 24/7 Wall St., Bitcoin.com News, CryptoTicker, CoinGecko",
+     "caption": "Bitcoin has posted 9 losing weeks in a row 📉🪙\n\nSince October every single week has closed in the red for bitcoin. A streak this long happened only once before, in 2022. Since the streak began the price has fallen about 45%, and on Dec 5 it touched about $40,800.\n\nThe current week closes overnight from Sunday to Monday (23:59 UTC). If bitcoin is below the Dec 6 close (about $46,400–46,500, depending on the exchange), it will be the 10th losing week in a row, something that has never happened before. On Saturday afternoon bitcoin traded around $48,000.\n\nDo you think the streak ends tonight? 👇\n\nSources: 24/7 Wall St., Bitcoin.com News, CryptoTicker, CoinGecko\nInformation, not financial advice.\n\n#bitcoin #crypto #btc #cryptocurrency #markets",
+     "slides": [
+      {"kind": "cover", "kicker": "BITCOIN", "title": "Bitcoin is one step from an unwanted record", "big": "9", "big_label": "losing weeks in a row", "down": true},
+      {"kind": "bullets", "title": "What happened", "items": ["Every week since October <b>in the red</b>", "Only one streak this long before, in 2022", "Since the streak began: about −45%", "Low on Dec 5: about $40,800"]},
+      {"kind": "bars", "title": "Decided tonight", "a_label": "Dec 6 close", "a_value": "≈$46,400", "a": 46400, "b_label": "Sat, Dec 12", "b_value": "≈$48,000", "b": 48000, "note": "The week closes at 23:59 UTC. Below the Dec 6 level means a <b>10th losing week</b>."}
+      ,{"kind": "why", "title": "Why it matters", "text": "Bitcoin has never had ten losing weeks in a row. The market sentiment index is at <b>7 out of 100</b>: extreme fear."}
+     ]}},
+
+  {"type": "mm_carousel", "slug": "coinbase-kwanty", "time": "12:00",
+   "pl": {"tag": "KRYPTO", "date": "13.12.2026",
+     "src": "Źródła: Decrypt, Benzinga, TechTimes",
+     "caption": "Coinbase szykuje bitcoiny na erę komputerów kwantowych 🔐🪙\n\nGiełda Coinbase ogłosiła, że do 19 stycznia 2027 r. cały przechowywany przez nią bitcoin ma być odporny na ataki komputerów kwantowych i inne znane ataki kryptograficzne. Do 28 lutego to samo ma dotyczyć 85% wszystkich aktywów.\n\nJak? Środki trafiają do jednorazowych adresów, w których klucz publiczny jest ukryty, dopóki monety nie zostaną wydane. Sama firma zaznacza, że to zabezpieczenie, a nie pełna kryptografia postkwantowa. Klienci nie muszą nic robić. Komputery zdolne złamać szyfrowanie bitcoina jeszcze nie istnieją, ale temat wrócił po ostrzeżeniu NSA z 2.12. Tydzień później 83 firmy z branży krypto zobowiązały się przygotować plany przejścia na kryptografię postkwantową.\n\nPrzesuń 👉\n\nŹródła: Coinbase via Decrypt, Benzinga, TechTimes\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #coinbase #krypto #bezpieczenstwo #technologia",
+     "slides": [
+      {"kind": "cover", "kicker": "COINBASE", "title": "Coinbase szykuje bitcoiny na komputery kwantowe", "big": "19.01", "big_label": "termin dla całego przechowywanego BTC", "down": false},
+      {"kind": "bullets", "title": "Co ogłoszono", "items": ["100% przechowywanych BTC: do <b>19.01.2027</b>", "85% wszystkich aktywów: do 28.02", "Ponad 99% aktywów w zimnych portfelach", "Klienci nie muszą nic robić"]},
+      {"kind": "bullets", "title": "Jak to działa", "items": ["Środki trafiają do <b>jednorazowych adresów</b>", "Klucz publiczny ukryty do chwili wydania monet", "To zabezpieczenie, nie pełna kryptografia postkwantowa"]},
+      {"kind": "bullets", "title": "Harmonogram", "items": ["14.12: Dogecoin, Litecoin, Bitcoin Cash i inne", "6.01: Ethereum (bez stakingu), USDC i inne", "Koniec 2027: <b>prawie wszystkie</b> aktywa"]},
+      {"kind": "why", "title": "Dlaczego to ważne", "text": "Takie komputery kwantowe jeszcze nie istnieją. Ale od ostrzeżenia NSA z 2.12 branża krypto <b>zaczęła się zbroić</b>."}
+     ]},
+   "en": {"tag": "CRYPTO", "date": "Dec 13, 2026",
+     "src": "Sources: Decrypt, Benzinga, TechTimes",
+     "caption": "Coinbase is getting bitcoin ready for quantum computers 🔐🪙\n\nCoinbase says that by Jan 19, 2027, all the bitcoin it stores will be resistant to quantum and other known cryptographic attacks. By Feb 28, the same should apply to 85% of all assets.\n\nHow? Funds are moved to single-use addresses that keep the public key hidden until the coins are spent. The company itself says this is a mitigation, not full post-quantum cryptography. Customers don't need to do anything. Computers able to break bitcoin's encryption don't exist yet, but the topic came back after the NSA advisory on Dec 2. A week later 83 crypto firms pledged to prepare post-quantum roadmaps.\n\nSwipe 👉\n\nSources: Coinbase via Decrypt, Benzinga, TechTimes\nInformation, not financial advice.\n\n#bitcoin #coinbase #crypto #cybersecurity #tech",
+     "slides": [
+      {"kind": "cover", "kicker": "COINBASE", "title": "Coinbase gets bitcoin ready for quantum computers", "big": "Jan 19", "big_label": "deadline for all stored BTC", "down": false},
+      {"kind": "bullets", "title": "What was announced", "items": ["100% of stored BTC: by <b>Jan 19, 2027</b>", "85% of all assets: by Feb 28", "Over 99% of assets in cold storage", "No action needed from customers"]},
+      {"kind": "bullets", "title": "How it works", "items": ["Funds move to <b>single-use addresses</b>", "Public key stays hidden until coins are spent", "A mitigation, not full post-quantum cryptography"]},
+      {"kind": "bullets", "title": "Timeline", "items": ["Dec 14: Dogecoin, Litecoin, Bitcoin Cash and more", "Jan 6: non-staked Ethereum, USDC and more", "End of 2027: <b>nearly all</b> assets"]},
+      {"kind": "why", "title": "Why it matters", "text": "Such quantum computers don't exist yet. But since the NSA advisory on Dec 2, the crypto industry <b>has been preparing</b>."}
+     ]}},
+
+  {"type": "mm_numbers", "slug": "banki-centralne-tydzien", "time": "15:30",
+   "pl": {"tag": "GOSPODARKA", "date": "13.12.2026", "kicker": "TYDZIEŃ BANKÓW CENTRALNYCH", "value": "17–18.12", "value_label": "trzy duże banki decydują o stopach",
+          "rows": [["EBC, czw. 17.12", "2,50% → 2,75%?", ""], ["Bank Anglii, czw. 17.12", "4,00% → 4,25%?", ""], ["Bank Japonii, pt. 18.12", "1,25% → 1,50%?", ""], ["GUS, wt. 15.12", "inflacja za listopad", ""]],
+          "src": "Źródła: Reuters (Euronext, Yahoo Finance), The Standard, Jiji Press, Admiral Markets, Finwire, VeloBank",
+          "caption": "W tym tygodniu o stopach decydują trzy duże banki centralne 🏦\n\nCzwartek 17.12: Europejski Bank Centralny. Wszyscy ekonomiści w ankiecie Reuters (73 osoby) spodziewają się podwyżki depozytowej stopy o 0,25 pkt proc., do 2,75%. Inflacja w strefie euro w listopadzie: 3,7%.\n\nCzwartek 17.12: Bank Anglii. Rynek i większość ekonomistów w ankiecie Reuters (34 z 60) spodziewają się podwyżki z 4,00% do 4,25%.\n\nPiątek 18.12: Bank Japonii. Analitycy szacują podwyżkę z 1,25% do 1,50%.\n\nU nas we wtorek 15.12 GUS poda pełne dane o inflacji za listopad (szybki szacunek: 3,1%).\n\nKtóra decyzja interesuje cię najbardziej? 👇\n\nŹródła: Reuters (Euronext, Yahoo Finance), The Standard, Jiji Press, Admiral Markets, Finwire, VeloBank\nInformacja, nie porada inwestycyjna.\n\n#stopyprocentowe #ebc #gospodarka #inflacja #rynki"},
+   "en": {"tag": "ECONOMY", "date": "Dec 13, 2026", "kicker": "CENTRAL BANK WEEK", "value": "Dec 17–18", "value_label": "three big central banks decide on rates",
+          "rows": [["ECB, Thu Dec 17", "2.50% → 2.75%?", ""], ["Bank of England, Thu Dec 17", "4.00% → 4.25%?", ""], ["Bank of Japan, Fri Dec 18", "1.25% → 1.50%?", ""], ["Poland CPI, Tue Dec 15", "November data", ""]],
+          "src": "Sources: Reuters (Euronext, Yahoo Finance), The Standard, Jiji Press, Admiral Markets, Finwire, VeloBank",
+          "caption": "Three big central banks decide on rates this week 🏦\n\nThursday, Dec 17: the European Central Bank. All 73 economists in a Reuters poll expect the deposit rate to rise 0.25 points, to 2.75%. Eurozone inflation in November: 3.7%.\n\nThursday, Dec 17: the Bank of England. Markets and most economists in a Reuters poll (34 of 60) expect a hike from 4.00% to 4.25%.\n\nFriday, Dec 18: the Bank of Japan. Analysts expect a hike from 1.25% to 1.50%.\n\nIn Poland, the statistics office publishes full November inflation data on Tuesday, Dec 15 (flash estimate: 3.1%).\n\nWhich decision are you watching? 👇\n\nSources: Reuters (Euronext, Yahoo Finance), The Standard, Jiji Press, Admiral Markets, Finwire, VeloBank\nInformation, not financial advice.\n\n#interestrates #ecb #economy #inflation #markets"}},
+
+  {"type": "bangla_yt", "slug": "islandia-13-mikolajow", "time": "18:00", "src": "Smithsonian Magazine, Nordic Visitor, Wikipedia",
+   "caption": "Islandia nie ma jednego Mikołaja. Ma 13 🎅🇮🇸\n\nTo Jólasveinar, czyli psotni bracia z islandzkiego folkloru. Od 12 grudnia co noc przychodzi kolejny, a ostatni zjawia się 24 grudnia. Dzieci stawiają but na parapecie: grzeczne dostają drobny prezent, niegrzeczne ziemniak, często zgniły.\n\nKażdy brat ma swoją psotę: jeden liże łyżki, inny trzaska drzwiami, inny wyjada skyr (islandzki jogurt), a ostatni podkrada świece. Dziś, 13 grudnia, przychodzi drugi: ten, który podkrada mleko z obory. Imiona i charaktery braci utrwalił wiersz Jóhannesa úr Kötlum z 1932 r.\n\nA do tego jest jeszcze świąteczny kot, który według legendy pożera tych, co na święta nie dostali nowego ubrania 🐈‍⬛\n\nWyślij to komuś, kto co roku dostaje skarpetki 👇\n\nŹródła: Smithsonian Magazine, Nordic Visitor, Wikipedia (Icelandic Christmas folklore)\n\nObserwuj @niewiemalebangla i zajrzyj na kanał „Nie wiem, ale bangla” na YouTube.\n\n#ciekawostki #islandia #swieta #mikolaj #niewiemalebangla",
+   "slides": [
+    {"head": "Islandia ma 13 Mikołajów", "sub": "i każdy robi inną psotę", "chip": "dziwne tradycje", "cards": [["🎅", "13 braci"], ["🥾", "but w oknie"], ["🥔", "zgniły ziemniak"]], "stamp": "serio"},
+    {"head": "Jak to działa?", "chip": "zasady", "list": [["🗓️", "Od <b>12 grudnia</b> co noc przychodzi kolejny"], ["🥾", "Dzieci stawiają <b>but na parapecie</b>"], ["🍬", "Grzeczne dostają drobny prezent"], ["🥔", "Niegrzeczne: <b>ziemniak</b>, często zgniły"]]},
+    {"head": "Kto przychodzi?", "chip": "psoty", "list": [["🥄", "15.12: ten, co <b>liże łyżki</b>"], ["🚪", "18.12: ten, co <b>trzaska drzwiami</b>"], ["🥣", "19.12: ten, co <b>wyjada skyr</b>"], ["🕯️", "24.12: ten, co <b>podkrada świece</b>"]]},
+    {"head": "Ilu ich jest?", "chip": "liczba", "big": "13", "big_label": "nocy, od 12 do 24 grudnia", "note": "Dziś przychodzi drugi: ten, co <b>podkrada mleko</b> z obory."},
+    {"head": "A to nie wszystko", "chip": "bonus", "paper_kicker": "islandzka legenda, w skrócie", "paper": "Jest też <b>świąteczny kot</b>. Pożera tych, którzy na święta nie dostali <b>nowego ubrania</b>. Ratują nawet skarpetki."},
+    {"head": "Wyślij to komuś", "cta": "kto co roku dostaje <b>skarpetki</b>", "cta_small": "teraz wie, że to dla jego bezpieczeństwa (chyba)"}
+   ]}
+ ]
+}
