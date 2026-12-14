@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-14",
+ "posts": [
+  {"type": "mm_carousel", "slug": "btc-koniec-serii", "time": "08:30",
+   "pl": {"tag": "KRYPTO", "date": "14.12.2026",
+     "src": "Źródła: Cointelegraph (via PANews), COINOTAG, BlockBeats (via KuCoin)",
+     "caption": "Bitcoin przerwał serię 9 spadkowych tygodni 🟢🪙\n\nTydzień, który zamknął się w nocy z niedzieli na poniedziałek, bitcoin skończył na plusie: otwarcie ok. 46 409 $, zamknięcie ok. 47 587 $, czyli ok. +2,5%. To pierwszy wzrostowy tydzień od ok. 10 tygodni.\n\nDziesiąty spadkowy tydzień z rzędu byłby rekordem. Tym razem się nie udało. Wcześniej 9 spadkowych tygodni z rzędu bitcoin miał tylko raz, w 2022 r. W trakcie obecnej serii stracił ok. 46%.\n\nCzy to początek odbicia, czy tylko przerwa? 👇\n\nŹródła: Cointelegraph (via PANews), COINOTAG, BlockBeats (via KuCoin)\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #krypto #btc #kryptowaluty #rynki",
+     "slides": [
+      {"kind": "cover", "kicker": "BITCOIN", "title": "Bitcoin przerwał serię spadków", "big": "+2,5%", "big_label": "w tygodniu do 14.12", "down": false},
+      {"kind": "bullets", "title": "Co się stało", "items": ["Tydzień zamknięty <b>na plusie</b>", "Pierwszy wzrostowy tydzień od ok. 10 tygodni", "Rekord 10 spadkowych tygodni <b>nie padł</b>", "9 tygodni z rzędu było wcześniej tylko w 2022 r."]},
+      {"kind": "bars", "title": "Tydzień w liczbach", "a_label": "otwarcie 7.12", "a_value": "≈46&nbsp;409&nbsp;$", "a": 46409, "b_label": "zamknięcie 14.12", "b_value": "≈47&nbsp;587&nbsp;$", "b": 47587, "note": "Tydzień zamyka się w nocy z niedzieli na poniedziałek."},
+      {"kind": "why", "title": "Dlaczego to ważne", "text": "Seria się skończyła, ale w jej trakcie bitcoin stracił <b>ok.&nbsp;46%</b>. Jeden zielony tydzień to jeszcze nie trend."}
+     ]},
+   "en": {"tag": "CRYPTO", "date": "Dec 14, 2026",
+     "src": "Sources: Cointelegraph (via PANews), COINOTAG, BlockBeats (via KuCoin)",
+     "caption": "Bitcoin snaps its 9-week losing streak 🟢🪙\n\nThe week that closed overnight from Sunday to Monday ended in the green for bitcoin: it opened around $46,409 and closed around $47,587, roughly +2.5%. It's the first winning week in about 10 weeks.\n\nA 10th straight losing week would have been a record. It didn't happen. Bitcoin had nine losing weeks in a row only once before, in 2022. During the current streak it lost about 46%.\n\nStart of a rebound or just a pause? 👇\n\nSources: Cointelegraph (via PANews), COINOTAG, BlockBeats (via KuCoin)\nInformation, not financial advice.\n\n#bitcoin #crypto #btc #cryptocurrency #markets",
+     "slides": [
+      {"kind": "cover", "kicker": "BITCOIN", "title": "Bitcoin snaps its losing streak", "big": "+2.5%", "big_label": "week ending Dec 14", "down": false},
+      {"kind": "bullets", "title": "What happened", "items": ["The week closed <b>in the green</b>", "First winning week in about 10 weeks", "The 10-week losing record <b>didn't happen</b>", "Only one 9-week streak before, in 2022"]},
+      {"kind": "bars", "title": "The week in numbers", "a_label": "Dec 7 open", "a_value": "≈$46,409", "a": 46409, "b_label": "Dec 14 close", "b_value": "≈$47,587", "b": 47587, "note": "The weekly candle closes at 00:00 UTC on Monday."},
+      {"kind": "why", "title": "Why it matters", "text": "The streak is over, but during it bitcoin lost <b>about&nbsp;46%</b>. One green week is not a trend yet."}
+     ]}},
+
+  {"type": "mm_carousel", "slug": "japonia-tankan", "time": "12:00",
+   "pl": {"tag": "GOSPODARKA", "date": "14.12.2026",
+     "src": "Źródła: Bank Japonii (Tankan) via Reuters, RTTNews, FXStreet",
+     "caption": "Japońskie fabryki w najlepszych nastrojach od 1991 r. 🇯🇵🏭\n\nBank Japonii opublikował w poniedziałek kwartalną ankietę Tankan. Indeks nastrojów dużych firm przemysłowych wzrósł do +27 z +24 we wrześniu. Rynek spodziewał się +26. To najwyższy poziom od 1991 r.\n\nDuże firmy usługowe: +36 (wcześniej +35). Ale obie grupy spodziewają się, że w ciągu najbliższych 3 miesięcy będzie gorzej. Za dolara płaci się ok. 161 jenów, najwięcej od mniej więcej 4 miesięcy.\n\nAnkieta wychodzi tuż przed piątkową decyzją Banku Japonii. Analitycy spodziewają się podwyżki stóp z 1,25% do 1,5%.\n\nPrzesuń 👉\n\nŹródła: Bank Japonii (Tankan) via Reuters, RTTNews, FXStreet\nInformacja, nie porada inwestycyjna.\n\n#japonia #gospodarka #stopyprocentowe #rynki #ekonomia",
+     "slides": [
+      {"kind": "cover", "kicker": "JAPONIA", "title": "Japońskie fabryki w najlepszym nastroju od 1991 r.", "big": "+27", "big_label": "indeks Tankan, duże firmy przemysłowe", "down": false},
+      {"kind": "bars", "title": "Nastroje dużych fabryk", "a_label": "wrzesień", "a_value": "+24", "a": 24, "b_label": "grudzień", "b_value": "+27", "b": 27, "note": "Rynek spodziewał się +26. Duże firmy usługowe: <b>+36</b> (wcześniej +35)."},
+      {"kind": "bullets", "title": "Ale uwaga", "items": ["Obie grupy firm spodziewają się <b>pogorszenia</b>", "Dolar: ok. 161 jenów, blisko 4-mies. szczytu", "Piątek 18.12: decyzja Banku Japonii"]},
+      {"kind": "why", "title": "Dlaczego to ważne", "text": "Dobre nastroje firm to argument za podwyżką. Analitycy spodziewają się w piątek stóp <b>1,5%</b> zamiast 1,25%."}
+     ]},
+   "en": {"tag": "ECONOMY", "date": "Dec 14, 2026",
+     "src": "Sources: Bank of Japan (Tankan) via Reuters, RTTNews, FXStreet",
+     "caption": "Japan's big manufacturers are the most upbeat since 1991 🇯🇵🏭\n\nThe Bank of Japan released its quarterly Tankan survey on Monday. The sentiment index for large manufacturers rose to +27 from +24 in September. Markets expected +26. That's the highest level since 1991.\n\nLarge non-manufacturers: +36 (from +35). But both groups expect conditions to worsen over the next three months. The dollar buys about 161 yen, near a four-month high.\n\nThe survey lands just ahead of Friday's Bank of Japan decision. Analysts expect a rate hike from 1.25% to 1.5%.\n\nSwipe 👉\n\nSources: Bank of Japan (Tankan) via Reuters, RTTNews, FXStreet\nInformation, not financial advice.\n\n#japan #economy #interestrates #markets #boj",
+     "slides": [
+      {"kind": "cover", "kicker": "JAPAN", "title": "Japan's big factories are the most upbeat since 1991", "big": "+27", "big_label": "Tankan index, large manufacturers", "down": false},
+      {"kind": "bars", "title": "Big manufacturers' mood", "a_label": "September", "a_value": "+24", "a": 24, "b_label": "December", "b_value": "+27", "b": 27, "note": "Markets expected +26. Large non-manufacturers: <b>+36</b> (from +35)."},
+      {"kind": "bullets", "title": "But watch out", "items": ["Both groups expect conditions to <b>worsen</b>", "Yen: about 161 per dollar, near a 4-month high", "Friday, Dec 18: Bank of Japan decision"]},
+      {"kind": "why", "title": "Why it matters", "text": "Upbeat companies support a hike. Analysts expect Friday's rate at <b>1.5%</b>, up from 1.25%."}
+     ]}},
+
+  {"type": "mm_numbers", "slug": "oracle-wyniki", "time": "15:30",
+   "pl": {"tag": "BIZNES", "date": "14.12.2026", "kicker": "ORACLE PRZED WYNIKAMI", "value": "21,3&nbsp;mld&nbsp;$", "value_label": "tyle przychodów w kwartale szacują analitycy",
+          "chart": {"points": [16.06, 21.32], "labels": ["rok temu", "prognoza"]},
+          "rows": [["przychody rok temu", "16,06 mld $", ""], ["zysk na akcję: prognoza", "1,89 $", ""], ["zysk na akcję rok temu", "2,26 $", ""], ["portfel zamówień (31.08)", "664 mld $", "upc"]],
+          "src": "Źródła: Benzinga, TipRanks, Oracle (SEC), Yahoo Finance",
+          "caption": "Oracle podaje dziś wyniki. Oto liczby, na które patrzy rynek 🔢☁️\n\nWyniki za II kwartał roku obrotowego Oracle opublikuje po zamknięciu sesji w USA, czyli późnym wieczorem czasu polskiego.\n\nAnalitycy szacują przychody na ok. 21,3 mld $ (rok temu 16,06 mld $, czyli ok. +33%) i zysk na akcję 1,89 $ (rok temu 2,26 $). Portfel zamówień (RPO) na koniec sierpnia wynosił 664 mld $.\n\nOracle to jeden z największych dostawców chmury dla firm AI, więc rynek potraktuje te wyniki jako test całego boomu na sztuczną inteligencję.\n\nCo cię najbardziej ciekawi w tych wynikach? 👇\n\nŹródła: Benzinga, TipRanks, Oracle (SEC), Yahoo Finance\nInformacja, nie porada inwestycyjna.\n\n#oracle #ai #gielda #wyniki #rynki"},
+   "en": {"tag": "BUSINESS", "date": "Dec 14, 2026", "kicker": "ORACLE EARNINGS TODAY", "value": "$21.3B", "value_label": "analysts' revenue estimate for the quarter",
+          "chart": {"points": [16.06, 21.32], "labels": ["year ago", "estimate"]},
+          "rows": [["revenue a year ago", "$16.06B", ""], ["EPS estimate", "$1.89", ""], ["EPS a year ago", "$2.26", ""], ["backlog (RPO, Aug 31)", "$664B", "upc"]],
+          "src": "Sources: Benzinga, TipRanks, Oracle (SEC), Yahoo Finance",
+          "caption": "Oracle reports today. Here are the numbers the market is watching 🔢☁️\n\nOracle releases its fiscal Q2 results after the US market close.\n\nAnalysts expect revenue of about $21.3B (a year ago: $16.06B, roughly +33%) and EPS of $1.89 (a year ago: $2.26). Its backlog of remaining performance obligations stood at $664B at the end of August.\n\nOracle is one of the biggest cloud providers for AI companies, so the market will read these results as a test of the whole AI boom.\n\nWhat are you watching most? 👇\n\nSources: Benzinga, TipRanks, Oracle (SEC), Yahoo Finance\nInformation, not financial advice.\n\n#oracle #ai #stocks #earnings #markets"}},
+
+  {"type": "bangla_yt", "slug": "mona-lisa-skrot", "time": "18:00", "src": "Smithsonian Magazine, History.com, NPR",
+   "caption": "W 1911 r. ktoś wyniósł z Luwru Mona Lisę. Przez ponad dobę nikt tego nie zauważył 🖼️🥼\n\nW poniedziałek, gdy muzeum było zamknięte dla zwiedzających, Vincenzo Peruggia, były pracownik Luwru, w białym fartuchu takim jak u obsługi zdjął obraz ze ściany. Mona Lisa jest namalowana na desce, więc schował ją pod fartuch. Zamknięte drzwi otworzył mu pomocny hydraulik.\n\nBrak obrazu zauważył dopiero we wtorek malarz, który chciał go malować. A gdy Luwr znów się otworzył, tysiące ludzi przyszły oglądać pustą ścianę i cztery haczyki. Wśród nich był Franz Kafka. Przed kradzieżą Mona Lisa wcale nie była najsłynniejszym obrazem świata. Po niej już tak.\n\nCały odcinek: kanał „Nie wiem, ale bangla” na YouTube. Jest w nim Picasso na przesłuchaniu, kufer z podwójnym dnem i list podpisany „Leonardo”.\n\nWyślij to komuś, kto zawsze mówi, że nikt nie zauważy 👇\n\nŹródła: Smithsonian Magazine, History.com, NPR, The Washington Post, History Hit\n\nObserwuj @niewiemalebangla i zajrzyj na kanał „Nie wiem, ale bangla” na YouTube.\n\n#historia #ciekawostki #monalisa #dziwnehistorie #niewiemalebangla",
+   "slides": [
+    {"head": "Ukradli Mona Lisę", "sub": "i dopiero wtedy stała się sławna", "chip": "dziwne historie", "cards": [["🖼️", "Luwr, 1911"], ["🥼", "biały fartuch"], ["🔧", "pomocny hydraulik"]], "stamp": "serio"},
+    {"head": "Jak to zrobił?", "chip": "kradzież", "list": [["🗓️", "Poniedziałek, Luwr <b>zamknięty</b> dla zwiedzających"], ["🥼", "Biały fartuch, <b>jak u obsługi</b>"], ["🪵", "Obraz na desce, więc <b>pod fartuch</b>"], ["🔧", "Drzwi otworzył mu <b>hydraulik</b>"]]},
+    {"head": "Nikt nie zauważył", "chip": "serio", "big": "24+", "big_label": "godziny bez Mona Lisy na ścianie", "note": "Pytanie „a gdzie obraz?” zadał dopiero we wtorek <b>malarz</b>."},
+    {"head": "Kolejka do pustej ściany", "chip": "zwrot", "paper_kicker": "Luwr po ponownym otwarciu", "paper": "Tysiące ludzi przyszły oglądać <b>pustą ścianę</b> i cztery haczyki. Był wśród nich Franz Kafka."},
+    {"head": "Cały odcinek", "chip": "youtube", "paper_kicker": "Picasso, kufer i list od „Leonardo”", "paper": "Kanał <b>„Nie wiem, ale bangla”</b> na YouTube."},
+    {"head": "Wyślij to komuś", "cta": "kto zawsze mówi, że <b>nikt nie zauważy</b>", "cta_small": "hydraulik by pomógł (chyba)"}
+   ]}
+ ]
+}
