@@ -1,0 +1,974 @@
+{
+ "total": 310.306,
+ "frags": [
+  {
+   "id": 1,
+   "text": "Kolorado, rok 1945. Rolnik bierze siekierę. Kogut traci głowę. I idzie dalej.",
+   "t0": 0.6,
+   "t1": 9.288,
+   "map": [
+    [
+     0,
+     10,
+     0.6,
+     1.3234469999999998
+    ],
+    [
+     10,
+     34,
+     1.537143,
+     3.8981600000000003
+    ],
+    [
+     34,
+     50,
+     4.28234,
+     5.87803
+    ],
+    [
+     50,
+     56,
+     6.3083,
+     6.76302
+    ],
+    [
+     56,
+     63,
+     6.949949999999999,
+     7.805079999999999
+    ],
+    [
+     63,
+     77,
+     8.2915,
+     9.288026
+    ]
+   ],
+   "mode": "interp (4z/6k)"
+  },
+  {
+   "id": 2,
+   "text": "Nie przez minutę. Nie przez godzinę. Przez półtora roku.",
+   "t0": 9.788,
+   "t1": 14.013,
+   "map": [
+    [
+     0,
+     17,
+     9.788025999999999,
+     10.932445999999997
+    ],
+    [
+     18,
+     36,
+     11.180645999999998,
+     12.197845999999998
+    ],
+    [
+     37,
+     56,
+     12.455145999999997,
+     14.013463999999997
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 3,
+   "text": "Ten kogut jeździł w trasę po Ameryce, trafił do gazet i zarabiał pieniądze, o których wielu ludzi mogło tylko pomarzyć.",
+   "t0": 14.513,
+   "t1": 21.79,
+   "map": [
+    [
+     0,
+     119,
+     14.513463999999995,
+     21.790355999999996
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 4,
+   "text": "Dziś: Mike. Kogut, który udowodnił, że głowa jest przereklamowana.",
+   "t0": 22.29,
+   "t1": 28.143,
+   "map": [
+    [
+     0,
+     5,
+     22.290355999999996,
+     22.884455999999997
+    ],
+    [
+     6,
+     11,
+     23.233855999999996,
+     23.798955999999993
+    ],
+    [
+     12,
+     66,
+     24.037655999999995,
+     28.143425999999995
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 5,
+   "text": "Miasteczko Fruita w Kolorado. Dziesiąty września 1945 roku. Na farmie małżeństwo szykuje kurczaki na sprzedaż. Czterdzieści, może pięćdziesiąt sztuk jednego dnia.",
+   "t0": 29.073,
+   "t1": 41.084,
+   "map": [
+    [
+     0,
+     29,
+     29.073425999999994,
+     30.777825999999994
+    ],
+    [
+     30,
+     59,
+     31.117825999999994,
+     34.36132599999999
+    ],
+    [
+     60,
+     110,
+     34.74452599999999,
+     37.675926
+    ],
+    [
+     111,
+     162,
+     37.905525999999995,
+     41.084311
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 6,
+   "text": "Dla uczciwości: według innej, bardzo popularnej wersji chodziło o kolację z teściową, która uwielbiała kurzą szyję. Tak czy inaczej: rolnik bierze siekierę.",
+   "t0": 41.584,
+   "t1": 52.523,
+   "map": [
+    [
+     0,
+     15,
+     41.584311,
+     42.671710999999995
+    ],
+    [
+     16,
+     115,
+     42.865010999999996,
+     49.425911
+    ],
+    [
+     116,
+     132,
+     49.837511,
+     50.755210999999996
+    ],
+    [
+     133,
+     156,
+     51.022411,
+     52.52282999999999
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 7,
+   "text": "Jeden z kogutów, młody wyandotte, dostaje cios. Głowa spada. A kogut chwieje się, otrząsa… i zaczyna chodzić po podwórku. Jakby nic się nie stało.",
+   "t0": 53.453,
+   "t1": 64.723,
+   "map": [
+    [
+     0,
+     47,
+     53.45282999999999,
+     55.78762999999999
+    ],
+    [
+     48,
+     60,
+     56.00332999999999,
+     56.88992999999999
+    ],
+    [
+     61,
+     90,
+     57.224129999999995,
+     58.337129999999995
+    ],
+    [
+     91,
+     121,
+     58.58552999999999,
+     61.01893
+    ],
+    [
+     122,
+     146,
+     61.42952999999999,
+     64.722857
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 8,
+   "text": "Próbuje dziobać ziemię. Próbuje czyścić pióra. Próbuje nawet piać. Wychodzi z tego tylko bulgotanie z szyi.",
+   "t0": 65.223,
+   "t1": 72.503,
+   "map": [
+    [
+     0,
+     67,
+     65.222857,
+     69.49025699999999
+    ],
+    [
+     67,
+     107,
+     69.884657,
+     72.502737
+    ]
+   ],
+   "mode": "interp (4z/2k)"
+  },
+  {
+   "id": 9,
+   "text": "Rolnik wkłada go na noc do pustej skrzynki po jabłkach na werandzie. Pewnie myśli: rano będzie po sprawie.",
+   "t0": 73.003,
+   "t1": 79.329,
+   "map": [
+    [
+     0,
+     68,
+     73.00273700000002,
+     76.78053700000002
+    ],
+    [
+     69,
+     82,
+     77.01773700000003,
+     77.85133700000002
+    ],
+    [
+     83,
+     106,
+     78.09923700000002,
+     79.32871400000002
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 10,
+   "text": "Rano zagląda do skrzynki. A kogut dalej żyje. Bez głowy. I dostaje imię: Mike.",
+   "t0": 79.829,
+   "t1": 87.014,
+   "map": [
+    [
+     0,
+     25,
+     79.82871400000003,
+     81.53921400000004
+    ],
+    [
+     26,
+     45,
+     81.92841400000003,
+     83.52421400000004
+    ],
+    [
+     46,
+     56,
+     83.80721400000004,
+     84.58491400000004
+    ],
+    [
+     57,
+     72,
+     84.84131400000004,
+     86.01161400000004
+    ],
+    [
+     73,
+     78,
+     86.38331400000004,
+     87.01444900000004
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 11,
+   "text": "Jak to w ogóle możliwe? Siekiera poszła za wysoko. Według późniejszych wyjaśnień ominęła żyłę szyjną, jedno ucho i większą część pnia mózgu.",
+   "t0": 87.944,
+   "t1": 97.725,
+   "map": [
+    [
+     0,
+     23,
+     87.94444900000005,
+     89.39474900000005
+    ],
+    [
+     24,
+     50,
+     89.72614900000005,
+     91.42744900000005
+    ],
+    [
+     51,
+     140,
+     91.62784900000005,
+     97.72456100000005
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 12,
+   "text": "U kury mózg siedzi w czaszce pod kątem, mniej więcej czterdziestu pięciu stopni. Część, która odpowiada za oddychanie i podstawowe ruchy, jest nisko z tyłu. I ta część została.",
+   "t0": 98.225,
+   "t1": 109.489,
+   "map": [
+    [
+     0,
+     80,
+     98.22456100000007,
+     102.47086100000007
+    ],
+    [
+     81,
+     156,
+     102.74586100000008,
+     107.47886100000007
+    ],
+    [
+     157,
+     176,
+     107.90286100000007,
+     109.48859100000007
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 13,
+   "text": "Jeden z naukowców szacował po latach, że mogło zostać nawet osiemdziesiąt procent mózgu, licząc masę. Kurze najwyraźniej wystarczy. A ranę zatkał skrzep, więc kogut się nie wykrwawił.",
+   "t0": 109.989,
+   "t1": 121.425,
+   "map": [
+    [
+     0,
+     101,
+     109.98859100000008,
+     115.96759100000008
+    ],
+    [
+     102,
+     131,
+     116.27859100000009,
+     118.01859100000009
+    ],
+    [
+     132,
+     183,
+     118.25159100000009,
+     121.42481300000009
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 14,
+   "text": "Tylko jak karmić kurę bez dzioba? Zakraplaczem. Prosto do przełyku. Woda, płynne jedzenie, czasem drobne ziarenka kukurydzy.",
+   "t0": 121.925,
+   "t1": 131.051,
+   "map": [
+    [
+     0,
+     34,
+     121.9248130000001,
+     124.4048130000001
+    ],
+    [
+     34,
+     68,
+     124.9218130000001,
+     127.1598130000001
+    ],
+    [
+     68,
+     124,
+     127.3958130000001,
+     131.0508610000001
+    ]
+   ],
+   "mode": "interp (4z/3k)"
+  },
+  {
+   "id": 15,
+   "text": "A do czyszczenia gardła ze śluzu: strzykawka. Zapamiętaj tę strzykawkę. Jeszcze wróci.",
+   "t0": 131.551,
+   "t1": 137.356,
+   "map": [
+    [
+     0,
+     33,
+     131.55086100000008,
+     133.34086100000007
+    ],
+    [
+     34,
+     45,
+     133.56786100000008,
+     134.38186100000007
+    ],
+    [
+     46,
+     71,
+     134.66186100000007,
+     136.30286100000006
+    ],
+    [
+     72,
+     86,
+     136.54786100000007,
+     137.35577900000007
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 16,
+   "text": "Wieść szybko się niesie. Na farmę przyjeżdża promotor z Salt Lake City w Utah. Kilkaset kilometrów drogi. Ma jeden plan: z tego koguta będzie gwiazda.",
+   "t0": 138.286,
+   "t1": 148.824,
+   "map": [
+    [
+     0,
+     106,
+     138.28577900000005,
+     144.94277900000006
+    ],
+    [
+     106,
+     121,
+     145.29977900000006,
+     146.31377900000004
+    ],
+    [
+     121,
+     150,
+     146.60977900000006,
+     148.82391100000007
+    ]
+   ],
+   "mode": "interp (5z/3k)"
+  },
+  {
+   "id": 17,
+   "text": "Najpierw Mike jedzie do Salt Lake City. Pokazują go dziennikarzom, a naukowcy z Uniwersytetu Utah oglądają go z każdej strony. Chcą sprawdzić, czy to nie jest przekręt.",
+   "t0": 149.324,
+   "t1": 159.508,
+   "map": [
+    [
+     0,
+     39,
+     149.32391100000004,
+     151.56491100000002
+    ],
+    [
+     40,
+     126,
+     151.74791100000004,
+     157.11891100000003
+    ],
+    [
+     127,
+     168,
+     157.31391100000005,
+     159.50770500000004
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 18,
+   "text": "Nie jest. Kogut naprawdę żyje bez głowy. I w tym momencie zaczyna się kariera.",
+   "t0": 160.008,
+   "t1": 165.902,
+   "map": [
+    [
+     0,
+     41,
+     160.00770500000002,
+     162.947705
+    ],
+    [
+     41,
+     78,
+     163.154705,
+     165.901501
+    ]
+   ],
+   "mode": "interp (3z/2k)"
+  },
+  {
+   "id": 19,
+   "text": "„Cudowny Mike, kurczak bez głowy”. Pokazy w Kalifornii, w Arizonie, na południu Stanów. Bilet: dwadzieścia pięć centów. Ludzie stoją w kolejce, żeby zobaczyć kurę, która nie ma czym zobaczyć ich.",
+   "t0": 166.402,
+   "t1": 179.326,
+   "map": [
+    [
+     0,
+     15,
+     166.40150099999997,
+     167.47450099999998
+    ],
+    [
+     15,
+     35,
+     167.67650099999997,
+     168.76550099999997
+    ],
+    [
+     35,
+     88,
+     169.05650099999997,
+     172.29550099999997
+    ],
+    [
+     88,
+     195,
+     172.49150099999997,
+     179.32593899999998
+    ]
+   ],
+   "mode": "interp (5z/4k)"
+  },
+  {
+   "id": 20,
+   "text": "Pisze o nim magazyn „Life”. Trafia nawet do księgi rekordów jako najdłużej żyjący kurczak bez głowy.",
+   "t0": 179.826,
+   "t1": 186.119,
+   "map": [
+    [
+     0,
+     100,
+     179.82593899999995,
+     186.11857399999994
+    ]
+   ],
+   "mode": "interp (2z/1k)"
+  },
+  {
+   "id": 21,
+   "text": "A pieniądze? Według różnych źródeł w najlepszym okresie Mike zarabiał około czterech i pół tysiąca dolarów miesięcznie. Jak na lata czterdzieste: fortuna. Wyceniano go na dziesięć tysięcy dolarów.",
+   "t0": 186.619,
+   "t1": 198.782,
+   "map": [
+    [
+     0,
+     12,
+     186.6185739999999,
+     187.4015739999999
+    ],
+    [
+     13,
+     119,
+     187.7115739999999,
+     193.4685739999999
+    ],
+    [
+     120,
+     145,
+     193.7305739999999,
+     195.13857399999992
+    ],
+    [
+     146,
+     154,
+     195.3485739999999,
+     196.09657399999992
+    ],
+    [
+     155,
+     196,
+     196.2975739999999,
+     198.7818229999999
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 22,
+   "text": "A Mike rośnie. Kiedy tracił głowę, ważył nieco ponad kilogram. Pod koniec prawie trzy i pół. Bez głowy przybrał na wadze bardziej niż niejeden z głową.",
+   "t0": 199.282,
+   "t1": 209.336,
+   "map": [
+    [
+     0,
+     14,
+     199.28182299999986,
+     200.61682299999987
+    ],
+    [
+     15,
+     62,
+     200.85782299999988,
+     203.43782299999987
+    ],
+    [
+     63,
+     92,
+     203.67582299999987,
+     205.54282299999986
+    ],
+    [
+     93,
+     151,
+     205.80982299999988,
+     209.33563499999988
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 23,
+   "text": "Oczywiście znaleźli się naśladowcy. Ludzie brali siekiery i próbowali powtórzyć ten numer. Według relacji żaden z tych kogutów nie pożył nawet ułamka tego, co Mike. Byli też tacy, którzy pisali listy, że cała ta trasa to okrucieństwo.",
+   "t0": 210.266,
+   "t1": 224.813,
+   "map": [
+    [
+     0,
+     84,
+     210.26563499999986,
+     215.40763499999986
+    ],
+    [
+     84,
+     156,
+     215.63463499999986,
+     220.00063499999985
+    ],
+    [
+     156,
+     234,
+     220.23863499999985,
+     224.81288199999986
+    ]
+   ],
+   "mode": "interp (4z/3k)"
+  },
+  {
+   "id": 24,
+   "text": "A co z głową? Tu wersje się rozjeżdżają. Podobno zabrał ją kot z farmy. Według innej wersji na pokazach stała w słoiku obok koguta.",
+   "t0": 225.313,
+   "t1": 234.096,
+   "map": [
+    [
+     0,
+     14,
+     225.31288199999983,
+     226.19288199999983
+    ],
+    [
+     14,
+     17,
+     226.44588199999984,
+     226.46788199999983
+    ],
+    [
+     17,
+     41,
+     226.68388199999984,
+     227.98288199999982
+    ],
+    [
+     41,
+     72,
+     228.22288199999983,
+     230.06888199999983
+    ],
+    [
+     72,
+     92,
+     230.39588199999983,
+     231.47288199999983
+    ],
+    [
+     92,
+     131,
+     231.68988199999984,
+     234.09626099999983
+    ]
+   ],
+   "mode": "interp (4z/6k)"
+  },
+  {
+   "id": 25,
+   "text": "Wiosna 1947 roku. Trasa. Motel w Phoenix w Arizonie. W nocy Mike zaczyna się dusić.",
+   "t0": 235.026,
+   "t1": 243.279,
+   "map": [
+    [
+     0,
+     17,
+     235.0262609999998,
+     237.89726099999982
+    ],
+    [
+     18,
+     24,
+     238.2362609999998,
+     238.7082609999998
+    ],
+    [
+     25,
+     52,
+     238.9262609999998,
+     240.6882609999998
+    ],
+    [
+     53,
+     83,
+     241.1202609999998,
+     243.2788439999998
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 26,
+   "text": "Właściciel sięga po strzykawkę. Tę od śluzu. A strzykawki nie ma. Została dzień wcześniej na miejscu pokazu.",
+   "t0": 243.779,
+   "t1": 250.568,
+   "map": [
+    [
+     0,
+     31,
+     243.77884399999976,
+     245.55984399999977
+    ],
+    [
+     32,
+     44,
+     245.80184399999976,
+     246.48684399999976
+    ],
+    [
+     45,
+     65,
+     246.89984399999977,
+     248.02284399999976
+    ],
+    [
+     66,
+     108,
+     248.26984399999978,
+     250.56815899999978
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 27,
+   "text": "Nie da się nic zrobić. Mike umiera. Półtora roku bez głowy. A pokonał go zapomniany drobiazg.",
+   "t0": 251.068,
+   "t1": 258.317,
+   "map": [
+    [
+     0,
+     22,
+     251.06815899999975,
+     252.53915899999973
+    ],
+    [
+     23,
+     35,
+     252.85215899999974,
+     253.84515899999974
+    ],
+    [
+     36,
+     59,
+     254.20315899999974,
+     255.78815899999975
+    ],
+    [
+     60,
+     93,
+     256.19615899999974,
+     258.3168479999997
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 28,
+   "text": "I teraz zwrot. Przez lata rolnik nikomu nie mówił, że Mike umarł. Opowiadał, że sprzedał go właścicielowi objazdowego pokazu. Prawdę podobno wyznał dopiero pod koniec życia.",
+   "t0": 258.817,
+   "t1": 269.478,
+   "map": [
+    [
+     0,
+     14,
+     258.8168479999997,
+     259.9078479999997
+    ],
+    [
+     15,
+     65,
+     260.18584799999974,
+     263.0478479999997
+    ],
+    [
+     66,
+     125,
+     263.3188479999998,
+     266.47784799999977
+    ],
+    [
+     126,
+     173,
+     266.80484799999977,
+     269.47807899999975
+    ]
+   ],
+   "mode": "zdania"
+  },
+  {
+   "id": 29,
+   "text": "A Mike nie zniknął. Miasteczko Fruita co roku robi festiwal na jego cześć. Jest bieg na pięć kilometrów, są konkursy i jest mnóstwo kurczaków. Na szczęście z głowami.",
+   "t0": 270.408,
+   "t1": 281.691,
+   "map": [
+    [
+     0,
+     20,
+     270.4080789999999,
+     271.81307899999985
+    ],
+    [
+     20,
+     143,
+     272.14007899999984,
+     280.12807899999984
+    ],
+    [
+     143,
+     166,
+     280.43007899999986,
+     281.69098399999984
+    ]
+   ],
+   "mode": "interp (4z/3k)"
+  },
+  {
+   "id": 30,
+   "text": "Kogut, który stracił głowę, a zyskał trasę, fanów, rekord i własne święto. Dziwna historia? Nie wiem. Ale bangla.",
+   "t0": 282.191,
+   "t1": 291.252,
+   "map": [
+    [
+     0,
+     60,
+     282.1909839999999,
+     286.3869839999999
+    ],
+    [
+     60,
+     75,
+     286.6229839999999,
+     287.6959839999999
+    ],
+    [
+     75,
+     92,
+     288.1339839999999,
+     289.0579839999999
+    ],
+    [
+     92,
+     102,
+     289.4439839999999,
+     289.9599839999999
+    ],
+    [
+     102,
+     113,
+     290.3259839999999,
+     291.2517549999999
+    ]
+   ],
+   "mode": "interp (4z/5k)"
+  },
+  {
+   "id": 31,
+   "text": "Wyślij to komuś, kto mówi, że rano bez kawy nie myśli. Spokojnie, kogut też nie myślał. A w następnym odcinku: tańcząca plaga. Strasburg, rok 1518. Według kronik ludzie tańczyli na ulicach całymi dniami. I nie mogli przestać.",
+   "t0": 291.752,
+   "t1": 309.107,
+   "map": [
+    [
+     0,
+     44,
+     291.75175499999995,
+     294.583755
+    ],
+    [
+     44,
+     55,
+     294.954755,
+     295.67375499999997
+    ],
+    [
+     55,
+     66,
+     296.03975499999996,
+     297.22475499999996
+    ],
+    [
+     66,
+     88,
+     297.610755,
+     298.94875499999995
+    ],
+    [
+     88,
+     111,
+     299.27775499999996,
+     300.42175499999996
+    ],
+    [
+     111,
+     148,
+     300.70075499999996,
+     303.451755
+    ],
+    [
+     148,
+     204,
+     303.72275499999995,
+     307.326755
+    ],
+    [
+     204,
+     225,
+     307.70075499999996,
+     309.1065101020408
+    ]
+   ],
+   "mode": "interp (7z/8k)"
+  }
+ ]
+}

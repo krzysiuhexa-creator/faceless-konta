@@ -1,0 +1,1171 @@
+{
+ "total": 349.216,
+ "frags": [
+  {
+   "id": 1,
+   "text": "Wieczór przed egzaminem. Czytasz notatki. Raz. Drugi. Trzeci. Zakreślasz na żółto prawie każde zdanie.",
+   "t0": 0.5,
+   "t1": 7.902,
+   "map": [
+    [
+     0,
+     21,
+     0.5,
+     1.76234
+    ],
+    [
+     21,
+     35,
+     2.16601,
+     2.95395
+    ],
+    [
+     35,
+     57,
+     3.29152,
+     4.58113
+    ],
+    [
+     57,
+     66,
+     4.84005,
+     5.35415
+    ],
+    [
+     66,
+     102,
+     5.81252,
+     7.901636
+    ]
+   ],
+   "mode": "proporcja (6 zdań / 5 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 2,
+   "text": "I w pewnym momencie przychodzi spokój. Wszystko jest jasne. Kiwasz głową przy każdej stronie: znam, znam, to też znam.",
+   "t0": 8.982,
+   "t1": 16.947,
+   "map": [
+    [
+     0,
+     36,
+     8.981635999999998,
+     11.030406
+    ],
+    [
+     36,
+     55,
+     11.440596,
+     12.486095999999998
+    ],
+    [
+     55,
+     84,
+     12.872796,
+     14.454896
+    ],
+    [
+     84,
+     105,
+     14.807796,
+     16.017096
+    ],
+    [
+     105,
+     118,
+     16.278796,
+     16.94728
+    ]
+   ],
+   "mode": "proporcja (4 zdań / 5 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 3,
+   "text": "Rano siadasz w ławce. Patrzysz na pierwsze pytanie. I pustka. Pamiętasz nawet, gdzie to było: lewy górny róg strony, żółty zakreślacz. Ale samej odpowiedzi nie ma.",
+   "t0": 18.027,
+   "t1": 28.542,
+   "map": [
+    [
+     0,
+     19,
+     18.027279999999998,
+     19.10418
+    ],
+    [
+     19,
+     43,
+     19.47138,
+     20.73268
+    ],
+    [
+     43,
+     56,
+     21.18058,
+     21.89248
+    ],
+    [
+     56,
+     129,
+     22.36048,
+     26.36538
+    ],
+    [
+     129,
+     163,
+     26.74128,
+     28.541779000000002
+    ]
+   ],
+   "mode": "proporcja (6 zdań / 5 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 4,
+   "text": "Albo książka, którą skończyłeś miesiąc temu. Ktoś pyta, o czym była. A ty: no… dobra była.",
+   "t0": 29.622,
+   "t1": 35.462,
+   "map": [
+    [
+     0,
+     38,
+     29.621779,
+     31.710579
+    ],
+    [
+     38,
+     59,
+     32.097279,
+     33.210179
+    ],
+    [
+     59,
+     78,
+     33.535279,
+     34.599678999999995
+    ],
+    [
+     78,
+     90,
+     34.867979000000005,
+     35.462338
+    ]
+   ],
+   "mode": "proporcja (5 zdań / 4 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 5,
+   "text": "Dziś: dlaczego zapominasz to, czego się uczyłeś. I jak sprawić, żeby wiedza została w głowie dłużej niż do wtorku.",
+   "t0": 36.542,
+   "t1": 43.425,
+   "map": [
+    [
+     0,
+     7,
+     36.542337999999994,
+     36.95893799999999
+    ],
+    [
+     7,
+     114,
+     37.32173799999999,
+     43.42479499999999
+    ]
+   ],
+   "mode": "proporcja (3 zdań / 2 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 6,
+   "text": "To nie znaczy, że masz słabą pamięć. Zapominanie to normalna praca mózgu. Problem jest gdzie indziej: większość z nas uczy się metodą, która daje poczucie, że umiemy. A nie samą wiedzę.",
+   "t0": 44.505,
+   "t1": 54.836,
+   "map": [
+    [
+     0,
+     79,
+     44.50479499999999,
+     48.41699499999999
+    ],
+    [
+     79,
+     98,
+     48.88089499999999,
+     49.82699499999999
+    ],
+    [
+     98,
+     162,
+     50.23149499999999,
+     53.41019499999999
+    ],
+    [
+     162,
+     185,
+     53.74609499999999,
+     54.83613899999999
+    ]
+   ],
+   "mode": "proporcja (5 zdań / 4 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 7,
+   "text": "Pierwszy porządnie zmierzył zapominanie niemiecki psycholog Hermann Ebbinghaus. W 1885 roku opisał eksperymenty, które robił na samym sobie. Uczył się bezsensownych sylab, takich jak „wid” albo „zof”, i sprawdzał, ile z nich zostaje.",
+   "t0": 55.916,
+   "t1": 71.231,
+   "map": [
+    [
+     0,
+     69,
+     55.91613899999999,
+     60.03453899999999
+    ],
+    [
+     69,
+     151,
+     60.465138999999986,
+     65.278539
+    ],
+    [
+     151,
+     194,
+     65.74283899999999,
+     68.31363899999998
+    ],
+    [
+     194,
+     205,
+     68.57463899999999,
+     69.24633899999999
+    ],
+    [
+     205,
+     233,
+     69.62543899999999,
+     71.23149599999999
+    ]
+   ],
+   "mode": "proporcja (3 zdań / 5 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 8,
+   "text": "Wyszła mu krzywa, która najpierw leci w dół jak z górki, a potem powoli się wypłaszcza. Najwięcej znika na samym początku, w pierwszych godzinach i dniach. W 2015 roku naukowcy z Amsterdamu powtórzyli ten eksperyment. Krzywa wyszła prawie taka sama.",
+   "t0": 72.311,
+   "t1": 87.64,
+   "map": [
+    [
+     0,
+     51,
+     72.311496,
+     75.077096
+    ],
+    [
+     51,
+     83,
+     75.41439600000001,
+     77.088396
+    ],
+    [
+     83,
+     118,
+     77.552796,
+     79.424096
+    ],
+    [
+     118,
+     147,
+     79.73749600000001,
+     81.262696
+    ],
+    [
+     147,
+     216,
+     81.80389600000001,
+     85.48669600000001
+    ],
+    [
+     216,
+     249,
+     85.899896,
+     87.640426
+    ]
+   ],
+   "mode": "proporcja (4 zdań / 6 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 9,
+   "text": "A teraz obraz, który to tłumaczy. Wyobraź sobie, że wiedza to woda w studni. Czytanie notatek to zaglądanie do środka. Widzisz wodę. Błyszczy. Jest blisko. Myślisz: mam to.",
+   "t0": 88.72,
+   "t1": 100.28,
+   "map": [
+    [
+     0,
+     27,
+     88.72042600000002,
+     90.34862600000002
+    ],
+    [
+     27,
+     70,
+     90.89022600000003,
+     93.39682600000002
+    ],
+    [
+     70,
+     106,
+     93.88972600000002,
+     96.06142600000003
+    ],
+    [
+     106,
+     172,
+     96.43992600000001,
+     100.27969300000001
+    ]
+   ],
+   "mode": "proporcja (8 zdań / 4 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 10,
+   "text": "Ale na egzaminie nikt nie pyta, czy widziałeś wodę. Trzeba ją wyciągnąć. Wiadrem, na linie, własnymi rękami. A tego przy czytaniu w ogóle nie ćwiczysz.",
+   "t0": 101.36,
+   "t1": 110.357,
+   "map": [
+    [
+     0,
+     51,
+     101.35969300000002,
+     103.81899300000002
+    ],
+    [
+     52,
+     72,
+     104.16419300000003,
+     105.22729300000003
+    ],
+    [
+     73,
+     108,
+     105.52739300000003,
+     107.82139300000003
+    ],
+    [
+     109,
+     151,
+     108.23839300000003,
+     110.35679700000003
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 11,
+   "text": "I tu jest sedno. Każde wyciągnięcie wiadra wzmacnia linę. Kiedy sam wydobywasz coś z pamięci, następnym razem przychodzi to łatwiej. Psychologowie nazywają to efektem testowania.",
+   "t0": 111.437,
+   "t1": 122.045,
+   "map": [
+    [
+     0,
+     18,
+     111.43679700000004,
+     112.38779700000003
+    ],
+    [
+     18,
+     63,
+     112.82579700000004,
+     115.08279700000004
+    ],
+    [
+     63,
+     95,
+     115.50279700000003,
+     117.16279700000004
+    ],
+    [
+     95,
+     130,
+     117.45479700000004,
+     119.22079700000003
+    ],
+    [
+     130,
+     178,
+     119.64679700000003,
+     122.04535900000003
+    ]
+   ],
+   "mode": "proporcja (4 zdań / 5 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 12,
+   "text": "Sprawdzili to w 2006 roku Henry Roediger i Jeffrey Karpicke z Uniwersytetu Waszyngtona w St. Louis. Studenci czytali krótkie teksty, na przykład o wydrach morskich.",
+   "t0": 123.125,
+   "t1": 132.866,
+   "map": [
+    [
+     0,
+     92,
+     123.12535900000005,
+     127.11035900000005
+    ],
+    [
+     93,
+     99,
+     127.38235900000004,
+     129.25035900000006
+    ],
+    [
+     100,
+     164,
+     129.65735900000004,
+     132.86599400000006
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 13,
+   "text": "Jedna grupa czytała tekst jeszcze raz. Druga zamiast tego zamykała tekst i zapisywała wszystko, co pamiętała. Bez podpowiedzi i bez sprawdzania odpowiedzi.",
+   "t0": 133.396,
+   "t1": 142.821,
+   "map": [
+    [
+     0,
+     37,
+     133.39599400000003,
+     135.42799400000004
+    ],
+    [
+     37,
+     77,
+     135.81799400000006,
+     137.93299400000004
+    ],
+    [
+     77,
+     110,
+     138.27299400000004,
+     140.03999400000004
+    ],
+    [
+     110,
+     155,
+     140.40699400000005,
+     142.82076500000005
+    ]
+   ],
+   "mode": "proporcja (3 zdań / 4 kawałków)",
+   "board_first": false
+  },
+  {
+   "id": 14,
+   "text": "Test po pięciu minutach? Wygrywa czytanie. Osiemdziesiąt jeden procent treści do siedemdziesięciu pięciu. Wszystko się zgadza, prawda?",
+   "t0": 143.901,
+   "t1": 151.029,
+   "map": [
+    [
+     0,
+     24,
+     143.90076500000004,
+     144.90876500000002
+    ],
+    [
+     25,
+     42,
+     145.312765,
+     146.22676500000003
+    ],
+    [
+     43,
+     105,
+     146.58876500000002,
+     149.49476500000003
+    ],
+    [
+     106,
+     134,
+     149.92976500000003,
+     151.028917
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 15,
+   "text": "Ale tydzień później role się odwracają. Ci, którzy czytali jeszcze raz, pamiętają czterdzieści dwa procent. Ci, którzy sami wyciągali wiedzę z pamięci: pięćdziesiąt sześć. Zaglądanie do studni wygrało tylko na krótkim dystansie.",
+   "t0": 151.559,
+   "t1": 163.943,
+   "map": [
+    [
+     0,
+     39,
+     151.55891699999998,
+     153.51691699999998
+    ],
+    [
+     39,
+     103,
+     153.949917,
+     157.054917
+    ],
+    [
+     103,
+     142,
+     157.477917,
+     159.41091699999998
+    ],
+    [
+     142,
+     228,
+     159.732917,
+     163.94293699999997
+    ]
+   ],
+   "mode": "proporcja (5 zdań / 4 kawałków)",
+   "board_first": false
+  },
+  {
+   "id": 16,
+   "text": "Dobra wiadomość: linę możesz wzmocnić sam. Są na to trzy sposoby.",
+   "t0": 165.023,
+   "t1": 169.367,
+   "map": [
+    [
+     0,
+     16,
+     165.02293699999996,
+     165.87093699999997
+    ],
+    [
+     17,
+     42,
+     166.16693699999996,
+     167.84593699999996
+    ],
+    [
+     43,
+     65,
+     168.18493699999996,
+     169.36678099999997
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 17,
+   "text": "Sposób pierwszy: zamknij i wyciągnij. Przeczytaj fragment, zamknij książkę i zapisz albo powiedz na głos wszystko, co pamiętasz. Dopiero potem sprawdź.",
+   "t0": 170.447,
+   "t1": 179.726,
+   "map": [
+    [
+     0,
+     16,
+     170.44678099999996,
+     171.36778099999995
+    ],
+    [
+     17,
+     37,
+     171.68178099999994,
+     173.00578099999996
+    ],
+    [
+     38,
+     128,
+     173.41478099999995,
+     178.24678099999994
+    ],
+    [
+     129,
+     151,
+     178.59678099999994,
+     179.72596899999996
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 18,
+   "text": "W drugim eksperymencie jedna grupa przeczytała tekst w sumie około czternastu razy. Inna tylko mniej więcej trzy razy, a potem trzy razy próbowała go sobie przypomnieć. Po tygodniu: czterdzieści procent kontra sześćdziesiąt jeden.",
+   "t0": 180.256,
+   "t1": 192.865,
+   "map": [
+    [
+     0,
+     83,
+     180.25596899999994,
+     186.62896899999993
+    ],
+    [
+     84,
+     168,
+     186.94596899999993,
+     189.28096899999994
+    ],
+    [
+     169,
+     181,
+     189.69996899999992,
+     190.29096899999993
+    ],
+    [
+     182,
+     230,
+     190.59196899999992,
+     192.8650939999999
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": false
+  },
+  {
+   "id": 19,
+   "text": "Mniej czytania, więcej pamięci. Zadanie na dziś: weź jedną rzecz, której się uczysz. Zamknij notatki i przez dwie minuty wypisz wszystko, co pamiętasz. Luki, które zobaczysz, to dokładnie to, czego trzeba się douczyć.",
+   "t0": 193.395,
+   "t1": 206.358,
+   "map": [
+    [
+     0,
+     37,
+     193.3950939999999,
+     195.3250939999999
+    ],
+    [
+     37,
+     52,
+     195.7480939999999,
+     196.53609399999988
+    ],
+    [
+     52,
+     84,
+     196.9440939999999,
+     198.5800939999999
+    ],
+    [
+     84,
+     155,
+     198.8790939999999,
+     202.5580939999999
+    ],
+    [
+     155,
+     176,
+     202.9620939999999,
+     204.0450939999999
+    ],
+    [
+     176,
+     217,
+     204.2960939999999,
+     206.35801699999988
+    ]
+   ],
+   "mode": "proporcja (5 zdań / 6 kawałków)",
+   "board_first": false
+  },
+  {
+   "id": 20,
+   "text": "Sposób drugi: wróć, zanim lina się przetrze. Jedno wyciągnięcie to za mało, bo krzywa zapominania dalej leci w dół. Pytanie: kiedy wracać?",
+   "t0": 207.438,
+   "t1": 215.988,
+   "map": [
+    [
+     0,
+     14,
+     207.43801699999986,
+     208.23101699999987
+    ],
+    [
+     14,
+     46,
+     208.57301699999985,
+     210.25101699999988
+    ],
+    [
+     46,
+     112,
+     210.71401699999987,
+     214.20601699999986
+    ],
+    [
+     112,
+     138,
+     214.64901699999987,
+     215.98801699999987
+    ]
+   ],
+   "mode": "proporcja (5 zdań / 4 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 21,
+   "text": "W 2008 roku zespół Nicholasa Cepedy i Harolda Pashlera sprawdził to na ponad tysiącu trzystu pięćdziesięciu osobach. Im później test, tym dłuższa powinna być przerwa przed powtórką. Przy teście za kilka tygodni najlepsza przerwa to mniej więcej jedna piąta tego czasu.",
+   "t0": 216.518,
+   "t1": 231.889,
+   "map": [
+    [
+     0,
+     130,
+     216.51801699999984,
+     223.27901699999984
+    ],
+    [
+     130,
+     147,
+     223.74601699999982,
+     224.60801699999982
+    ],
+    [
+     147,
+     189,
+     224.91701699999984,
+     227.10301699999982
+    ],
+    [
+     189,
+     214,
+     227.55401699999985,
+     228.86201699999984
+    ],
+    [
+     214,
+     268,
+     229.12701699999982,
+     231.88869999999983
+    ]
+   ],
+   "mode": "proporcja (3 zdań / 5 kawałków)",
+   "board_first": false
+  },
+  {
+   "id": 22,
+   "text": "Czyli jeśli egzamin jest za pięć tygodni, powtórka po mniej więcej tygodniu działa lepiej niż jutro albo w ostatni wieczór. Dla uczciwości: to kierunek, a nie przepis co do dnia. Zadanie: wpisz sobie w kalendarz jedną powtórkę. Nie czytanie. Wyciąganie.",
+   "t0": 232.419,
+   "t1": 246.915,
+   "map": [
+    [
+     0,
+     123,
+     232.4186999999998,
+     234.3716999999998
+    ],
+    [
+     124,
+     139,
+     234.66769999999983,
+     238.69769999999983
+    ],
+    [
+     140,
+     178,
+     239.13269999999983,
+     239.8546999999998
+    ],
+    [
+     179,
+     187,
+     240.14769999999982,
+     241.87669999999983
+    ],
+    [
+     188,
+     227,
+     242.27369999999982,
+     242.71969999999982
+    ],
+    [
+     228,
+     241,
+     243.04769999999982,
+     244.98269999999982
+    ],
+    [
+     242,
+     253,
+     245.27969999999982,
+     246.91480899999982
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": false
+  },
+  {
+   "id": 23,
+   "text": "Sposób trzeci: nie ufaj uczuciu „umiem”. To najtrudniejsze, bo to uczucie jest bardzo przekonujące.",
+   "t0": 247.995,
+   "t1": 253.958,
+   "map": [
+    [
+     0,
+     14,
+     247.9948089999998,
+     248.85480899999982
+    ],
+    [
+     15,
+     40,
+     249.1968089999998,
+     250.7008089999998
+    ],
+    [
+     41,
+     99,
+     251.0728089999998,
+     253.9582579999998
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 24,
+   "text": "W badaniu z 2006 roku studenci oceniali, ile zapamiętają za tydzień. Najbardziej pewni siebie byli ci, którzy tylko czytali. I to oni wypadli najgorzej.",
+   "t0": 254.488,
+   "t1": 263.649,
+   "map": [
+    [
+     0,
+     76,
+     254.48825799999977,
+     258.55125799999973
+    ],
+    [
+     76,
+     105,
+     258.98725799999977,
+     260.54625799999974
+    ],
+    [
+     105,
+     124,
+     260.8182579999998,
+     261.85425799999973
+    ],
+    [
+     124,
+     152,
+     262.2082579999998,
+     263.64914699999974
+    ]
+   ],
+   "mode": "proporcja (3 zdań / 4 kawałków)",
+   "board_first": false
+  },
+  {
+   "id": 25,
+   "text": "A jak uczy się większość? W 2009 roku Karpicke, Butler i Roediger zapytali o to sto siedemdziesiąt siedem studentów. Prawie osiemdziesiąt cztery procent wymieniło ponowne czytanie. Sprawdzanie samego siebie: niecałe jedenaście.",
+   "t0": 264.729,
+   "t1": 278.259,
+   "map": [
+    [
+     0,
+     25,
+     264.7291469999998,
+     265.8971469999998
+    ],
+    [
+     26,
+     116,
+     266.33414699999975,
+     271.87214699999976
+    ],
+    [
+     117,
+     180,
+     272.12414699999977,
+     275.32514699999973
+    ],
+    [
+     181,
+     207,
+     275.73714699999977,
+     276.90614699999975
+    ],
+    [
+     208,
+     227,
+     277.20814699999977,
+     278.2586869999998
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 26,
+   "text": "Zadanie: zanim zrobisz sobie mały test, zapisz, ile odpowiedzi według ciebie trafisz. Potem porównaj. Różnica między przeczuciem a wynikiem to twój prywatny pomiar złudzenia.",
+   "t0": 278.789,
+   "t1": 288.595,
+   "map": [
+    [
+     0,
+     8,
+     278.7886869999998,
+     279.26868699999983
+    ],
+    [
+     9,
+     85,
+     279.65568699999983,
+     283.3656869999998
+    ],
+    [
+     86,
+     101,
+     283.7526869999998,
+     284.4326869999998
+    ],
+    [
+     102,
+     174,
+     284.7986869999998,
+     288.59523599999983
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": false
+  },
+  {
+   "id": 27,
+   "text": "Maskotka jedzie na wakacje do Hiszpanii. Tydzień przed wyjazdem bierze listę trzydziestu słówek i czyta ją codziennie. Kawa. Rachunek. Gdzie jest dworzec. Wszystko oczywiste.",
+   "t0": 289.675,
+   "t1": 299.713,
+   "map": [
+    [
+     0,
+     92,
+     289.67523599999987,
+     294.29123599999986
+    ],
+    [
+     92,
+     114,
+     294.56323599999985,
+     295.6722359999999
+    ],
+    [
+     114,
+     138,
+     296.13123599999983,
+     297.33023599999984
+    ],
+    [
+     138,
+     155,
+     297.60823599999986,
+     298.45823599999983
+    ],
+    [
+     155,
+     174,
+     298.7952359999999,
+     299.71279399999986
+    ]
+   ],
+   "mode": "proporcja (6 zdań / 5 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 28,
+   "text": "Jej kolega robi inaczej. Pisze słówka na karteczkach, zakrywa odpowiedź i zgaduje. Myli się co chwilę. Wzdycha. Maskotka patrzy na niego z politowaniem.",
+   "t0": 300.243,
+   "t1": 309.876,
+   "map": [
+    [
+     0,
+     24,
+     300.2427939999999,
+     301.5797939999999
+    ],
+    [
+     25,
+     82,
+     302.0477939999999,
+     305.0617939999999
+    ],
+    [
+     83,
+     102,
+     305.4977939999999,
+     306.4057939999999
+    ],
+    [
+     103,
+     111,
+     306.7587939999999,
+     307.3207939999999
+    ],
+    [
+     112,
+     152,
+     307.7807939999999,
+     309.8755239999999
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": false
+  },
+  {
+   "id": 29,
+   "text": "Pierwszy poranek w Madrycie. Kawiarnia. Kelner patrzy wyczekująco. A maskotce w głowie tylko lista. Żółte tło. Trzecia linijka od góry. I cisza.",
+   "t0": 310.956,
+   "t1": 320.869,
+   "map": [
+    [
+     0,
+     28,
+     310.95552399999997,
+     312.233524
+    ],
+    [
+     29,
+     39,
+     312.61652399999997,
+     313.16252399999996
+    ],
+    [
+     40,
+     66,
+     313.57452399999994,
+     315.031524
+    ],
+    [
+     67,
+     99,
+     315.430524,
+     317.21752399999997
+    ],
+    [
+     100,
+     110,
+     317.575524,
+     318.289524
+    ],
+    [
+     111,
+     135,
+     318.64152399999995,
+     319.81952399999994
+    ],
+    [
+     136,
+     144,
+     320.317524,
+     320.869424
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 30,
+   "text": "Kolega spokojnie zamawia dwie kawy. Potem prosi o rachunek. Ten sam, który przez cały tydzień ciągle się mylił.",
+   "t0": 321.399,
+   "t1": 327.673,
+   "map": [
+    [
+     0,
+     35,
+     321.399424,
+     323.184424
+    ],
+    [
+     36,
+     59,
+     323.612424,
+     324.719424
+    ],
+    [
+     60,
+     111,
+     325.085424,
+     327.673476
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": false
+  },
+  {
+   "id": 31,
+   "text": "Ukryta lekcja: zaglądanie do studni nie gasi pragnienia. Napić się możesz tylko tego, co sam wyciągniesz.",
+   "t0": 328.753,
+   "t1": 335.445,
+   "map": [
+    [
+     0,
+     14,
+     328.75347600000003,
+     329.564476
+    ],
+    [
+     15,
+     56,
+     329.997476,
+     332.299476
+    ],
+    [
+     57,
+     105,
+     332.709476,
+     335.44549900000004
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 32,
+   "text": "Następnym razem, kiedy złapiesz się na trzecim czytaniu tej samej strony, zamknij ją i sięgnij po wiadro. A w następnym odcinku: dlaczego nie umiesz posiedzieć dziesięciu minut bez telefonu.",
+   "t0": 336.525,
+   "t1": 347.216,
+   "map": [
+    [
+     0,
+     69,
+     336.5254990000001,
+     339.8664990000001
+    ],
+    [
+     69,
+     85,
+     340.22149900000005,
+     340.9654990000001
+    ],
+    [
+     85,
+     105,
+     341.2514990000001,
+     342.2444990000001
+    ],
+    [
+     105,
+     129,
+     342.8274990000001,
+     343.9534990000001
+    ],
+    [
+     129,
+     190,
+     344.30049900000006,
+     347.21558063265314
+    ]
+   ],
+   "mode": "proporcja (3 zdań / 5 kawałków)",
+   "board_first": true
+  }
+ ]
+}

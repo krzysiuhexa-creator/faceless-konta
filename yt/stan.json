@@ -5,14 +5,7 @@
     "glos": "klon „yooyo”, Eleven v4",
     "sloty_odcinka": "wtorek i piątek 18:00 (od 6.12.2026, ≥ 2 h po utworzeniu posta)",
     "sloty_shortsow": "17:30: po wtorku śr/czw/pt, po piątku sob/nd/pn",
-    "oczekuje": {
-      "odc": 6,
-      "fragmenty": 32,
-      "tytul": "dlaczego zapominasz to, czego się uczyłeś",
-      "scenariusz": "yt/ukryta-lekcja/odc6/scenariusz.md",
-      "lektor": "yt/ukryta-lekcja/odc6/lektor.txt",
-      "od": "2026-12-14"
-    },
+    "oczekuje": null,
     "odcinki": [
       {
         "odc": 1,
@@ -87,6 +80,22 @@
           "2026-12-13 17:30",
           "2026-12-14 17:30"
         ]
+      },
+      {
+        "odc": 6,
+        "tytul": "dlaczego zapominasz to, czego się uczyłeś",
+        "publikacja": "2026-12-15 18:00 (automat, Metricool; produkcja 14.12 na prośbę Krzysia)",
+        "odcinek_metricool": 468512817,
+        "shortsy_metricool": [
+          468513566,
+          468513612,
+          468513645
+        ],
+        "shortsy_daty": [
+          "2026-12-16 17:30",
+          "2026-12-17 17:30",
+          "2026-12-18 17:30"
+        ]
       }
     ]
   },
@@ -95,14 +104,7 @@
     "glos": "„Oscar – Energetic, Direct”, Eleven v4",
     "sloty_odcinka": "wtorek i piątek 18:00 (od 6.12.2026, ≥ 2 h po utworzeniu posta)",
     "sloty_shortsow": "19:00: po wtorku śr/czw/pt, po piątku sob/nd/pn",
-    "oczekuje": {
-      "odc": 6,
-      "fragmenty": 31,
-      "tytul": "Ten kogut żył półtora roku bez głowy. I został gwiazdą.",
-      "scenariusz": "yt/bangla/odc6/scenariusz.md",
-      "lektor": "yt/bangla/odc6/lektor.txt",
-      "od": "2026-12-14"
-    },
+    "oczekuje": null,
     "odcinki": [
       {
         "odc": 1,
@@ -177,6 +179,22 @@
           "2026-12-13 19:00",
           "2026-12-14 19:00"
         ]
+      },
+      {
+        "odc": 6,
+        "tytul": "Ten kogut żył półtora roku bez głowy. I został gwiazdą.",
+        "publikacja": "2026-12-15 18:00 (automat, Metricool; produkcja 14.12 na prośbę Krzysia)",
+        "odcinek_metricool": 468512940,
+        "shortsy_metricool": [
+          468513687,
+          468513736,
+          468513793
+        ],
+        "shortsy_daty": [
+          "2026-12-16 19:00",
+          "2026-12-17 19:00",
+          "2026-12-18 19:00"
+        ]
       }
     ]
   },
@@ -228,6 +246,18 @@
       "kanal": "bangla",
       "odc": 5,
       "data": "2026-12-10"
+    },
+    {
+      "plik": "ElevenLabs_2026-12-14T21_06_15_yooyo_ivc_s50_sim75_v4.mp3",
+      "kanal": "ukryta-lekcja",
+      "odc": 6,
+      "data": "2026-12-14"
+    },
+    {
+      "plik": "ElevenLabs_2026-12-14T21_08_29_Oscar - Energetic & Direct_pvc_s50_sim75_v4.mp3",
+      "kanal": "bangla",
+      "odc": 6,
+      "data": "2026-12-14"
     }
   ]
 }

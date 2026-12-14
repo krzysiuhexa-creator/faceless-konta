@@ -1,0 +1,636 @@
+1
+00:00:00,500 --> 00:00:02,335
+Wieczór przed egzaminem.
+
+2
+00:00:02,391 --> 00:00:04,347
+Czytasz notatki. Raz. Drugi.
+
+3
+00:00:04,405 --> 00:00:05,106
+Trzeci.
+
+4
+00:00:05,126 --> 00:00:07,902
+Zakreślasz na żółto prawie każde zdanie.
+
+5
+00:00:08,982 --> 00:00:11,551
+I w pewnym momencie przychodzi spokój.
+
+6
+00:00:11,606 --> 00:00:13,091
+Wszystko jest jasne.
+
+7
+00:00:13,146 --> 00:00:15,326
+Kiwasz głową przy każdej stronie:
+
+8
+00:00:15,384 --> 00:00:16,947
+znam, znam, to też znam.
+
+9
+00:00:18,027 --> 00:00:19,576
+Rano siadasz w ławce.
+
+10
+00:00:19,629 --> 00:00:21,619
+Patrzysz na pierwsze pytanie.
+
+11
+00:00:21,673 --> 00:00:22,635
+I pustka.
+
+12
+00:00:22,690 --> 00:00:24,390
+Pamiętasz nawet, gdzie to było:
+
+13
+00:00:24,445 --> 00:00:27,006
+lewy górny róg strony, żółty zakreślacz.
+
+14
+00:00:27,059 --> 00:00:28,542
+Ale samej odpowiedzi nie ma.
+
+15
+00:00:29,622 --> 00:00:32,415
+Albo książka, którą
+skończyłeś miesiąc temu.
+
+16
+00:00:32,468 --> 00:00:34,376
+Ktoś pyta, o czym była. A ty:
+
+17
+00:00:34,432 --> 00:00:35,462
+no… dobra była.
+
+18
+00:00:36,542 --> 00:00:36,879
+Dziś:
+
+19
+00:00:36,899 --> 00:00:39,660
+dlaczego zapominasz to, czego się uczyłeś.
+
+20
+00:00:39,717 --> 00:00:40,553
+I jak sprawić,
+
+21
+00:00:40,573 --> 00:00:43,425
+żeby wiedza została w głowie
+dłużej niż do wtorku.
+
+22
+00:00:44,505 --> 00:00:46,288
+To nie znaczy, że masz słabą pamięć.
+
+23
+00:00:46,337 --> 00:00:48,120
+Zapominanie to normalna praca mózgu.
+
+24
+00:00:48,169 --> 00:00:50,380
+Problem jest gdzie indziej:
+
+25
+00:00:50,430 --> 00:00:53,063
+większość z nas uczy się
+metodą, która daje poczucie,
+
+26
+00:00:53,112 --> 00:00:54,836
+że umiemy. A nie samą wiedzę.
+
+27
+00:00:55,916 --> 00:01:01,052
+Pierwszy porządnie zmierzył zapominanie
+niemiecki psycholog Hermann Ebbinghaus.
+
+28
+00:01:01,111 --> 00:01:04,633
+W 1885 roku opisał eksperymenty,
+które robił na samym sobie.
+
+29
+00:01:04,692 --> 00:01:08,941
+Uczył się bezsensownych sylab,
+takich jak „wid” albo „zof”,
+
+30
+00:01:09,002 --> 00:01:11,231
+i sprawdzał, ile z nich zostaje.
+
+31
+00:01:12,311 --> 00:01:15,676
+Wyszła mu krzywa, która
+najpierw leci w dół jak z górki,
+
+32
+00:01:15,728 --> 00:01:17,767
+a potem powoli się wypłaszcza.
+
+33
+00:01:17,820 --> 00:01:19,948
+Najwięcej znika na samym początku,
+
+34
+00:01:20,000 --> 00:01:22,231
+w pierwszych godzinach i dniach.
+
+35
+00:01:22,284 --> 00:01:25,953
+W 2015 roku naukowcy z Amsterdamu
+powtórzyli ten eksperyment.
+
+36
+00:01:26,005 --> 00:01:27,640
+Krzywa wyszła prawie taka sama.
+
+37
+00:01:28,720 --> 00:01:31,240
+A teraz obraz, który to tłumaczy.
+
+38
+00:01:31,298 --> 00:01:34,252
+Wyobraź sobie, że wiedza to woda w studni.
+
+39
+00:01:34,312 --> 00:01:37,138
+Czytanie notatek to zaglądanie do środka.
+
+40
+00:01:37,196 --> 00:01:38,534
+Widzisz wodę. Błyszczy.
+
+41
+00:01:38,593 --> 00:01:40,280
+Jest blisko. Myślisz: mam to.
+
+42
+00:01:41,360 --> 00:01:43,819
+Ale na egzaminie nikt nie
+pyta, czy widziałeś wodę.
+
+43
+00:01:44,164 --> 00:01:45,227
+Trzeba ją wyciągnąć.
+
+44
+00:01:45,527 --> 00:01:47,821
+Wiadrem, na linie, własnymi rękami.
+
+45
+00:01:48,238 --> 00:01:50,357
+A tego przy czytaniu w ogóle nie ćwiczysz.
+
+46
+00:01:51,437 --> 00:01:52,315
+I tu jest sedno.
+
+47
+00:01:52,335 --> 00:01:54,782
+Każde wyciągnięcie wiadra wzmacnia linę.
+
+48
+00:01:54,832 --> 00:01:57,059
+Kiedy sam wydobywasz coś z pamięci,
+
+49
+00:01:57,111 --> 00:01:59,747
+następnym razem przychodzi to łatwiej.
+
+50
+00:01:59,797 --> 00:02:02,045
+Psychologowie nazywają to
+efektem testowania.
+
+51
+00:02:03,125 --> 00:02:07,110
+Sprawdzili to w 2006 roku Henry Roediger i
+Jeffrey Karpicke z Uniwersytetu Waszyngtona w St.
+
+52
+00:02:07,382 --> 00:02:09,250
+Louis.
+
+53
+00:02:09,657 --> 00:02:11,262
+Studenci czytali krótkie teksty,
+
+54
+00:02:11,312 --> 00:02:12,866
+na przykład o wydrach morskich.
+
+55
+00:02:13,396 --> 00:02:15,871
+Jedna grupa czytała tekst jeszcze raz.
+
+56
+00:02:15,924 --> 00:02:19,237
+Druga zamiast tego zamykała
+tekst i zapisywała wszystko,
+
+57
+00:02:19,290 --> 00:02:20,020
+co pamiętała.
+
+58
+00:02:20,040 --> 00:02:22,821
+Bez podpowiedzi i bez
+sprawdzania odpowiedzi.
+
+59
+00:02:23,901 --> 00:02:24,909
+Test po pięciu minutach?
+
+60
+00:02:25,313 --> 00:02:26,227
+Wygrywa czytanie.
+
+61
+00:02:26,589 --> 00:02:29,495
+Osiemdziesiąt jeden procent treści
+do siedemdziesięciu pięciu.
+
+62
+00:02:29,930 --> 00:02:31,029
+Wszystko się zgadza, prawda?
+
+63
+00:02:31,559 --> 00:02:33,517
+Ale tydzień później role się odwracają.
+
+64
+00:02:33,998 --> 00:02:35,502
+Ci, którzy czytali jeszcze raz,
+
+65
+00:02:35,551 --> 00:02:37,676
+pamiętają czterdzieści dwa procent.
+
+66
+00:02:37,726 --> 00:02:40,174
+Ci, którzy sami wyciągali
+wiedzę z pamięci:
+
+67
+00:02:40,222 --> 00:02:41,153
+pięćdziesiąt sześć.
+
+68
+00:02:41,202 --> 00:02:43,943
+Zaglądanie do studni wygrało
+tylko na krótkim dystansie.
+
+69
+00:02:45,023 --> 00:02:45,923
+Dobra wiadomość:
+
+70
+00:02:46,167 --> 00:02:47,846
+linę możesz wzmocnić sam.
+
+71
+00:02:48,185 --> 00:02:49,367
+Są na to trzy sposoby.
+
+72
+00:02:50,447 --> 00:02:51,368
+Sposób pierwszy:
+
+73
+00:02:51,682 --> 00:02:53,006
+zamknij i wyciągnij.
+
+74
+00:02:53,415 --> 00:02:54,489
+Przeczytaj fragment,
+
+75
+00:02:54,542 --> 00:02:57,495
+zamknij książkę i zapisz albo
+powiedz na głos wszystko,
+
+76
+00:02:57,549 --> 00:02:58,449
+co pamiętasz.
+
+77
+00:02:58,597 --> 00:02:59,726
+Dopiero potem sprawdź.
+
+78
+00:03:00,256 --> 00:03:06,629
+W drugim eksperymencie jedna grupa
+przeczytała tekst w sumie około czternastu razy.
+
+79
+00:03:06,946 --> 00:03:07,891
+Inna tylko mniej więcej trzy razy,
+
+80
+00:03:07,919 --> 00:03:09,281
+a potem trzy razy próbowała
+go sobie przypomnieć.
+
+81
+00:03:09,700 --> 00:03:10,572
+Po tygodniu:
+
+82
+00:03:10,592 --> 00:03:12,865
+czterdzieści procent kontra
+sześćdziesiąt jeden.
+
+83
+00:03:13,395 --> 00:03:15,012
+Mniej czytania, więcej pamięci.
+
+84
+00:03:15,064 --> 00:03:16,326
+Zadanie na dziś:
+
+85
+00:03:16,378 --> 00:03:18,580
+weź jedną rzecz, której się uczysz.
+
+86
+00:03:18,931 --> 00:03:21,625
+Zamknij notatki i przez dwie
+minuty wypisz wszystko,
+
+87
+00:03:21,677 --> 00:03:22,383
+co pamiętasz.
+
+88
+00:03:22,403 --> 00:03:25,050
+Luki, które zobaczysz, to dokładnie to,
+
+89
+00:03:25,101 --> 00:03:26,358
+czego trzeba się douczyć.
+
+90
+00:03:27,438 --> 00:03:28,211
+Sposób drugi:
+
+91
+00:03:28,231 --> 00:03:30,146
+wróć, zanim lina się przetrze.
+
+92
+00:03:30,199 --> 00:03:32,248
+Jedno wyciągnięcie to za mało,
+
+93
+00:03:32,301 --> 00:03:34,804
+bo krzywa zapominania dalej leci w dół.
+
+94
+00:03:34,855 --> 00:03:35,988
+Pytanie: kiedy wracać?
+
+95
+00:03:36,518 --> 00:03:42,551
+W 2008 roku zespół Nicholasa Cepedy i Harolda Pashlera
+sprawdził to na ponad tysiącu trzystu pięćdziesięciu osobach.
+
+96
+00:03:42,603 --> 00:03:43,898
+Im później test,
+
+97
+00:03:43,949 --> 00:03:46,687
+tym dłuższa powinna być
+przerwa przed powtórką.
+
+98
+00:03:46,739 --> 00:03:51,889
+Przy teście za kilka tygodni najlepsza przerwa
+to mniej więcej jedna piąta tego czasu.
+
+99
+00:03:52,419 --> 00:03:53,066
+Czyli jeśli egzamin jest za pięć tygodni,
+
+100
+00:03:53,086 --> 00:03:54,372
+powtórka po mniej więcej tygodniu działa
+lepiej niż jutro albo w ostatni wieczór.
+
+101
+00:03:54,668 --> 00:03:58,698
+Dla uczciwości:
+
+102
+00:03:59,133 --> 00:04:00,033
+to kierunek, a nie przepis co do dnia.
+
+103
+00:04:00,148 --> 00:04:01,877
+Zadanie:
+
+104
+00:04:02,274 --> 00:04:03,028
+wpisz sobie w kalendarz jedną powtórkę.
+
+105
+00:04:03,048 --> 00:04:06,915
+Nie czytanie. Wyciąganie.
+
+106
+00:04:07,995 --> 00:04:08,895
+Sposób trzeci:
+
+107
+00:04:09,197 --> 00:04:10,701
+nie ufaj uczuciu „umiem”.
+
+108
+00:04:11,073 --> 00:04:13,958
+To najtrudniejsze, bo to uczucie
+jest bardzo przekonujące.
+
+109
+00:04:14,488 --> 00:04:16,627
+W badaniu z 2006 roku studenci oceniali,
+
+110
+00:04:16,680 --> 00:04:18,124
+ile zapamiętają za tydzień.
+
+111
+00:04:18,177 --> 00:04:21,854
+Najbardziej pewni siebie byli
+ci, którzy tylko czytali.
+
+112
+00:04:22,260 --> 00:04:23,649
+I to oni wypadli najgorzej.
+
+113
+00:04:24,729 --> 00:04:25,897
+A jak uczy się większość?
+
+114
+00:04:26,334 --> 00:04:27,626
+W 2009 roku Karpicke,
+
+115
+00:04:27,688 --> 00:04:31,872
+Butler i Roediger zapytali o to sto
+siedemdziesiąt siedem studentów.
+
+116
+00:04:32,124 --> 00:04:35,325
+Prawie osiemdziesiąt cztery procent
+wymieniło ponowne czytanie.
+
+117
+00:04:35,737 --> 00:04:36,906
+Sprawdzanie samego siebie:
+
+118
+00:04:37,208 --> 00:04:38,259
+niecałe jedenaście.
+
+119
+00:04:38,789 --> 00:04:39,636
+Zadanie:
+
+120
+00:04:39,656 --> 00:04:41,511
+zanim zrobisz sobie mały test, zapisz,
+
+121
+00:04:41,560 --> 00:04:43,366
+ile odpowiedzi według ciebie trafisz.
+
+122
+00:04:43,753 --> 00:04:44,653
+Potem porównaj.
+
+123
+00:04:44,799 --> 00:04:48,595
+Różnica między przeczuciem a wynikiem
+to twój prywatny pomiar złudzenia.
+
+124
+00:04:49,675 --> 00:04:51,682
+Maskotka jedzie na wakacje do Hiszpanii.
+
+125
+00:04:51,732 --> 00:04:56,331
+Tydzień przed wyjazdem bierze listę
+trzydziestu słówek i czyta ją codziennie.
+
+126
+00:04:56,381 --> 00:04:57,160
+Kawa. Rachunek.
+
+127
+00:04:57,180 --> 00:04:58,408
+Gdzie jest dworzec.
+
+128
+00:04:58,458 --> 00:04:59,713
+Wszystko oczywiste.
+
+129
+00:05:00,243 --> 00:05:01,580
+Jej kolega robi inaczej.
+
+130
+00:05:02,048 --> 00:05:05,062
+Pisze słówka na karteczkach,
+zakrywa odpowiedź i zgaduje.
+
+131
+00:05:05,498 --> 00:05:07,321
+Myli się co chwilę. Wzdycha.
+
+132
+00:05:07,781 --> 00:05:09,876
+Maskotka patrzy na niego z politowaniem.
+
+133
+00:05:10,956 --> 00:05:12,234
+Pierwszy poranek w Madrycie.
+
+134
+00:05:12,617 --> 00:05:13,517
+Kawiarnia.
+
+135
+00:05:13,575 --> 00:05:15,032
+Kelner patrzy wyczekująco.
+
+136
+00:05:15,431 --> 00:05:17,218
+A maskotce w głowie tylko lista.
+
+137
+00:05:17,576 --> 00:05:18,476
+Żółte tło.
+
+138
+00:05:18,642 --> 00:05:19,820
+Trzecia linijka od góry.
+
+139
+00:05:20,318 --> 00:05:21,218
+I cisza.
+
+140
+00:05:21,399 --> 00:05:23,184
+Kolega spokojnie zamawia dwie kawy.
+
+141
+00:05:23,612 --> 00:05:24,719
+Potem prosi o rachunek.
+
+142
+00:05:25,085 --> 00:05:27,673
+Ten sam, który przez cały
+tydzień ciągle się mylił.
+
+143
+00:05:28,753 --> 00:05:29,653
+Ukryta lekcja:
+
+144
+00:05:29,997 --> 00:05:32,299
+zaglądanie do studni nie gasi pragnienia.
+
+145
+00:05:32,709 --> 00:05:35,445
+Napić się możesz tylko
+tego, co sam wyciągniesz.
+
+146
+00:05:36,525 --> 00:05:37,329
+Następnym razem,
+
+147
+00:05:37,349 --> 00:05:40,407
+kiedy złapiesz się na trzecim
+czytaniu tej samej strony,
+
+148
+00:05:40,454 --> 00:05:42,244
+zamknij ją i sięgnij po wiadro.
+
+149
+00:05:42,874 --> 00:05:43,907
+A w następnym odcinku:
+
+150
+00:05:43,953 --> 00:05:47,216
+dlaczego nie umiesz posiedzieć
+dziesięciu minut bez telefonu.
+

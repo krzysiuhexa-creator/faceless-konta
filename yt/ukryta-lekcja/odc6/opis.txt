@@ -1,0 +1,34 @@
+TYTUŁ:
+dlaczego zapominasz to, czego się uczyłeś
+
+OPIS:
+Czytasz notatki trzy razy, wszystko wydaje się jasne, a na egzaminie pustka? To nie słaba pamięć, tylko metoda. Czytanie jest jak zaglądanie do studni: widzisz wodę, więc wydaje ci się, że ją masz. A na egzaminie trzeba ją wyciągnąć. W tym odcinku: krzywa zapominania Ebbinghausa, eksperyment Roedigera i Karpickego, w którym przypominanie wygrało z ponownym czytaniem, i 3 sposoby, żeby wiedza została w głowie na dłużej.
+
+0:00 Czytasz trzy razy i… pustka
+0:55 Krzywa zapominania Ebbinghausa
+1:28 Studnia i wiadro
+2:02 Eksperyment: czytanie czy przypominanie
+2:50 Sposób 1: zamknij i wyciągnij
+3:27 Sposób 2: wróć, zanim zapomnisz
+4:07 Sposób 3: nie ufaj uczuciu „umiem”
+4:49 Ukryta lekcja
+
+Źródła:
+• Roediger, Karpicke (2006). Test-enhanced learning: Taking memory tests improves long-term retention. Psychological Science 17(3), 249–255.
+• Washington University in St. Louis, The Source: „Repeated test-taking better for retention than repeated studying” (2006) – omówienie.
+• Hendrix College, biuletyn „Testing effect” – omówienie.
+• Karpicke, Butler, Roediger (2009). Metacognitive strategies in student learning: Do students practise retrieval when they study on their own? Memory 17(4), 471–479.
+• Queen's University: „6 Ineffective Study Methods” – omówienie.
+• Ebbinghaus (1885). Über das Gedächtnis.
+• Murre, Dros (2015). Replication and analysis of Ebbinghaus' forgetting curve. PLoS ONE 10(7), e0120644.
+• Cepeda, Vul, Rohrer, Wixted, Pashler (2008). Spacing effects in learning: A temporal ridgeline of optimal retention. Psychological Science 19(11), 1095–1102.
+• Wikipedia: „Forgetting curve” – omówienie.
+
+Wykresy w odcinku to rysunki poglądowe. Przykład „egzamin za 5 tygodni → powtórka po tygodniu” to przeliczenie reguły ok. 1/5 czasu do testu: kierunek, a nie przepis co do dnia. Głos lektora wygenerowany z pomocą AI.
+
+Jeśli ten odcinek coś ci dał, wyślij go komuś, kto właśnie trzeci raz czyta te same notatki.
+
+#psychologia #nauka #efekttestowania
+
+TAGI:
+jak się uczyć, efekt testowania, krzywa zapominania, Ebbinghaus, zapominanie, nauka do egzaminu, pamięć, powtórki, Roediger Karpicke, psychologia, samorozwój, mózg
