@@ -1,0 +1,351 @@
+{
+ "date": "2026-12-15",
+ "posts": [
+  {
+   "type": "mm_carousel",
+   "slug": "oracle-wyniki-chmura",
+   "time": "08:30",
+   "pl": {
+    "tag": "BIZNES",
+    "date": "15.12.2026",
+    "src": "Źródła: Oracle (raport, SEC), AP via Yahoo Finance, CNBC",
+    "caption": "Oracle lepszy od prognoz. Chmura rośnie o 80% ☁️📈\n\nOracle podał wyniki w poniedziałek po zamknięciu sesji w USA. Przychody w kwartale do końca listopada: ok. 22,1 mld $, czyli ok. 38% więcej niż rok wcześniej. Analitycy ankietowani przez Zacks szacowali ok. 21,3 mld $.\n\nSkorygowany zysk na akcję: 2,04 $ przy prognozie ok. 1,88 $. Przychody z chmury wzrosły o ok. 80%. Na cały rok obrotowy firma wciąż spodziewa się ponad 90 mld $ przychodów.\n\nOracle to jeden z największych dostawców chmury dla firm AI, więc rynek traktuje te wyniki jak test całego boomu na sztuczną inteligencję.\n\nPrzesuń 👉\n\nŹródła: Oracle (raport, SEC), AP via Yahoo Finance, CNBC\nInformacja, nie porada inwestycyjna.\n\n#oracle #ai #gielda #wyniki #chmura",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "ORACLE",
+      "title": "Oracle lepszy od prognoz. Chmura +80%",
+      "big": "+38%",
+      "big_label": "przychody r/r: ok. 22,1&nbsp;mld&nbsp;$",
+      "down": false
+     },
+     {
+      "kind": "bars",
+      "title": "Przychody w kwartale",
+      "a_label": "prognoza analityków",
+      "a_value": "21,31&nbsp;mld&nbsp;$",
+      "a": 21.31,
+      "b_label": "wynik",
+      "b_value": "22,09&nbsp;mld&nbsp;$",
+      "b": 22.09,
+      "note": "Skorygowany zysk na akcję: <b>2,04&nbsp;$</b> przy prognozie ok. 1,88&nbsp;$."
+     },
+     {
+      "kind": "bullets",
+      "title": "Co jeszcze",
+      "items": [
+       "Przychody z chmury: <b>+80%</b> rok do roku",
+       "Cały rok obrotowy: ponad <b>90 mld $</b> przychodów",
+       "Następny kwartał: zysk 2,07–2,15 $ na akcję"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Rynek traktuje Oracle jak test boomu na AI. Chmura rośnie dużo szybciej niż cała firma: <b>+80%</b> wobec ok.&nbsp;+38%."
+     }
+    ]
+   },
+   "en": {
+    "tag": "BUSINESS",
+    "date": "Dec 15, 2026",
+    "src": "Sources: Oracle (SEC filing), AP via Yahoo Finance, CNBC",
+    "caption": "Oracle beats forecasts as cloud revenue jumps 80% ☁️📈\n\nOracle reported after the US market close on Monday. Revenue for the quarter ended in November came in at about $22.1B, roughly 38% higher than a year earlier. Analysts surveyed by Zacks expected about $21.3B.\n\nAdjusted EPS was $2.04 vs. an estimate of about $1.88. Cloud revenue grew about 80%. For the full fiscal year, the company still expects revenue above $90B.\n\nOracle is one of the biggest cloud providers for AI companies, so the market reads these results as a test of the whole AI boom.\n\nSwipe 👉\n\nSources: Oracle (SEC filing), AP via Yahoo Finance, CNBC\nInformation, not financial advice.\n\n#oracle #ai #stocks #earnings #cloud",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "ORACLE",
+      "title": "Oracle beats forecasts. Cloud +80%",
+      "big": "+38%",
+      "big_label": "revenue y/y: about $22.1B",
+      "down": false
+     },
+     {
+      "kind": "bars",
+      "title": "Quarterly revenue",
+      "a_label": "analyst estimate",
+      "a_value": "$21.31B",
+      "a": 21.31,
+      "b_label": "actual",
+      "b_value": "$22.09B",
+      "b": 22.09,
+      "note": "Adjusted EPS: <b>$2.04</b> vs. an estimate of about $1.88."
+     },
+     {
+      "kind": "bullets",
+      "title": "What else",
+      "items": [
+       "Cloud revenue: <b>+80%</b> year over year",
+       "Full fiscal year: revenue above <b>$90B</b>",
+       "Next quarter: EPS of $2.07–$2.15"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "The market treats Oracle as a test of the AI boom. Cloud is growing much faster than the whole company: <b>+80%</b> vs. about&nbsp;+38%."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "wall-street-banki",
+   "time": "12:00",
+   "pl": {
+    "tag": "GIEŁDA",
+    "date": "15.12.2026",
+    "mood": "down",
+    "src": "Źródła: AP/Yahoo Finance, CEO Economy, ISBnews, WNP.pl, Inwestycje.pl",
+    "caption": "Poranne wzrosty zgasły. Wall Street kończy poniedziałek na minusie 📉🏦\n\nS&P 500 stracił 1,15% (6 984,58 pkt), Dow Jones 494 pkt (ok. 1%), a Nasdaq 1,18%. Rano indeksy były jeszcze na plusie.\n\nW dół ciągnęły głównie banki: inwestorzy obawiają się, że wyższe stopy procentowe spowolnią gospodarkę. Spółki związane z AI oddały poranne wzrosty.\n\nW Warszawie odwrotnie: WIG20 zyskał 0,94% i skończył dzień na 4 045,23 pkt, odrabiając część strat z poprzedniego tygodnia.\n\nW czwartek o stopach decydują EBC i Bank Anglii. Przesuń 👉\n\nŹródła: AP/Yahoo Finance, CEO Economy, ISBnews, WNP.pl, Inwestycje.pl\nInformacja, nie porada inwestycyjna.\n\n#gielda #wallstreet #wig20 #rynki #inwestowanie",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WALL STREET",
+      "title": "Poranne wzrosty zgasły. S&P&nbsp;500 w dół",
+      "big": "−1,15%",
+      "big_label": "S&P 500 w poniedziałek 14.12",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "Jak skończył się dzień",
+      "items": [
+       "S&P 500: <b>6&nbsp;984,58 pkt</b> (−1,15%)",
+       "Dow Jones: −494 pkt (ok. −1%)",
+       "Nasdaq: −1,18%",
+       "Rano indeksy były jeszcze na plusie"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Co ciągnęło w dół",
+      "items": [
+       "<b>Banki</b>: obawy, że wyższe stopy spowolnią gospodarkę",
+       "Spółki AI oddały poranne wzrosty"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "A w Warszawie?",
+      "items": [
+       "WIG20: <b>+0,94%</b>, 4&nbsp;045,23 pkt",
+       "Odbicie po słabym poprzednim tygodniu"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Rynki w USA boją się kolejnych podwyżek stóp. W czwartek decydują <b>EBC i Bank Anglii</b>."
+     }
+    ]
+   },
+   "en": {
+    "tag": "MARKETS",
+    "date": "Dec 15, 2026",
+    "mood": "down",
+    "src": "Sources: AP/Yahoo Finance, CEO Economy, ISBnews, WNP.pl, Inwestycje.pl",
+    "caption": "Early gains fade as Wall Street ends Monday in the red 📉🏦\n\nThe S&P 500 fell 1.15% to 6,984.58, the Dow lost 494 points (about 1%) and the Nasdaq dropped 1.18%. In the morning, the indexes were still higher.\n\nBanks did most of the damage, as investors worry that higher interest rates could slow the economy. AI-related stocks gave back their morning gains.\n\nWarsaw went the other way: Poland's WIG20 rose 0.94% to 4,045.23, clawing back part of last week's losses.\n\nThe ECB and the Bank of England decide on rates on Thursday. Swipe 👉\n\nSources: AP/Yahoo Finance, CEO Economy, ISBnews, WNP.pl, Inwestycje.pl\nInformation, not financial advice.\n\n#stocks #wallstreet #sp500 #markets #investing",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WALL STREET",
+      "title": "Early gains fade. S&P&nbsp;500 slides",
+      "big": "−1.15%",
+      "big_label": "S&P 500 on Monday, Dec 14",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "How the day ended",
+      "items": [
+       "S&P 500: <b>6,984.58</b> (−1.15%)",
+       "Dow: −494 points (about −1%)",
+       "Nasdaq: −1.18%",
+       "The indexes were higher in the morning"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "What dragged",
+      "items": [
+       "<b>Banks</b>: fears higher rates will slow the economy",
+       "AI stocks gave back their morning gains"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "And in Warsaw?",
+      "items": [
+       "WIG20: <b>+0.94%</b> to 4,045.23",
+       "A rebound after a weak previous week"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "US markets fear more rate hikes. The <b>ECB and the Bank of England</b> decide on Thursday."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_numbers",
+   "slug": "btc-strach",
+   "time": "15:30",
+   "pl": {
+    "tag": "KRYPTO",
+    "date": "15.12.2026",
+    "kicker": "BITCOIN W LICZBACH",
+    "value": "≈46,8&nbsp;tys.&nbsp;$",
+    "value_label": "14.12, po południu czasu polskiego",
+    "rows": [
+     [
+      "zmiana w ciągu doby",
+      "ok. −2%",
+      "dn"
+     ],
+     [
+      "indeks strachu i chciwości",
+      "6 / 100",
+      "dn"
+     ],
+     [
+      "Ethereum",
+      "poniżej 1&nbsp;500 $",
+      "dn"
+     ],
+     [
+      "szczyt z zeszłego tygodnia",
+      "ponad 50&nbsp;000 $",
+      ""
+     ]
+    ],
+    "src": "Źródła: Yahoo Finance, TokenPost, FinanceFeeds",
+    "caption": "Bitcoin znów poniżej 47 000 $. Indeks strachu: 6 na 100 😨🪙\n\nW poniedziałek po południu czasu polskiego bitcoin kosztował ok. 46 750–46 800 $, ok. 2% mniej niż dobę wcześniej. W zeszłym tygodniu na chwilę przebił 50 000 $.\n\nIndeks strachu i chciwości spadł do 6 na 100, czyli „skrajnego strachu”. Ethereum kosztuje poniżej 1 500 $.\n\nInwestorzy liczą się z kolejnymi podwyżkami stóp w USA, a to zwykle nie pomaga ryzykownym aktywom.\n\nA ty jak oceniasz nastroje na rynku? 👇\n\nŹródła: Yahoo Finance, TokenPost, FinanceFeeds\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #krypto #btc #kryptowaluty #rynki"
+   },
+   "en": {
+    "tag": "CRYPTO",
+    "date": "Dec 15, 2026",
+    "kicker": "BITCOIN BY THE NUMBERS",
+    "value": "≈$46.8K",
+    "value_label": "Dec 14, afternoon (CET)",
+    "rows": [
+     [
+      "24-hour change",
+      "about −2%",
+      "dn"
+     ],
+     [
+      "Fear &amp; Greed Index",
+      "6 / 100",
+      "dn"
+     ],
+     [
+      "Ether",
+      "below $1,500",
+      "dn"
+     ],
+     [
+      "last week's high",
+      "above $50,000",
+      ""
+     ]
+    ],
+    "src": "Sources: Yahoo Finance, TokenPost, FinanceFeeds",
+    "caption": "Bitcoin slips back below $47,000. Fear index: 6 out of 100 😨🪙\n\nOn Monday afternoon European time, bitcoin traded at about $46,750–46,800, roughly 2% lower than a day earlier. Last week it briefly topped $50,000.\n\nThe Fear & Greed Index dropped to 6 out of 100, deep in \"extreme fear.\" Ether trades below $1,500.\n\nInvestors are pricing in more US rate hikes, which usually weighs on risky assets.\n\nHow do you read the mood right now? 👇\n\nSources: Yahoo Finance, TokenPost, FinanceFeeds\nInformation, not financial advice.\n\n#bitcoin #crypto #btc #cryptocurrency #markets"
+   }
+  },
+  {
+   "type": "ukryta_yt",
+   "slug": "efekt-kotwicy",
+   "time": "19:00",
+   "src": "Tversky, Kahneman, Science (1974)",
+   "caption": "Dlaczego pierwsza liczba, którą widzisz, tak mocno na ciebie działa? ⚓\n\nTo efekt zakotwiczenia. W klasycznym eksperymencie Amosa Tversky'ego i Daniela Kahnemana z 1974 r. uczestnicy widzieli liczbę z koła fortuny, a potem szacowali, jaki procent państw w ONZ to państwa afrykańskie. Gdy koło pokazało 10, typowa odpowiedź (mediana) wynosiła 25%. Gdy pokazało 65, już 45%.\n\nLiczba nie miała nic wspólnego z pytaniem, a i tak przesunęła odpowiedzi. Mózg bierze pierwszą liczbę jako punkt startu i odsuwa się od niej, ale za słabo. Dlatego „było 400 zł, teraz 199 zł” brzmi jak okazja, nawet gdy tej rzeczy wcale nie potrzebujesz.\n\nNajprostsza obrona: zanim zobaczysz cudzą liczbę, ustal własną.\n\nŹródła: Tversky, Kahneman, „Judgment under Uncertainty: Heuristics and Biases”, Science (1974); Simply Psychology, „Anchoring Bias”; LibreTexts, Cognitive Psychology (Andrade, Walker), „Anchoring”\n\nObserwuj @ukryta.lekcja i zajrzyj na kanał „Ukryta Lekcja” na YouTube.\n\n#ukrytalekcja #psychologia #efektzakotwiczenia #decyzje #samorozwoj",
+   "slides": [
+    {
+     "title": "dlaczego <em>pierwsza liczba</em> wygrywa",
+     "lines": [
+      "w sklepie: „było 400 zł,",
+      "teraz 199”.",
+      "nie potrzebujesz tego.",
+      "a i tak czujesz okazję."
+     ],
+     "pose": "think"
+    },
+    {
+     "title": "to nie <em>naiwność.</em>",
+     "lines": [
+      "to efekt zakotwiczenia.",
+      "działa prawie na każdego."
+     ],
+     "pose": "point"
+    },
+    {
+     "kicker": "jak to działa",
+     "title": "kotwica w głowie",
+     "lines": [
+      "pierwsza liczba",
+      "to punkt startu.",
+      "od niej się odsuwamy,",
+      "ale <em>za słabo.</em>"
+     ],
+     "pose": "hips"
+    },
+    {
+     "kicker": "eksperyment, 1974",
+     "title": "koło fortuny",
+     "box": {
+      "n": "0–100",
+      "l": "liczba z koła"
+     },
+     "lines": [
+      "najpierw kręcono kołem.",
+      "potem pytanie:",
+      "jaki procent państw onz",
+      "to państwa afrykańskie?"
+     ],
+     "pose": "point"
+    },
+    {
+     "title": "losowa liczba, a jednak…",
+     "bars": {
+      "a": [
+       "koło: 10",
+       "25%",
+       25
+      ],
+      "b": [
+       "koło: 65",
+       "45%",
+       45
+      ]
+     },
+     "lines": [
+      "mediana odpowiedzi.",
+      "koło <em>przesunęło</em> wynik."
+     ],
+     "pose": "wow"
+    },
+    {
+     "title": "<em>ukryta lekcja:</em>",
+     "lines": [
+      "zanim zobaczysz",
+      "cudzą liczbę,",
+      "ustal własną.",
+      "wtedy kotwica jest twoja."
+     ],
+     "pose": "wave"
+    },
+    {
+     "title": "wyślij to komuś,",
+     "lines": [
+      "kto zawsze kupuje,",
+      "„bo było <em>−50%</em>”."
+     ],
+     "pose": "wave"
+    }
+   ]
+  }
+ ]
+}
