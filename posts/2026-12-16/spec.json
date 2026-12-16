@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-16",
+ "posts": [
+  {"type": "mm_carousel", "slug": "dow-na-minusie-2026", "time": "08:30",
+   "pl": {"tag": "GIEŁDA", "date": "16.12.2026", "mood": "down",
+    "src": "Źródła: AP/Yahoo Finance, The Company Chronicle, Eurasia Business News",
+    "caption": "Dow Jones stracił 786 pkt i jest już na minusie w całym 2026 roku 📉🇺🇸\n\nWe wtorek Dow Jones spadł o 1,6% do 47 713,51 pkt. To o ok. 0,7% mniej niż na koniec 2025 r., więc indeks oddał cały tegoroczny zysk. Nasdaq stracił 0,9% i też jest pod kreską w tym roku.\n\nS&P 500 spadł o 1,3% do 6 893,46 pkt, ale wciąż jest ok. 0,7% wyżej niż na początku roku. Nvidia straciła ok. 3,6%. Oracle rósł po dobrych wynikach, ale nie uratował rynku.\n\nW tle: obawy o zyski z AI, inflacja i stopy procentowe. Ceny producentów w USA w listopadzie spadły o 0,1%, ale bez żywności i energii wzrosły o 0,4%.\n\nPrzesuń 👉\n\nŹródła: AP/Yahoo Finance, The Company Chronicle, Eurasia Business News\nInformacja, nie porada inwestycyjna.\n\n#gielda #wallstreet #dowjones #rynki #inwestowanie",
+    "slides": [
+     {"kind": "cover", "kicker": "WALL STREET", "title": "Dow Jones na minusie w całym 2026", "big": "−786&nbsp;pkt", "big_label": "Dow Jones we wtorek 15.12 (−1,6%)", "down": true},
+     {"kind": "bullets", "title": "Jak skończył się wtorek", "items": ["Dow Jones: <b>47&nbsp;713,51 pkt</b> (−1,6%)", "S&P 500: 6&nbsp;893,46 pkt (−1,3%)", "Nasdaq: 23&nbsp;106,43 pkt (−0,9%)", "Nvidia: ok. −3,6%, Oracle w górę po wynikach"]},
+     {"kind": "bullets", "title": "Bilans od początku roku", "items": ["Dow Jones: <b>ok. −0,7%</b>", "Nasdaq: ok. −0,6%", "S&P 500: jeszcze ok. +0,7%"]},
+     {"kind": "why", "title": "Dlaczego to ważne", "text": "Rynek boi się o zyski z AI i dalsze podwyżki stóp. Ceny producentów bez żywności i energii: <b>+0,4%</b> w listopadzie."}
+    ]},
+   "en": {"tag": "MARKETS", "date": "Dec 16, 2026", "mood": "down",
+    "src": "Sources: AP/Yahoo Finance, The Company Chronicle, Eurasia Business News",
+    "caption": "The Dow drops 786 points and turns negative for 2026 📉🇺🇸\n\nOn Tuesday, the Dow fell 1.6% to 47,713.51. That's about 0.7% below its end-2025 level, so the index has given back all of this year's gains. The Nasdaq lost 0.9% and is also in the red for the year.\n\nThe S&P 500 fell 1.3% to 6,893.46 but is still about 0.7% higher than at the start of the year. Nvidia dropped about 3.6%. Oracle rose after strong results but couldn't lift the market.\n\nThe backdrop: worries about AI profits, inflation and interest rates. US producer prices fell 0.1% in November, but excluding food and energy they rose 0.4%.\n\nSwipe 👉\n\nSources: AP/Yahoo Finance, The Company Chronicle, Eurasia Business News\nInformation, not financial advice.\n\n#stocks #wallstreet #dowjones #markets #investing",
+    "slides": [
+     {"kind": "cover", "kicker": "WALL STREET", "title": "The Dow turns negative for 2026", "big": "−786&nbsp;pts", "big_label": "Dow on Tuesday, Dec 15 (−1.6%)", "down": true},
+     {"kind": "bullets", "title": "How Tuesday ended", "items": ["Dow: <b>47,713.51</b> (−1.6%)", "S&P 500: 6,893.46 (−1.3%)", "Nasdaq: 23,106.43 (−0.9%)", "Nvidia: about −3.6%, Oracle up after earnings"]},
+     {"kind": "bullets", "title": "Year to date", "items": ["Dow: <b>about −0.7%</b>", "Nasdaq: about −0.6%", "S&P 500: still about +0.7%"]},
+     {"kind": "why", "title": "Why it matters", "text": "Markets worry about AI profits and more rate hikes. Producer prices excluding food and energy: <b>+0.4%</b> in November."}
+    ]}},
+
+  {"type": "mm_carousel", "slug": "zabka-poza-wig20", "time": "12:00",
+   "pl": {"tag": "GPW", "date": "16.12.2026",
+    "src": "Źródła: GPW Benchmark via Strefa Inwestorów, Inwestowanie.edu.pl, FXMAG, Inwestycje.pl",
+    "caption": "Od dziś Żabki nie ma w WIG20. Jej miejsce zajmuje Benefit Systems 🐸➡️🏋️\n\nWłaściciel sieci Circle K, kanadyjski Alimentation Couche-Tard, przejął w wezwaniu 95,58% akcji Żabki po 32 zł. To ok. 48,8% więcej niż cena z debiutu na GPW w październiku 2024 r.\n\nW wolnym obrocie zostało mniej niż 10% akcji, a to za mało, by spółka była w indeksach. Dlatego po wtorkowej sesji GPW Benchmark zmieniła skład: do WIG20 wchodzi Benefit Systems, do WIG30 Asbis, a miejsce Benefitu w mWIG40 zajmuje Comp.\n\nPrzekroczenie progu 95% otwiera drogę do przymusowego wykupu reszty akcji i zejścia Żabki z giełdy.\n\nPrzesuń 👉\n\nŹródła: GPW Benchmark via Strefa Inwestorów, Inwestowanie.edu.pl, FXMAG, Inwestycje.pl\nInformacja, nie porada inwestycyjna.\n\n#gpw #wig20 #zabka #gielda #inwestowanie",
+    "slides": [
+     {"kind": "cover", "kicker": "ŻABKA I WIG20", "title": "Żabka wypada z WIG20. Wchodzi Benefit Systems", "big": "95,58%", "big_label": "akcji Żabki ma już właściciel Circle K", "down": false},
+     {"kind": "bullets", "title": "Co się stało", "items": ["Couche-Tard (Circle K) kupił w wezwaniu <b>95,58%</b> akcji", "Cena: <b>32&nbsp;zł</b> za akcję", "Ok. +48,8% wobec ceny z debiutu w 2024 r.", "W wolnym obrocie zostało mniej niż 10%"]},
+     {"kind": "bullets", "title": "Zmiany od 16.12", "items": ["WIG20: <b>Benefit Systems</b> za Żabkę", "WIG30: Asbis za Żabkę", "mWIG40: Comp za Benefit Systems"]},
+     {"kind": "why", "title": "Dlaczego to ważne", "text": "Próg 95% otwiera drogę do <b>przymusowego wykupu</b> reszty akcji i zejścia Żabki z GPW."}
+    ]},
+   "en": {"tag": "POLAND", "date": "Dec 16, 2026",
+    "src": "Sources: GPW Benchmark via Strefa Inwestorów, Inwestowanie.edu.pl, FXMAG, Inwestycje.pl",
+    "caption": "Żabka leaves Poland's WIG20 today. Benefit Systems takes its place 🐸➡️🏋️\n\nAlimentation Couche-Tard, the Canadian owner of Circle K, bought 95.58% of Żabka's shares in a tender offer at PLN 32 each. That's about 48.8% above the price at Żabka's Warsaw IPO in October 2024.\n\nLess than 10% of the shares are now in free float, which is too little for the indexes. So after Tuesday's session, GPW Benchmark changed the line-ups: Benefit Systems joins the WIG20, Asbis joins the WIG30, and Comp takes Benefit's spot in the mWIG40.\n\nCrossing 95% opens the way to a squeeze-out of the remaining shares and Żabka's exit from the exchange.\n\nSwipe 👉\n\nSources: GPW Benchmark via Strefa Inwestorów, Inwestowanie.edu.pl, FXMAG, Inwestycje.pl\nInformation, not financial advice.\n\n#gpw #wig20 #zabka #stocks #investing",
+    "slides": [
+     {"kind": "cover", "kicker": "ŻABKA & WIG20", "title": "Żabka exits the WIG20. Benefit Systems joins", "big": "95.58%", "big_label": "of Żabka now owned by Circle K's parent", "down": false},
+     {"kind": "bullets", "title": "What happened", "items": ["Couche-Tard (Circle K) bought <b>95.58%</b> in a tender", "Price: <b>PLN&nbsp;32</b> per share", "About +48.8% vs. the Oct 2024 IPO price", "Less than 10% left in free float"]},
+     {"kind": "bullets", "title": "Changes from Dec 16", "items": ["WIG20: <b>Benefit Systems</b> replaces Żabka", "WIG30: Asbis replaces Żabka", "mWIG40: Comp replaces Benefit Systems"]},
+     {"kind": "why", "title": "Why it matters", "text": "The 95% threshold opens the way to a <b>squeeze-out</b> of the remaining shares and Żabka's exit from the exchange."}
+    ]}},
+
+  {"type": "mm_numbers", "slug": "btc-ponizej-44k", "time": "15:30",
+   "pl": {"tag": "KRYPTO", "date": "16.12.2026", "kicker": "BITCOIN W LICZBACH", "value": "≈44&nbsp;tys.&nbsp;$", "value_label": "wtorek 15.12, rano czasu polskiego",
+    "rows": [["zmiana w ciągu doby", "ok. −7%", "dn"], ["odpływ z ETF na bitcoina (14.12)", "−289 mln $", "dn"], ["likwidacje w 24 h", "ponad 700 mln $", "dn"], ["Ethereum", "poniżej 1&nbsp;400 $", "dn"]],
+    "src": "Źródła: The Block, Altcoin Buzz (CoinGecko, CoinGlass), KuCoin",
+    "caption": "Bitcoin na chwilę poniżej 44 000 $. W dobę ok. −7% 🪙📉\n\nWe wtorek rano czasu polskiego bitcoin kosztował ok. 44 000 $, o ok. 7% mniej niż dobę wcześniej. Na chwilę spadł poniżej 44 000 $. Ethereum kosztowało poniżej 1 400 $.\n\nZ amerykańskich funduszy ETF na bitcoina w poniedziałek odpłynęło netto 289 mln $. W ciągu doby zlikwidowano ponad 700 mln $ lewarowanych pozycji, głównie zakładów na wzrosty.\n\nW tle: mocny dolar, wyprzedaż spółek technologicznych i obawy o kolejne podwyżki stóp w USA.\n\nJak myślisz, co dalej z krypto? 👇\n\nŹródła: The Block, Altcoin Buzz (CoinGecko, CoinGlass), KuCoin\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #krypto #btc #kryptowaluty #rynki"},
+   "en": {"tag": "CRYPTO", "date": "Dec 16, 2026", "kicker": "BITCOIN BY THE NUMBERS", "value": "≈$44K", "value_label": "Tuesday, Dec 15, morning (CET)",
+    "rows": [["24-hour change", "about −7%", "dn"], ["bitcoin ETF outflows (Dec 14)", "−$289M", "dn"], ["liquidations in 24h", "over $700M", "dn"], ["Ether", "below $1,400", "dn"]],
+    "src": "Sources: The Block, Altcoin Buzz (CoinGecko, CoinGlass), KuCoin",
+    "caption": "Bitcoin briefly dips below $44,000, down about 7% in a day 🪙📉\n\nOn Tuesday morning European time, bitcoin traded at about $44,000, roughly 7% lower than a day earlier. It briefly slipped below $44,000. Ether traded below $1,400.\n\nUS spot bitcoin ETFs saw $289M in net outflows on Monday. Over $700M in leveraged positions were liquidated in 24 hours, mostly bets on rising prices.\n\nThe backdrop: a strong dollar, a tech stock selloff and worries about more US rate hikes.\n\nWhere do you think crypto goes from here? 👇\n\nSources: The Block, Altcoin Buzz (CoinGecko, CoinGlass), KuCoin\nInformation, not financial advice.\n\n#bitcoin #crypto #btc #cryptocurrency #markets"}},
+
+  {"type": "mm_carousel", "slug": "inflacja-uslugi", "time": "19:30",
+   "pl": {"tag": "GOSPODARKA", "date": "16.12.2026",
+    "src": "Źródła: GUS via ISBnews/Investing.com, Forex Club, Finwire",
+    "caption": "Inflacja w Polsce spada do 3,1%. Ale usługi drożeją coraz szybciej 🧾🇵🇱\n\nGUS potwierdził: w listopadzie ceny były o 3,1% wyższe niż rok wcześniej. W październiku inflacja wynosiła 3,5%. W porównaniu z październikiem ceny spadły o 0,2%.\n\nTowary drożeją wolniej: 2,3% rok do roku (w październiku 2,9%). Żywność tylko o 0,3%. Za to usługi: 5,3% (w październiku 4,9%). Mocno w dół ciągnęły paliwa.\n\nTo wciąż powyżej celu NBP (2,5%), ale w paśmie tolerancji do 3,5%.\n\nCo najbardziej podrożało u ciebie? 👇\n\nŹródła: GUS via ISBnews/Investing.com, Forex Club, Finwire\nInformacja, nie porada inwestycyjna.\n\n#inflacja #gospodarka #gus #ceny #finanse",
+    "slides": [
+     {"kind": "cover", "kicker": "INFLACJA W POLSCE", "title": "Inflacja spada. Usługi drożeją szybciej", "big": "3,1%", "big_label": "ceny w listopadzie rok do roku (GUS)", "down": false},
+     {"kind": "bars", "title": "Inflacja rok do roku", "a_label": "październik", "a_value": "3,5%", "a": 3.5, "b_label": "listopad", "b_value": "3,1%", "b": 3.1, "note": "W porównaniu z październikiem ceny spadły o <b>0,2%</b>."},
+     {"kind": "bullets", "title": "Co ile drożeje (r/r)", "items": ["Usługi: <b>5,3%</b> (w październiku 4,9%)", "Towary: 2,3% (w październiku 2,9%)", "Żywność: tylko 0,3%", "W dół ciągnęły paliwa"]},
+     {"kind": "why", "title": "Dlaczego to ważne", "text": "Inflacja jest powyżej celu NBP (2,5%), ale w paśmie do 3,5%. Usługi rosną najszybciej: <b>5,3%</b>."}
+    ]},
+   "en": {"tag": "ECONOMY", "date": "Dec 16, 2026",
+    "src": "Sources: Statistics Poland via ISBnews/Investing.com, Forex Club, Finwire",
+    "caption": "Poland's inflation eases to 3.1%, but services are getting pricier faster 🧾🇵🇱\n\nStatistics Poland confirmed it: prices in November were 3.1% higher than a year earlier, down from 3.5% in October. Compared with October, prices fell 0.2%.\n\nGoods inflation slowed to 2.3% year over year (2.9% in October). Food rose just 0.3%. Services, however, jumped 5.3% (4.9% in October). Fuel was the main drag.\n\nThat's still above the central bank's 2.5% target, but inside its tolerance band of up to 3.5%.\n\nWhat's gotten pricier where you live? 👇\n\nSources: Statistics Poland via ISBnews/Investing.com, Forex Club, Finwire\nInformation, not financial advice.\n\n#inflation #poland #economy #prices #finance",
+    "slides": [
+     {"kind": "cover", "kicker": "POLAND INFLATION", "title": "Inflation eases. Services rise faster", "big": "3.1%", "big_label": "November prices year over year", "down": false},
+     {"kind": "bars", "title": "Inflation, year over year", "a_label": "October", "a_value": "3.5%", "a": 3.5, "b_label": "November", "b_value": "3.1%", "b": 3.1, "note": "Compared with October, prices fell <b>0.2%</b>."},
+     {"kind": "bullets", "title": "What rose how much (y/y)", "items": ["Services: <b>5.3%</b> (4.9% in October)", "Goods: 2.3% (2.9% in October)", "Food: just 0.3%", "Fuel was the main drag"]},
+     {"kind": "why", "title": "Why it matters", "text": "Inflation is above the 2.5% central bank target, but inside the band up to 3.5%. Services rise fastest: <b>5.3%</b>."}
+    ]}},
+
+  {"type": "bangla_yt", "slug": "koza-z-gavle", "time": "18:00",
+   "src": "Wikipedia, Visit Gävle i in.",
+   "caption": "W Szwecji co roku stawiają 13-metrową kozę ze słomy. A co roku ktoś próbuje ją spalić 🐐🔥\n\nKoza z Gävle stanęła pierwszy raz w 1966 r. Wymyślił ją specjalista od reklamy, żeby ściągnąć ludzi do sklepów. Miała 13 metrów i ważyła ok. 3 tony. Spłonęła w sylwestra tego samego roku.\n\nPotem było tylko dziwniej: w 1976 r. wjechało w nią auto, w 2010 r. ktoś planował porwać ją helikopterem, a w 2016 r. spłonęła kilka godzin po imprezie na jej 50. urodziny. Pilnują jej kamery, a słomę zabezpieczają środkami przeciwpożarowymi. Brytyjscy bukmacherzy przyjmowali zakłady, czy przetrwa.\n\nW 2025 r. kozy nikt nie spalił. Przewróciła ją burza 💨\n\nWyślij to komuś, kto zawsze mówi „w tym roku na pewno się uda” 👇\n\nŹródła: Wikipedia (Gävle goat), Today I Found Out, Visit Gävle\n\nObserwuj @niewiemalebangla i zajrzyj na kanał „Nie wiem, ale bangla” na YouTube.\n\n#ciekawostki #szwecja #swieta #dziwnehistorie #niewiemalebangla",
+   "slides": [
+    {"head": "Koza, której nie da się upilnować", "sub": "szwedzka tradycja świąteczna", "chip": "dziwne historie", "cards": [["🐐", "koza ze słomy"], ["📏", "13 metrów"], ["🔥", "znowu?"]], "stamp": "serio"},
+    {"head": "Skąd ta koza?", "chip": "Gävle, 1966", "list": [["💡", "Wymyślił ją <b>specjalista od reklamy</b>"], ["🛍️", "Cel: ściągnąć ludzi <b>do sklepów</b>"], ["⚖️", "Słoma na drewnianej ramie, ok. <b>3 tony</b>"], ["🎆", "Spłonęła już <b>w sylwestra</b> 1966"]]},
+    {"head": "Ile razy padła?", "chip": "statystyka", "big": "30+", "big_label": "razy spalona, rozbita albo uszkodzona", "note": "Ucierpiała <b>ponad połowa</b> wszystkich kóz."},
+    {"head": "Najdziwniejsze próby", "chip": "kronika", "list": [["🚗", "1976: wjechało w nią <b>auto</b>"], ["🚁", "2010: plan porwania <b>helikopterem</b>"], ["🎂", "2016: spłonęła po imprezie na <b>50. urodziny</b>"], ["🎲", "Bukmacherzy przyjmowali <b>zakłady</b>"]]},
+    {"head": "Zwrot akcji", "chip": "2025", "paper_kicker": "kamery i środki przeciwpożarowe", "paper": "W 2025 r. nikt jej nie spalił. Przewróciła ją <b>burza</b>."},
+    {"head": "Wyślij to komuś", "cta": "kto mówi „w tym roku <b>na pewno</b> się uda”", "cta_small": "koza też tak myślała (chyba)"}
+   ]}
+ ]
+}
