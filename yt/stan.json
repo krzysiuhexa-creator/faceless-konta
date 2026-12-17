@@ -5,7 +5,14 @@
     "glos": "klon „yooyo”, Eleven v4",
     "sloty_odcinka": "wtorek i piątek 18:00 (od 6.12.2026, ≥ 2 h po utworzeniu posta)",
     "sloty_shortsow": "17:30: po wtorku śr/czw/pt, po piątku sob/nd/pn",
-    "oczekuje": null,
+    "oczekuje": {
+      "odc": 7,
+      "fragmenty": 34,
+      "tytul": "dlaczego nie umiesz posiedzieć 10 minut bez telefonu",
+      "scenariusz": "yt/ukryta-lekcja/odc7/scenariusz.md",
+      "lektor": "yt/ukryta-lekcja/odc7/lektor.txt",
+      "od": "2026-12-17"
+    },
     "odcinki": [
       {
         "odc": 1,
@@ -104,7 +111,14 @@
     "glos": "„Oscar – Energetic, Direct”, Eleven v4",
     "sloty_odcinka": "wtorek i piątek 18:00 (od 6.12.2026, ≥ 2 h po utworzeniu posta)",
     "sloty_shortsow": "19:00: po wtorku śr/czw/pt, po piątku sob/nd/pn",
-    "oczekuje": null,
+    "oczekuje": {
+      "odc": 7,
+      "fragmenty": 32,
+      "tytul": "Całe miasto tańczyło. I nie mogło przestać.",
+      "scenariusz": "yt/bangla/odc7/scenariusz.md",
+      "lektor": "yt/bangla/odc7/lektor.txt",
+      "od": "2026-12-17"
+    },
     "odcinki": [
       {
         "odc": 1,
