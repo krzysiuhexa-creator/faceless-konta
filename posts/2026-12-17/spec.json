@@ -1,0 +1,443 @@
+{
+ "date": "2026-12-17",
+ "posts": [
+  {
+   "type": "mm_carousel",
+   "slug": "wall-street-chipy-odbicie",
+   "time": "08:30",
+   "pl": {
+    "tag": "GIEŁDA",
+    "date": "17.12.2026",
+    "src": "Źródła: AP/Yahoo Finance, Eurasia Business News, Benzinga",
+    "caption": "Dzień po spadku Wall Street odbija. Nasdaq +1,5%, ciągną spółki od chipów 📈🇺🇸\n\nW środę Nasdaq wzrósł o 1,5% do 23 448,50 pkt, a S&P 500 o 1,2% do 6 974,08 pkt. Dow Jones zyskał 0,4% (47 916,42 pkt), ale wciąż jest ok. 0,3% pod kreską od początku roku.\n\nOdbicie dały spółki od półprzewodników. Micron zyskał ok. 8% po umowie z Apple na 8,5 mld $. Mocno rósł też m.in. Sandisk.\n\nW tle wciąż mocny dolar: indeks dolara był najwyżej w tym roku.\n\nPrzesuń 👉\n\nŹródła: AP/Yahoo Finance, Eurasia Business News, Benzinga, Bloomingbit\nInformacja, nie porada inwestycyjna.\n\n#gielda #wallstreet #nasdaq #rynki #inwestowanie",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WALL STREET",
+      "title": "Wall Street odbija. Chipy ciągną Nasdaq w górę",
+      "big": "+1,5%",
+      "big_label": "Nasdaq w środę 16.12",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Jak skończyła się środa",
+      "items": [
+       "Nasdaq: <b>23&nbsp;448,50 pkt</b> (+1,5%)",
+       "S&P 500: 6&nbsp;974,08 pkt (+1,2%)",
+       "Dow Jones: 47&nbsp;916,42 pkt (+0,4%)",
+       "Russell 2000: 2&nbsp;606,77 pkt (+0,8%)"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Bilans od początku roku",
+      "items": [
+       "S&P 500: <b>+1,9%</b>",
+       "Nasdaq: +0,9%",
+       "Dow Jones: wciąż ok. −0,3%"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Odbicie dały spółki od chipów: Micron <b>ok. +8%</b> po umowie z Apple. W tle wciąż mocny dolar, najwyżej w tym roku."
+     }
+    ]
+   },
+   "en": {
+    "tag": "MARKETS",
+    "date": "Dec 17, 2026",
+    "src": "Sources: AP/Yahoo Finance, Eurasia Business News, Benzinga",
+    "caption": "A day after the drop, Wall Street bounces back. The Nasdaq gains 1.5% as chip stocks lead 📈🇺🇸\n\nOn Wednesday, the Nasdaq rose 1.5% to 23,448.50 and the S&P 500 gained 1.2% to 6,974.08. The Dow added 0.4% (47,916.42) but is still about 0.3% lower for the year.\n\nSemiconductor stocks led the rebound. Micron jumped about 8% after an $8.5B deal with Apple. Sandisk also rallied.\n\nThe backdrop: a strong dollar, with the dollar index at its highest level this year.\n\nSwipe 👉\n\nSources: AP/Yahoo Finance, Eurasia Business News, Benzinga, Bloomingbit\nInformation, not financial advice.\n\n#stocks #wallstreet #nasdaq #markets #investing",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WALL STREET",
+      "title": "Wall Street bounces back as chips lead",
+      "big": "+1.5%",
+      "big_label": "Nasdaq on Wednesday, Dec 16",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "How Wednesday ended",
+      "items": [
+       "Nasdaq: <b>23,448.50</b> (+1.5%)",
+       "S&P 500: 6,974.08 (+1.2%)",
+       "Dow: 47,916.42 (+0.4%)",
+       "Russell 2000: 2,606.77 (+0.8%)"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Year to date",
+      "items": [
+       "S&P 500: <b>+1.9%</b>",
+       "Nasdaq: +0.9%",
+       "Dow: still about −0.3%"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "Chip stocks drove the rebound: Micron <b>about +8%</b> after its Apple deal. The dollar stays strong, at its highest this year."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "gpw-kety-spadek",
+   "time": "12:00",
+   "pl": {
+    "tag": "GPW",
+    "date": "17.12.2026",
+    "mood": "down",
+    "src": "Źródła: ISBnews via Inwestycje.pl, XYZ.pl, Gielda360",
+    "caption": "WIG20 znów w dół, a Grupa Kęty traci prawie 13% w jeden dzień 📉🇵🇱\n\nW środę WIG20 spadł o 1,27% do 3 920,38 pkt. Jeszcze mocniej tracił mWIG40: −2,14%. Spadło 15 z 20 spółek z WIG20.\n\nNajmocniej przeceniona była Grupa Kęty: −12,82% do 1 081 zł, w dniu, w którym spółka podała wstępne wyniki za IV kwartał. Modivo straciło 7,22%, w dół szły też banki, m.in. Alior (−3,29%) i Pekao (−3,07%).\n\nNa plusie był m.in. Orlen: +1,54%.\n\nPrzesuń 👉\n\nŹródła: ISBnews via Inwestycje.pl, XYZ.pl, Gielda360\nInformacja, nie porada inwestycyjna.\n\n#gpw #wig20 #gielda #akcje #inwestowanie",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "GPW W ŚRODĘ",
+      "title": "WIG20 w dół. Kęty tracą prawie 13%",
+      "big": "−12,82%",
+      "big_label": "Grupa Kęty w środę 16.12",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "Jak skończyła się środa",
+      "items": [
+       "WIG20: <b>3&nbsp;920,38 pkt</b> (−1,27%)",
+       "WIG: 150&nbsp;593,49 pkt (−1,42%)",
+       "mWIG40: 10&nbsp;586,80 pkt (−2,14%)",
+       "sWIG80: 29&nbsp;591,94 pkt (−0,47%)"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Kto się wyróżnił",
+      "items": [
+       "Kęty: <b>−12,82%</b> w dniu wstępnych wyników",
+       "Modivo: −7,22%",
+       "Alior: −3,29%, Pekao: −3,07%",
+       "Orlen: +1,54%"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "W dół poszło <b>15 z 20</b> spółek z WIG20. Najmocniej traciły średnie spółki: mWIG40 −2,14%."
+     }
+    ]
+   },
+   "en": {
+    "tag": "POLAND",
+    "date": "Dec 17, 2026",
+    "mood": "down",
+    "src": "Sources: ISBnews via Inwestycje.pl, XYZ.pl, Gielda360",
+    "caption": "Poland's WIG20 slides again as Grupa Kęty drops almost 13% in a day 📉🇵🇱\n\nOn Wednesday, the WIG20 fell 1.27% to 3,920.38. The mid-cap mWIG40 lost even more: −2.14%. 15 of the 20 WIG20 stocks closed lower.\n\nThe biggest loser was aluminium group Kęty: −12.82% to PLN 1,081, on the day it released preliminary Q4 results. Modivo fell 7.22%, and banks were also down, including Alior (−3.29%) and Pekao (−3.07%).\n\nOrlen was among the few gainers: +1.54%.\n\nSwipe 👉\n\nSources: ISBnews via Inwestycje.pl, XYZ.pl, Gielda360\nInformation, not financial advice.\n\n#gpw #wig20 #poland #stocks #investing",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WARSAW EXCHANGE",
+      "title": "WIG20 falls. Kęty drops almost 13%",
+      "big": "−12.82%",
+      "big_label": "Grupa Kęty on Wednesday, Dec 16",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "How Wednesday ended",
+      "items": [
+       "WIG20: <b>3,920.38</b> (−1.27%)",
+       "WIG: 150,593.49 (−1.42%)",
+       "mWIG40: 10,586.80 (−2.14%)",
+       "sWIG80: 29,591.94 (−0.47%)"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Standout moves",
+      "items": [
+       "Kęty: <b>−12.82%</b> on results day",
+       "Modivo: −7.22%",
+       "Alior: −3.29%, Pekao: −3.07%",
+       "Orlen: +1.54%"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "<b>15 of 20</b> WIG20 stocks fell. Mid-caps took the biggest hit: mWIG40 −2.14%."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_numbers",
+   "slug": "btc-skrajny-strach",
+   "time": "15:30",
+   "pl": {
+    "tag": "KRYPTO",
+    "date": "17.12.2026",
+    "kicker": "BITCOIN W LICZBACH",
+    "value": "≈44&nbsp;tys.&nbsp;$",
+    "value_label": "czwartek 17.12, ok. 1:30 czasu polskiego",
+    "rows": [
+     [
+      "minimum z ostatniej doby",
+      "ok. 42&nbsp;500 $",
+      "dn"
+     ],
+     [
+      "Ethereum",
+      "ok. 1&nbsp;360 $",
+      "dn"
+     ],
+     [
+      "indeks strachu i chciwości",
+      "6–8 na 100",
+      "dn"
+     ],
+     [
+      "indeks dolara (DXY)",
+      "najwyżej w 2026",
+      ""
+     ]
+    ],
+    "src": "Źródła: KuCoin, Bloomingbit (Binance), TokenPost, Eurasia Business News",
+    "caption": "Bitcoin wciąż ok. 44 000 $, a nastroje na rynku krypto to skrajny strach 🪙😨\n\nW czwartek ok. 1:30 czasu polskiego bitcoin kosztował ok. 44 000 $. W ciągu ostatniej doby na chwilę zszedł do ok. 42 500 $. Ethereum: ok. 1 360 $.\n\nIndeks strachu i chciwości (Fear & Greed) od kilku dni pokazuje jednocyfrowe wartości: 6–8 na 100. To poziom „skrajnego strachu”.\n\nW tle mocny dolar: jego indeks był najwyżej w tym roku. Akcje spółek od chipów w środę mocno odbiły, krypto nie.\n\nJak myślisz, co dalej z krypto? 👇\n\nŹródła: KuCoin, Bloomingbit (Binance), TokenPost, Eurasia Business News\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #krypto #btc #kryptowaluty #rynki"
+   },
+   "en": {
+    "tag": "CRYPTO",
+    "date": "Dec 17, 2026",
+    "kicker": "BITCOIN BY THE NUMBERS",
+    "value": "≈$44K",
+    "value_label": "Thursday, Dec 17, about 1:30 a.m. CET",
+    "rows": [
+     [
+      "24-hour low",
+      "about $42,500",
+      "dn"
+     ],
+     [
+      "Ether",
+      "about $1,360",
+      "dn"
+     ],
+     [
+      "Fear & Greed Index",
+      "6–8 out of 100",
+      "dn"
+     ],
+     [
+      "dollar index (DXY)",
+      "2026 high",
+      ""
+     ]
+    ],
+    "src": "Sources: KuCoin, Bloomingbit (Binance), TokenPost, Eurasia Business News",
+    "caption": "Bitcoin holds around $44,000 as crypto sentiment sits in extreme fear 🪙😨\n\nOn Thursday at about 1:30 a.m. CET, bitcoin traded at about $44,000. Over the previous 24 hours it briefly dipped to about $42,500. Ether: about $1,360.\n\nThe Fear & Greed Index has been in single digits for days: 6–8 out of 100. That's \"extreme fear\".\n\nThe backdrop: a strong dollar, with the dollar index at its highest this year. Chip stocks bounced hard on Wednesday; crypto didn't.\n\nWhere do you think crypto goes from here? 👇\n\nSources: KuCoin, Bloomingbit (Binance), TokenPost, Eurasia Business News\nInformation, not financial advice.\n\n#bitcoin #crypto #btc #cryptocurrency #markets"
+   }
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "apple-micron-umowa",
+   "time": "19:30",
+   "pl": {
+    "tag": "BIZNES",
+    "date": "17.12.2026",
+    "src": "Źródła: MacRumors, SiliconANGLE, Eurasia Business News",
+    "caption": "Apple podpisało z Micronem umowę za 8,5 mld $ na pamięć produkowaną w USA 🍎🇺🇸\n\nChodzi o pamięć LPDDR5X do przyszłych modemów Apple. Ma powstawać w fabryce Microna w Manassas w Wirginii. Produkcja ma ruszyć w 2028 r., a projekt ma wspierać ponad 3 100 miejsc pracy.\n\nMicron dokłada do tej fabryki ok. 1 mld $. Według firm takiej pamięci nie produkowano dotąd w USA.\n\nRynek przyjął to dobrze: w środę akcje Microna zyskały ok. 8%.\n\nPrzesuń 👉\n\nŹródła: MacRumors, SiliconANGLE, Eurasia Business News, Benzinga\nInformacja, nie porada inwestycyjna.\n\n#apple #micron #chipy #technologia #biznes",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "APPLE I MICRON",
+      "title": "Apple zamawia pamięć „made in USA”",
+      "big": "8,5&nbsp;mld&nbsp;$",
+      "big_label": "wartość umowy Apple z Micronem",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Co wiemy",
+      "items": [
+       "Pamięć <b>LPDDR5X</b> do przyszłych modemów Apple",
+       "Fabryka Microna w Manassas (Wirginia)",
+       "Start produkcji: <b>2028 r.</b>",
+       "Ponad 3&nbsp;100 miejsc pracy"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Reakcja",
+      "items": [
+       "Micron w środę: <b>ok. +8%</b>",
+       "Micron dokłada ok. 1&nbsp;mld $ do fabryki"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Według firm takiej pamięci <b>nigdy wcześniej</b> nie robiono w USA. Apple przenosi coraz więcej dostaw chipów do Ameryki."
+     }
+    ]
+   },
+   "en": {
+    "tag": "BUSINESS",
+    "date": "Dec 17, 2026",
+    "src": "Sources: MacRumors, SiliconANGLE, Eurasia Business News",
+    "caption": "Apple signs an $8.5B deal with Micron for US-made memory chips 🍎🇺🇸\n\nThe deal covers LPDDR5X memory for Apple's future modems. It will be made at Micron's plant in Manassas, Virginia. Production is set to start in 2028, and the project is expected to support more than 3,100 jobs.\n\nMicron is adding about $1B to the plant. According to the companies, this kind of memory has never been made in the US before.\n\nInvestors liked it: Micron shares rose about 8% on Wednesday.\n\nSwipe 👉\n\nSources: MacRumors, SiliconANGLE, Eurasia Business News, Benzinga\nInformation, not financial advice.\n\n#apple #micron #chips #tech #business",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "APPLE & MICRON",
+      "title": "Apple orders “made in USA” memory",
+      "big": "$8.5B",
+      "big_label": "value of Apple's deal with Micron",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "What we know",
+      "items": [
+       "<b>LPDDR5X</b> memory for Apple's future modems",
+       "Micron's plant in Manassas, Virginia",
+       "Production starts: <b>2028</b>",
+       "More than 3,100 jobs"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Reaction",
+      "items": [
+       "Micron on Wednesday: <b>about +8%</b>",
+       "Micron adds about $1B to the plant"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "According to the companies, this memory has <b>never</b> been made in the US. Apple keeps moving more chip supply to America."
+     }
+    ]
+   }
+  },
+  {
+   "type": "ukryta_yt",
+   "slug": "zapominanie-nauka-skrot",
+   "time": "19:00",
+   "src": "Roediger, Karpicke, Psychological Science (2006)",
+   "caption": "Dlaczego zapominasz to, czego się uczyłeś? 📓\n\nTo nie słaba pamięć. Czytanie notatek jest jak zaglądanie do studni: widzisz wodę, więc wydaje ci się, że ją masz. A na egzaminie trzeba ją wyciągnąć. Tego przy czytaniu w ogóle nie ćwiczysz.\n\nW 2006 r. Henry Roediger i Jeffrey Karpicke sprawdzili to na studentach. Jedni czytali tekst jeszcze raz, inni zamykali go i zapisywali, co pamiętają. Po 5 minutach lepiej wypadło czytanie (81% do 75%). W drugim eksperymencie, tydzień później, ci, którzy czytali tekst ok. 14 razy, pamiętali 40%. A ci, którzy czytali ok. 3 razy i 3 razy próbowali sobie przypomnieć: 61%.\n\nKażde samodzielne wyciągnięcie wiedzy z pamięci wzmacnia ją na później. Psychologowie nazywają to efektem testowania.\n\nTo skrót najnowszego odcinka. W całym odcinku jest jeszcze krzywa zapominania i 3 sposoby, żeby wiedza została w głowie na dłużej.\n\nŹródła: Roediger, Karpicke, „Test-enhanced learning: Taking memory tests improves long-term retention”, Psychological Science (2006); Washington University in St. Louis, The Source (2006)\n\nObserwuj @ukryta.lekcja i zajrzyj na kanał „Ukryta Lekcja” na YouTube.\n\n#ukrytalekcja #psychologia #nauka #pamiec #efekttestowania",
+   "slides": [
+    {
+     "title": "dlaczego <em>zapominasz</em>, czego się uczyłeś",
+     "lines": [
+      "czytasz notatki trzy razy.",
+      "wszystko jasne.",
+      "a rano na egzaminie…",
+      "pustka."
+     ],
+     "pose": "think"
+    },
+    {
+     "title": "to nie <em>słaba pamięć.</em>",
+     "lines": [
+      "to metoda, która daje",
+      "poczucie, że umiesz.",
+      "a nie samą wiedzę."
+     ],
+     "pose": "point"
+    },
+    {
+     "kicker": "jak studnia",
+     "title": "zaglądasz czy wyciągasz?",
+     "lines": [
+      "czytasz notatki?",
+      "to zaglądasz do studni.",
+      "widzisz wodę. myślisz: mam to.",
+      "a trzeba ją <em>wyciągnąć.</em>"
+     ],
+     "pose": "hips"
+    },
+    {
+     "kicker": "eksperyment, 2006",
+     "title": "czytać czy przypominać?",
+     "box": {
+      "n": "2006",
+      "l": "Roediger i Karpicke"
+     },
+     "lines": [
+      "jedni czytali jeszcze raz.",
+      "drudzy zamykali tekst",
+      "i zapisywali, co pamiętają."
+     ],
+     "pose": "point"
+    },
+    {
+     "title": "test po 5 minutach",
+     "bars": {
+      "a": [
+       "czytanie",
+       "81%",
+       81
+      ],
+      "b": [
+       "przypominanie",
+       "75%",
+       75
+      ]
+     },
+     "lines": [
+      "wygrywa czytanie.",
+      "na razie."
+     ],
+     "pose": "shrug"
+    },
+    {
+     "kicker": "drugi eksperyment",
+     "title": "a po tygodniu?",
+     "bars": {
+      "a": [
+       "czytali ~14×",
+       "40%",
+       40
+      ],
+      "b": [
+       "~3× + 3 próby",
+       "61%",
+       61
+      ]
+     },
+     "lines": [
+      "mniej czytania,",
+      "<em>więcej pamięci.</em>"
+     ],
+     "pose": "wow"
+    },
+    {
+     "title": "<em>ukryta lekcja:</em>",
+     "lines": [
+      "zamknij notatki",
+      "i wypisz, co pamiętasz.",
+      "napijesz się tylko tego,",
+      "co sam wyciągniesz."
+     ],
+     "pose": "wave"
+    },
+    {
+     "title": "wyślij to komuś,",
+     "lines": [
+      "kto trzeci raz czyta",
+      "<em>te same notatki.</em>",
+      "cały odcinek na youtube:",
+      "kanał „ukryta lekcja”."
+     ],
+     "pose": "wave"
+    }
+   ]
+  }
+ ]
+}
