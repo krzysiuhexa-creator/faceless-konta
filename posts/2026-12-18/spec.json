@@ -1,0 +1,485 @@
+{
+ "date": "2026-12-18",
+ "posts": [
+  {
+   "type": "mm_carousel",
+   "slug": "wall-street-nvidia-rajd",
+   "time": "08:30",
+   "pl": {
+    "tag": "GIEŁDA",
+    "date": "18.12.2026",
+    "src": "Źródła: AP, Motley Fool, TipRanks",
+    "caption": "Wall Street z jednym z najlepszych dni w roku. S&P 500 +3,2%, Nvidia prawie +12% 📈🇺🇸\n\nW czwartek S&P 500 wzrósł o 3,2% do 7 196,60 pkt, Nasdaq o 4,1% do 24 420,18 pkt, a Dow Jones o 2,2% do 48 973,79 pkt.\n\nNajmocniej ciągnęła Nvidia. Bloomberg podał, że Anthropic rozmawia o pożyczeniu ok. 17 mld $ na zakup jej chipów. To na razie doniesienia, umowa nie jest domknięta.\n\nJeszcze w poniedziałek i wtorek rynek mocno spadał, więc to w dużej części odrabianie strat.\n\nPrzesuń 👉\n\nŹródła: AP/Yahoo Finance, Motley Fool, TipRanks (za Bloombergiem), Around Prague\nInformacja, nie porada inwestycyjna.\n\n#gielda #wallstreet #nvidia #nasdaq #rynki",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WALL STREET",
+      "title": "Wielki dzień na giełdzie. Nvidia ciągnie indeksy",
+      "big": "+3,2%",
+      "big_label": "S&P 500 w czwartek 17.12",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Jak skończył się czwartek",
+      "items": [
+       "S&P 500: <b>7&nbsp;196,60 pkt</b> (+3,2%)",
+       "Nasdaq: 24&nbsp;420,18 pkt (+4,1%)",
+       "Dow Jones: 48&nbsp;973,79 pkt (+2,2%)",
+       "Russell 2000: 2&nbsp;667,86 pkt (+2,3%)"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Skąd ten rajd",
+      "items": [
+       "Nvidia: <b>ok. +11,8%</b> w jeden dzień",
+       "Bloomberg: Anthropic rozmawia o ok. 17&nbsp;mld&nbsp;$ długu na jej chipy",
+       "Umowa nie jest jeszcze domknięta"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Bilans od początku roku",
+      "items": [
+       "S&P 500: <b>+5,1%</b>",
+       "Nasdaq: +5,1%",
+       "Dow Jones: +1,9%"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Jeden dzień zmienił bilans tygodnia: S&P 500 jest już <b>1,9% na plusie</b>, choć zaczął go od dwóch spadków."
+     }
+    ]
+   },
+   "en": {
+    "tag": "MARKETS",
+    "date": "Dec 18, 2026",
+    "src": "Sources: AP, Motley Fool, TipRanks",
+    "caption": "Wall Street has one of its best days of the year. S&P 500 +3.2%, Nvidia up almost 12% 📈🇺🇸\n\nOn Thursday, the S&P 500 rose 3.2% to 7,196.60, the Nasdaq 4.1% to 24,420.18 and the Dow 2.2% to 48,973.79.\n\nNvidia did most of the lifting. Bloomberg reported that Anthropic is in talks to borrow about $17B to buy its chips. These are only reports for now; the deal isn't final.\n\nStocks fell hard on Monday and Tuesday, so much of this is a recovery.\n\nSwipe 👉\n\nSources: AP/Yahoo Finance, Motley Fool, TipRanks (citing Bloomberg), Around Prague\nInformation, not financial advice.\n\n#stocks #wallstreet #nvidia #nasdaq #markets",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WALL STREET",
+      "title": "A huge day for stocks, led by Nvidia",
+      "big": "+3.2%",
+      "big_label": "S&P 500 on Thursday, Dec 17",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "How Thursday ended",
+      "items": [
+       "S&P 500: <b>7,196.60</b> (+3.2%)",
+       "Nasdaq: 24,420.18 (+4.1%)",
+       "Dow Jones: 48,973.79 (+2.2%)",
+       "Russell 2000: 2,667.86 (+2.3%)"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "What drove the rally",
+      "items": [
+       "Nvidia: <b>about +11.8%</b> in one day",
+       "Bloomberg: Anthropic in talks for about $17B in debt to buy its chips",
+       "The deal isn't final yet"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "So far this year",
+      "items": [
+       "S&P 500: <b>+5.1%</b>",
+       "Nasdaq: +5.1%",
+       "Dow Jones: +1.9%"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "One day flipped the week: the S&P 500 is now <b>up 1.9%</b>, even though it started with two losing days."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "stopy-ebc-japonia",
+   "time": "12:00",
+   "pl": {
+    "tag": "GOSPODARKA",
+    "date": "18.12.2026",
+    "src": "Źródła: Yahoo Finance, TVN24, Reuters, Euronews",
+    "caption": "Trzy banki centralne, dwie podwyżki i jedna niespodzianka 🏦\n\nEBC w czwartek podniósł stopę depozytową do 2,75%. To trzecia podwyżka w tym roku. Według nowych prognoz inflacja w strefie euro wyniesie średnio 3,1% w 2026 i w 2027 r.\n\nBank Japonii w piątek podniósł stopę do 1,5%, najwyżej od 1995 r.\n\nBank Anglii zaskoczył: zostawił 4%, choć rynek spodziewał się podwyżki. Głosy: 5 do 4.\n\nDla porównania: stopa referencyjna NBP to 3,75%.\n\nPrzesuń 👉\n\nŹródła: Yahoo Finance, TVN24, Forsal, Reuters, Euronews, Financial News, NBP\nInformacja, nie porada inwestycyjna.\n\n#stopyprocentowe #ebc #inflacja #gospodarka #rynki",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "BANKI CENTRALNE",
+      "title": "EBC i Japonia podnoszą stopy. Anglia zaskakuje",
+      "big": "2,75%",
+      "big_label": "stopa depozytowa EBC po decyzji z 17.12",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Trzy decyzje",
+      "items": [
+       "EBC: 2,50% → <b>2,75%</b>",
+       "Bank Japonii: 1,25% → <b>1,50%</b>",
+       "Bank Anglii: <b>bez zmian, 4%</b>"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Co warto wiedzieć",
+      "items": [
+       "EBC: trzecia podwyżka w tym roku",
+       "Japonia: stopa najwyżej <b>od 1995 r.</b>",
+       "Anglia: głosy 5 do 4, rynek czekał na podwyżkę"
+      ]
+     },
+     {
+      "kind": "bars",
+      "title": "Prognoza inflacji na 2027 r.",
+      "a_label": "we wrześniu",
+      "a_value": "2,5%",
+      "a": 2.5,
+      "b_label": "teraz",
+      "b_value": "3,1%",
+      "b": 3.1,
+      "note": "Strefa euro, średnio w roku, według EBC. Cel to 2%."
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Wyższe stopy EBC to <b>droższe kredyty w euro</b>. Dla porównania: stopa referencyjna NBP to 3,75%."
+     }
+    ]
+   },
+   "en": {
+    "tag": "ECONOMY",
+    "date": "Dec 18, 2026",
+    "src": "Sources: Yahoo Finance, TVN24, Reuters, Euronews",
+    "caption": "Three central banks, two hikes and one surprise 🏦\n\nThe ECB raised its deposit rate to 2.75% on Thursday, its third hike this year. Its new forecasts see euro zone inflation averaging 3.1% in both 2026 and 2027.\n\nThe Bank of Japan raised its rate to 1.5% on Friday, the highest since 1995.\n\nThe Bank of England surprised markets by holding at 4%, when a hike was expected. The vote was 5–4.\n\nFor comparison, the Fed's range is 4.00–4.25% after its Dec 9 hike.\n\nSwipe 👉\n\nSources: Yahoo Finance, TVN24, Forsal, Reuters, Euronews, Financial News\nInformation, not financial advice.\n\n#interestrates #ecb #inflation #economy #markets",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "CENTRAL BANKS",
+      "title": "ECB and Japan hike rates. England surprises",
+      "big": "2.75%",
+      "big_label": "ECB deposit rate after the Dec 17 decision",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Three decisions",
+      "items": [
+       "ECB: 2.50% → <b>2.75%</b>",
+       "Bank of Japan: 1.25% → <b>1.50%</b>",
+       "Bank of England: <b>on hold at 4%</b>"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Good to know",
+      "items": [
+       "ECB: third hike this year",
+       "Japan: highest rate <b>since 1995</b>",
+       "England: a 5–4 vote, markets expected a hike"
+      ]
+     },
+     {
+      "kind": "bars",
+      "title": "Inflation forecast for 2027",
+      "a_label": "in September",
+      "a_value": "2.5%",
+      "a": 2.5,
+      "b_label": "now",
+      "b_value": "3.1%",
+      "b": 3.1,
+      "note": "Euro zone, yearly average, ECB forecast. The target is 2%."
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "Higher ECB rates mean <b>costlier loans in euros</b>. For comparison, the Fed's range is 4.00–4.25%."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_numbers",
+   "slug": "btc-45k",
+   "time": "15:30",
+   "pl": {
+    "tag": "KRYPTO",
+    "date": "18.12.2026",
+    "kicker": "BITCOIN W LICZBACH",
+    "value": "≈45&nbsp;tys.&nbsp;$",
+    "value_label": "piątek 18.12, ok. 3:00 czasu polskiego",
+    "rows": [
+     [
+      "dołek ze środy",
+      "ok. 42&nbsp;500 $",
+      ""
+     ],
+     [
+      "Ethereum",
+      "ok. 1&nbsp;440 $",
+      ""
+     ],
+     [
+      "ETF na bitcoina w USA (16.12)",
+      "−281,6 mln $",
+      "dn"
+     ],
+     [
+      "indeks strachu i chciwości (17.12)",
+      "8 na 100",
+      "dn"
+     ]
+    ],
+    "src": "Źródła: CoinMarketCap (IT Times), Eurasia Business News, TokenPost",
+    "caption": "Bitcoin odbił do ok. 45 000 $. Na rynku i tak skrajny strach 🪙\n\nW piątek ok. 3:00 czasu polskiego bitcoin kosztował ok. 45 000 $. W środę spadał do ok. 42 500 $. Ethereum: ok. 1 440 $.\n\nPomogło mocne odbicie spółek od chipów i AI. Ale z amerykańskich funduszy ETF na bitcoina w środę odpłynęło netto 281,6 mln $. To był piąty dzień odpływów z rzędu.\n\nIndeks strachu i chciwości w czwartek: 8 na 100, czyli „skrajny strach”.\n\nJak myślisz, odbicie na dłużej czy na chwilę? 👇\n\nŹródła: CoinMarketCap (IT Times), CoinMarketCap Academy, Eurasia Business News, TokenPost, Motley Fool\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #krypto #btc #ethereum #rynki"
+   },
+   "en": {
+    "tag": "CRYPTO",
+    "date": "Dec 18, 2026",
+    "kicker": "BITCOIN BY THE NUMBERS",
+    "value": "≈$45K",
+    "value_label": "Friday, Dec 18, about 3 a.m. CET",
+    "rows": [
+     [
+      "Wednesday's low",
+      "about $42,500",
+      ""
+     ],
+     [
+      "Ether",
+      "about $1,440",
+      ""
+     ],
+     [
+      "US bitcoin ETFs (Dec 16)",
+      "−$281.6M",
+      "dn"
+     ],
+     [
+      "Fear & Greed Index (Dec 17)",
+      "8 out of 100",
+      "dn"
+     ]
+    ],
+    "src": "Sources: CoinMarketCap (IT Times), Eurasia Business News, TokenPost",
+    "caption": "Bitcoin bounces to about $45,000, but the market is still in extreme fear 🪙\n\nOn Friday at about 3 a.m. CET, bitcoin traded at about $45,000. On Wednesday it dipped to about $42,500. Ether: about $1,440.\n\nA strong rebound in chip and AI stocks helped. But US spot bitcoin ETFs saw $281.6M in net outflows on Wednesday, the fifth day of outflows in a row.\n\nThe Fear & Greed Index on Thursday: 8 out of 100, or \"extreme fear\".\n\nA lasting rebound or just a pause? 👇\n\nSources: CoinMarketCap (IT Times), CoinMarketCap Academy, Eurasia Business News, TokenPost, Motley Fool\nInformation, not financial advice.\n\n#bitcoin #crypto #btc #ethereum #markets"
+   }
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "micron-rekord",
+   "time": "19:30",
+   "pl": {
+    "tag": "BIZNES",
+    "date": "18.12.2026",
+    "src": "Źródła: Micron (SEC), Quartz, Investing",
+    "caption": "Micron: rekordowe 63,6 mld $ przychodu w kwartał. A akcje po sesji w dół 🤯\n\nRok wcześniej było 13,6 mld $, czyli przychody wzrosły ponad 4,5 raza. Zysk netto: 47,2 mld $. Napędza to popyt na pamięć do AI i centrów danych.\n\nNa kolejny kwartał firma prognozuje ok. 68 mld $ przychodu i dokłada 36 mld $ do skupu akcji.\n\nW czwartek, przed wynikami, akcje zyskały 7,2%. Po sesji spadały w pewnym momencie o ok. 8%. Wcześniej mocno urosły, a prognoza była tylko trochę wyższa od oczekiwań analityków.\n\nPrzesuń 👉\n\nŹródła: Micron (SEC), Quartz, Investing.com, Yahoo Finance\nInformacja, nie porada inwestycyjna.\n\n#micron #chipy #ai #gielda #biznes",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "MICRON",
+      "title": "Rekordowy kwartał Microna. A akcje po sesji w dół",
+      "big": "63,6&nbsp;mld",
+      "big_label": "dolarów przychodu w kwartale do 3.12.2026",
+      "down": false
+     },
+     {
+      "kind": "bars",
+      "title": "Przychody w kwartale",
+      "a_label": "rok temu",
+      "a_value": "13,6 mld $",
+      "a": 13.64,
+      "b_label": "teraz",
+      "b_value": "63,6 mld $",
+      "b": 63.61,
+      "note": "To ponad 4,5 raza więcej niż rok wcześniej."
+     },
+     {
+      "kind": "bullets",
+      "title": "Wyniki w skrócie",
+      "items": [
+       "Zysk netto: <b>47,2&nbsp;mld&nbsp;$</b>",
+       "Marża brutto: 86,7%",
+       "Skup akcji większy o 36&nbsp;mld&nbsp;$",
+       "Prognoza na kolejny kwartał: ok. 68&nbsp;mld&nbsp;$"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Co zrobiły akcje",
+      "items": [
+       "W czwartek, przed wynikami: <b>+7,2%</b>",
+       "Po sesji: spadki nawet o ok. 8%",
+       "Prognoza tylko trochę powyżej oczekiwań"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Micron robi pamięć do AI. Rekord pokazuje, jak duży jest popyt, a spadek akcji, jak <b>wysokie były oczekiwania</b>."
+     }
+    ]
+   },
+   "en": {
+    "tag": "BUSINESS",
+    "date": "Dec 18, 2026",
+    "src": "Sources: Micron (SEC), Quartz, Investing",
+    "caption": "Micron posts a record $63.6B quarter. Then its stock drops after hours 🤯\n\nA year earlier it was $13.6B, so revenue grew more than 4.5 times. Net income: $47.2B. The driver is demand for memory used in AI and data centers.\n\nFor next quarter, the company guides for about $68B in revenue. It is also adding $36B to its buyback.\n\nOn Thursday, before the report, the stock gained 7.2%. After hours it fell as much as about 8% at one point. It had already rallied hard, and guidance was only slightly above analyst expectations.\n\nSwipe 👉\n\nSources: Micron (SEC), Quartz, Investing.com, Yahoo Finance\nInformation, not financial advice.\n\n#micron #chips #ai #stocks #business",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "MICRON",
+      "title": "A record quarter for Micron, then the stock drops",
+      "big": "$63.6B",
+      "big_label": "revenue in the quarter ended Dec 3, 2026",
+      "down": false
+     },
+     {
+      "kind": "bars",
+      "title": "Quarterly revenue",
+      "a_label": "a year ago",
+      "a_value": "$13.6B",
+      "a": 13.64,
+      "b_label": "now",
+      "b_value": "$63.6B",
+      "b": 63.61,
+      "note": "That's more than 4.5 times as much as a year earlier."
+     },
+     {
+      "kind": "bullets",
+      "title": "The results in short",
+      "items": [
+       "Net income: <b>$47.2B</b>",
+       "Gross margin: 86.7%",
+       "Buyback raised by $36B",
+       "Next-quarter guidance: about $68B"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "What the stock did",
+      "items": [
+       "Thursday, before the report: <b>+7.2%</b>",
+       "After hours: down as much as about 8%",
+       "Guidance only slightly above expectations"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "Micron makes memory for AI. The record shows how strong demand is; the drop shows how <b>high expectations were</b>."
+     }
+    ]
+   }
+  },
+  {
+   "type": "bangla_yt",
+   "slug": "klocek-tio-de-nadal",
+   "time": "18:00",
+   "src": "Smithsonian Magazine, Mental Floss, barcelona.cat, Atlas Obscura",
+   "caption": "W Katalonii prezenty robi… drewniany klocek. I to dosłownie „robi” 🪵💩\n\nTió de Nadal to świąteczny kawałek drewna z namalowaną buzią, nóżkami i czerwoną czapką. Od 8 grudnia dzieci go „karmią” i przykrywają kocykiem, żeby nie zmarzł. A w święta biorą kije, stukają w niego i śpiewają, żeby „zrobił” prezenty. Pod kocykiem znajdują słodycze, np. turrón, czyli hiszpański nugat.\n\nW piosence proszą nawet, żeby nie robił śledzi, bo są za słone 🐟 A duże prezenty i tak przynoszą Trzej Królowie.\n\nBonus: w katalońskich szopkach gdzieś z boku często kuca caganer, figurka faceta, który załatwia swoją potrzebę. Podobno przynosi szczęście.\n\nWyślij to komuś, kto narzeka, że u niego w domu święta są dziwne 👇\n\nŹródła: Smithsonian Magazine, Mental Floss, barcelona.cat, Atlas Obscura, Culture Trip\n\nObserwuj @niewiemalebangla i zajrzyj na kanał „Nie wiem, ale bangla” na YouTube.\n\n#ciekawostki #swieta #katalonia #dziwnehistorie #niewiemalebangla",
+   "slides": [
+    {
+     "head": "Klocek, który robi prezenty",
+     "sub": "święta po katalońsku",
+     "chip": "dziwne historie",
+     "cards": [
+      [
+       "🪵",
+       "kawałek drewna"
+      ],
+      [
+       "🥁",
+       "stukanie"
+      ],
+      [
+       "🎁",
+       "prezenty"
+      ]
+     ],
+     "stamp": "serio"
+    },
+    {
+     "head": "Jak to działa?",
+     "chip": "Tió de Nadal",
+     "list": [
+      [
+       "🙂",
+       "Klocek ma <b>buzię</b>, nóżki i czerwoną czapkę"
+      ],
+      [
+       "🥜",
+       "Od <b>8 grudnia</b> dzieci go „karmią”"
+      ],
+      [
+       "🛏️",
+       "Przykrywają <b>kocykiem</b>, żeby nie zmarzł"
+      ],
+      [
+       "🥁",
+       "W święta stukają w niego <b>kijami</b>"
+      ]
+     ]
+    },
+    {
+     "head": "I wtedy klocek…",
+     "chip": "finał",
+     "paper_kicker": "tak, dobrze czytasz",
+     "paper": "…„robi” prezenty. Pod kocykiem są <b>słodycze</b>, np. turrón, czyli nugat."
+    },
+    {
+     "head": "Jest też piosenka",
+     "chip": "zamówienie",
+     "list": [
+      [
+       "🍬",
+       "Dzieci proszą klocek o <b>turrón</b>"
+      ],
+      [
+       "🐟",
+       "I żeby nie robił <b>śledzi</b>, bo są za słone"
+      ],
+      [
+       "👑",
+       "Duże prezenty przynoszą <b>Trzej Królowie</b>"
+      ]
+     ]
+    },
+    {
+     "head": "To nie koniec",
+     "chip": "bonus z szopki",
+     "list": [
+      [
+       "🤫",
+       "W szopce z boku kuca <b>caganer</b>"
+      ],
+      [
+       "🚽",
+       "Figurka, która <b>załatwia potrzebę</b>"
+      ],
+      [
+       "🍀",
+       "Podobno <b>przynosi szczęście</b>"
+      ]
+     ]
+    },
+    {
+     "head": "Wyślij to komuś",
+     "cta": "kto mówi, że <b>u niego</b> święta są dziwne",
+     "cta_small": "klocek też tak uważa (chyba)"
+    }
+   ]
+  }
+ ]
+}
