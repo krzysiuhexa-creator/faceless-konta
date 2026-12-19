@@ -1,0 +1,475 @@
+{
+ "date": "2026-12-19",
+ "posts": [
+  {
+   "type": "mm_carousel",
+   "slug": "wall-street-tydzien-odbicie",
+   "time": "08:30",
+   "pl": {
+    "tag": "GIEŁDA",
+    "date": "19.12.2026",
+    "src": "Źródła: Reuters, Yahoo Finance, Investrade",
+    "caption": "Nasdaq +5,5% w tydzień, choć zaczęło się od spadków 📈🇺🇸\n\nW piątek Wall Street rosła trzeci dzień z rzędu. S&P 500 zyskał 1,46% (7 301,33 pkt), Nasdaq 1,92% (24 888,18 pkt), a Dow Jones 1,23% (49 574,63 pkt).\n\nW trzy sesje S&P 500 odrobił 5,9%, a Nasdaq 7,7%. Pod prąd szły Micron (−6,2%) i Nike (−6,7%).\n\nW przyszłym tygodniu giełda w USA działa krócej: w czwartek 24.12 sesja jest skrócona, a w piątek 25.12 jest wolne.\n\nPrzesuń 👉\n\nŹródła: Reuters (WHBL), Yahoo Finance, Investrade, Coinpaper\nInformacja, nie porada inwestycyjna.\n\n#gielda #wallstreet #sp500 #nasdaq #rynki",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WALL STREET",
+      "title": "Tydzień zaczął się spadkami. Skończył się rajdem",
+      "big": "+5,5%",
+      "big_label": "Nasdaq w tydzień, 14–18.12.2026",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Jak skończył się piątek",
+      "items": [
+       "S&P 500: <b>7&nbsp;301,33 pkt</b> (+1,46%)",
+       "Nasdaq: 24&nbsp;888,18 pkt (+1,92%)",
+       "Dow Jones: 49&nbsp;574,63 pkt (+1,23%)"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Cały tydzień",
+      "items": [
+       "Nasdaq: <b>+5,5%</b>",
+       "S&P 500: +3,3%",
+       "Dow Jones: +1,2%"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Kto szedł pod prąd",
+      "items": [
+       "Nike: <b>−6,7%</b> po słabych wynikach",
+       "Micron: −6,2% mimo rekordowego kwartału"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "W trzy sesje S&P 500 odrobił <b>5,9%</b>. Indeks strachu VIX spadł w piątek o ok. 15%, do 17,39 pkt."
+     }
+    ]
+   },
+   "en": {
+    "tag": "MARKETS",
+    "date": "Dec 19, 2026",
+    "src": "Sources: Reuters, Yahoo Finance, Investrade",
+    "caption": "Nasdaq gains 5.5% in a week that started with losses 📈🇺🇸\n\nWall Street rose for a third straight day on Friday. The S&P 500 added 1.46% (7,301.33), the Nasdaq 1.92% (24,888.18) and the Dow 1.23% (49,574.63).\n\nOver three sessions, the S&P 500 gained 5.9% and the Nasdaq 7.7%. Going the other way: Micron (−6.2%) and Nike (−6.7%).\n\nNext week is shorter for US stocks: an early close on Thursday, Dec 24, and no trading on Friday, Dec 25.\n\nSwipe 👉\n\nSources: Reuters (WHBL), Yahoo Finance, Investrade, Coinpaper\nInformation, not financial advice.\n\n#stocks #wallstreet #sp500 #nasdaq #markets",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WALL STREET",
+      "title": "The week began with losses. It ended with a rally",
+      "big": "+5.5%",
+      "big_label": "Nasdaq for the week, Dec 14–18, 2026",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "How Friday ended",
+      "items": [
+       "S&P 500: <b>7,301.33</b> (+1.46%)",
+       "Nasdaq: 24,888.18 (+1.92%)",
+       "Dow Jones: 49,574.63 (+1.23%)"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "The full week",
+      "items": [
+       "Nasdaq: <b>+5.5%</b>",
+       "S&P 500: +3.3%",
+       "Dow Jones: +1.2%"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Who went the other way",
+      "items": [
+       "Nike: <b>−6.7%</b> after weak results",
+       "Micron: −6.2% despite a record quarter"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "The S&P 500 gained <b>5.9%</b> in three sessions. The VIX “fear gauge” fell about 15% on Friday to 17.39."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "prad-taryfy-2027",
+   "time": "12:00",
+   "pl": {
+    "tag": "GOSPODARKA",
+    "date": "19.12.2026",
+    "src": "Źródła: URE, ESKA, Finwire",
+    "caption": "Ceny prądu na 2027 r. są już znane. Rachunki spadną, ale symbolicznie 💡\n\nURE zatwierdził taryfy na 2027 r. Cena samej energii dla domów zostaje bez zmian: średnio 495,16 zł netto za MWh. Stawki za dystrybucję w taryfie G11 spadną średnio o 2,18%.\n\nEfekt: rachunek typowego gospodarstwa w G11 ma być niższy o 0,56%, czyli o 5,66 zł na każdą MWh. Przy średnim zużyciu 1,868 MWh rocznie to ok. 10 zł w całym roku (nasze wyliczenie).\n\nUwaga: taryfy sprzedażowe zatwierdzono na razie dla PGE Obrót i Tauron Sprzedaż. Klienci Enei i Energi płacą według obecnych stawek do czasu decyzji.\n\nPrzesuń 👉\n\nŹródła: Urząd Regulacji Energetyki (18.12.2026), ESKA, Finwire\nInformacja, nie porada inwestycyjna.\n\n#prad #rachunki #energia #gospodarka #finanse",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "CENY PRĄDU 2027",
+      "title": "Rachunki za prąd spadną. Ale prawie tego nie zobaczysz",
+      "big": "−0,56%",
+      "big_label": "typowy rachunek w taryfie G11",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Co zatwierdził URE",
+      "items": [
+       "Cena energii: <b>bez zmian</b>, 495,16&nbsp;zł/MWh netto",
+       "Dystrybucja w G11: średnio −2,18%",
+       "Opłata mocowa: bez zmian"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Ile to w złotówkach",
+      "items": [
+       "5,66&nbsp;zł mniej na każdą MWh",
+       "Średnie zużycie w G11: 1,868&nbsp;MWh rocznie"
+      ],
+      "stat": "ok. 10 zł",
+      "stat_label": "mniej w całym roku (nasze wyliczenie)"
+     },
+     {
+      "kind": "bullets",
+      "title": "Kogo to dotyczy",
+      "items": [
+       "G11 ma ok. <b>90%</b> domowych odbiorców",
+       "Sprzedaż: decyzje dla PGE i Taurona",
+       "Enea i Energa: wciąż czekają na decyzję"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Nowe taryfy działają <b>od 1 stycznia 2027</b>. Dla typowego domu to praktycznie te same rachunki co w 2026 r."
+     }
+    ]
+   },
+   "en": {
+    "tag": "ECONOMY",
+    "date": "Dec 19, 2026",
+    "src": "Sources: URE (energy regulator), ESKA, Finwire",
+    "caption": "Poland sets 2027 electricity prices. Bills will fall, but barely 💡\n\nPoland's energy regulator, URE, has approved the 2027 tariffs. The price of energy itself stays the same for households: 495.16 zł per MWh on average, before tax. Distribution rates in G11, the most common household tariff, fall by an average of 2.18%.\n\nThe result: a typical G11 bill should be 0.56% lower, or 5.66 zł per MWh. At average use of 1.868 MWh a year, that's about 10 zł for the whole year (our calculation).\n\nNote: sales tariffs are approved only for PGE and Tauron so far. Enea and Energa customers stay on current rates until a decision is made.\n\nSwipe 👉\n\nSources: URE (Dec 18, 2026), ESKA, Finwire\nInformation, not financial advice.\n\n#poland #electricity #energy #economy #bills",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "POWER PRICES 2027",
+      "title": "Polish power bills will fall. You'll barely notice",
+      "big": "−0.56%",
+      "big_label": "typical household bill, G11 tariff",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "What the regulator approved",
+      "items": [
+       "Energy price: <b>unchanged</b>, 495.16&nbsp;zł/MWh before tax",
+       "G11 distribution rates: −2.18% on average",
+       "Capacity fee: unchanged"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "What it means in cash",
+      "items": [
+       "5.66&nbsp;zł less per MWh",
+       "Average G11 use: 1.868&nbsp;MWh a year"
+      ],
+      "stat": "about 10 zł",
+      "stat_label": "less over a full year (our calculation)"
+     },
+     {
+      "kind": "bullets",
+      "title": "Who it covers",
+      "items": [
+       "G11 covers about <b>90%</b> of households",
+       "Sales tariffs: approved for PGE and Tauron",
+       "Enea and Energa: still waiting"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "The new tariffs start on <b>January 1, 2027</b>. For a typical home, bills stay practically the same as in 2026."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_numbers",
+   "slug": "btc-47k-odbicie",
+   "time": "15:30",
+   "pl": {
+    "tag": "KRYPTO",
+    "date": "19.12.2026",
+    "kicker": "BITCOIN W LICZBACH",
+    "value": "≈47&nbsp;tys.&nbsp;$",
+    "value_label": "sobota 19.12, ok. 3:30 czasu polskiego",
+    "rows": [
+     [
+      "w piątek ok. 14:00",
+      "ok. 44&nbsp;200 $",
+      ""
+     ],
+     [
+      "Ethereum",
+      "ok. 1&nbsp;560 $",
+      "upc"
+     ],
+     [
+      "ETF na bitcoina w USA (10–17.12)",
+      "−1,15 mld $",
+      "dn"
+     ],
+     [
+      "indeks strachu i chciwości (19.12)",
+      "12 na 100",
+      "dn"
+     ]
+    ],
+    "src": "Źródła: TokenPost, BlockchainReporter, Farside",
+    "caption": "Bitcoin w nocy odbił do ok. 47 000 $ 🪙\n\nJeszcze w piątek ok. 14:00 kosztował ok. 44 200 $. W sobotę ok. 3:30 czasu polskiego było to już ok. 47 000 $. Ethereum urosło mocniej, do ok. 1 560 $.\n\nAle to wciąż nerwowy rynek. Z amerykańskich funduszy ETF na bitcoina między 10 a 17 grudnia odpłynęło netto 1,15 mld $, przez sześć sesji z rzędu. Indeks strachu i chciwości: 12 na 100, czyli „skrajny strach”.\n\nMiesiąc temu bitcoin kosztował ok. 63 000 $.\n\nJak myślisz, odbicie na dłużej czy na weekend? 👇\n\nŹródła: TokenPost, BlockchainReporter, TechBullion (CoinGecko, Farside), The Company Chronicle\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #krypto #btc #ethereum #rynki"
+   },
+   "en": {
+    "tag": "CRYPTO",
+    "date": "Dec 19, 2026",
+    "kicker": "BITCOIN BY THE NUMBERS",
+    "value": "≈$47K",
+    "value_label": "Saturday, Dec 19, about 3:30 a.m. CET",
+    "rows": [
+     [
+      "Friday, about 2 p.m. CET",
+      "about $44,200",
+      ""
+     ],
+     [
+      "Ether",
+      "about $1,560",
+      "upc"
+     ],
+     [
+      "US bitcoin ETFs (Dec 10–17)",
+      "−$1.15B",
+      "dn"
+     ],
+     [
+      "Fear & Greed Index (Dec 19)",
+      "12 out of 100",
+      "dn"
+     ]
+    ],
+    "src": "Sources: TokenPost, BlockchainReporter, Farside",
+    "caption": "Bitcoin bounces back to about $47,000 overnight 🪙\n\nOn Friday at about 2 p.m. CET it traded at about $44,200. By 3:30 a.m. CET on Saturday it was at about $47,000. Ether rose even more, to about $1,560.\n\nThe market is still nervous, though. US spot bitcoin ETFs saw $1.15B in net outflows between Dec 10 and Dec 17, six sessions in a row. The Fear & Greed Index: 12 out of 100, or \"extreme fear\".\n\nA month ago, bitcoin was at about $63,000.\n\nA lasting rebound or just a weekend bounce? 👇\n\nSources: TokenPost, BlockchainReporter, TechBullion (CoinGecko, Farside), The Company Chronicle\nInformation, not financial advice.\n\n#bitcoin #crypto #btc #ethereum #markets"
+   }
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "nike-najnizej-od-2013",
+   "time": "19:30",
+   "pl": {
+    "tag": "BIZNES",
+    "date": "19.12.2026",
+    "src": "Źródła: Nike (SEC), Reuters, Quartz, Benzinga",
+    "caption": "Akcje Nike najniżej od 2013 roku 👟📉\n\nW piątek spadły o 6,7%. Dzień wcześniej firma pokazała wyniki: 11,0 mld $ przychodu w kwartale, o 11% mniej niż rok temu. Zysk netto: 543 mln $, o 31% mniej.\n\nNajmocniej spadła sprzedaż w regionie Chin: −29%. Słabo wypadły też Jordan (−13%) i Converse (−27%). Lepiej trzyma się sprzęt typowo do sportu: −1%.\n\nFirma ogranicza zatrudnianie i podróże służbowe. Od początku roku akcje straciły prawie połowę wartości.\n\nPrzesuń 👉\n\nŹródła: Nike (SEC), Reuters, Quartz, Benzinga, Stock Analysis\nInformacja, nie porada inwestycyjna.\n\n#nike #gielda #biznes #sneakersy #wallstreet",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "NIKE",
+      "title": "Akcje Nike najniżej od 2013 roku",
+      "big": "−6,7%",
+      "big_label": "w piątek 18.12, dzień po wynikach",
+      "down": true
+     },
+     {
+      "kind": "bars",
+      "title": "Przychody w kwartale",
+      "a_label": "rok temu",
+      "a_value": "12,4 mld $",
+      "a": 12.427,
+      "b_label": "teraz",
+      "b_value": "11,0 mld $",
+      "b": 11.023,
+      "note": "Spadek o 11%. Kwartał zakończony 30.11.2026."
+     },
+     {
+      "kind": "bullets",
+      "title": "Gdzie spadła sprzedaż",
+      "items": [
+       "Region Chin: <b>−29%</b>",
+       "Europa, Bliski Wschód, Afryka: −12%",
+       "Ameryka Północna: −8%"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Które marki",
+      "items": [
+       "Converse: <b>−27%</b>",
+       "Nike Sportswear (na co dzień): −16%",
+       "Jordan: −13%",
+       "Sprzęt do sportu: tylko −1%"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Od początku roku akcje Nike straciły <b>prawie połowę wartości</b>. Firma ogranicza zatrudnianie i podróże."
+     }
+    ],
+    "mood": "down"
+   },
+   "en": {
+    "tag": "BUSINESS",
+    "date": "Dec 19, 2026",
+    "src": "Sources: Nike (SEC), Reuters, Quartz, Benzinga",
+    "caption": "Nike stock falls to its lowest since 2013 👟📉\n\nShares dropped 6.7% on Friday. A day earlier, the company reported $11.0B in quarterly revenue, down 11% from a year ago. Net income was $543M, down 31%.\n\nGreater China was the weakest region: sales fell 29%. Jordan (−13%) and Converse (−27%) struggled too. Performance sports gear held up better: −1%.\n\nThe company is limiting hiring and business travel. The stock has lost almost half its value this year.\n\nSwipe 👉\n\nSources: Nike (SEC), Reuters, Quartz, Benzinga, Stock Analysis\nInformation, not financial advice.\n\n#nike #stocks #business #sneakers #wallstreet",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "NIKE",
+      "title": "Nike stock hits its lowest level since 2013",
+      "big": "−6.7%",
+      "big_label": "on Friday, Dec 18, a day after earnings",
+      "down": true
+     },
+     {
+      "kind": "bars",
+      "title": "Quarterly revenue",
+      "a_label": "a year ago",
+      "a_value": "$12.4B",
+      "a": 12.427,
+      "b_label": "now",
+      "b_value": "$11.0B",
+      "b": 11.023,
+      "note": "Down 11%. Quarter ended Nov 30, 2026."
+     },
+     {
+      "kind": "bullets",
+      "title": "Where sales fell",
+      "items": [
+       "Greater China: <b>−29%</b>",
+       "Europe, Middle East, Africa: −12%",
+       "North America: −8%"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Which brands",
+      "items": [
+       "Converse: <b>−27%</b>",
+       "Nike Sportswear (lifestyle): −16%",
+       "Jordan: −13%",
+       "Performance sports: only −1%"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "Nike stock has lost <b>almost half its value</b> this year. The company is limiting hiring and travel."
+     }
+    ],
+    "mood": "down"
+   }
+  },
+  {
+   "type": "ukryta_yt",
+   "slug": "drogi-prezent",
+   "time": "19:00",
+   "src": "Flynn, Adams, J. of Experimental Social Psychology (2009)",
+   "caption": "Dlaczego wydaje ci się, że prezent musi być drogi? 🎁\n\nTo nie próżność. Kiedy kupujesz, widzisz metkę i porównujesz ceny, więc cena wydaje się miarą starań. Osoba, która dostaje prezent, patrzy po prostu na prezent.\n\nFrancis Flynn i Gabrielle Adams sprawdzili to w trzech badaniach (2009). W jednym z nich 232 dorosłych opisywało prezent urodzinowy, który niedawno dali albo dostali. Dający uważali, że droższy prezent został bardziej doceniony. U obdarowanych cena nie wiązała się z większą wdzięcznością. Podobnie wyszło przy pierścionkach zaręczynowych oraz w scenariuszu, w którym prezentem była płyta CD albo iPod.\n\nTo nie znaczy, że drogi prezent jest zły. Tylko że sama cena nie robi tego, na co liczymy.\n\nZapisz to przed ostatnimi zakupami.\n\nŹródła: Flynn, Adams, „Money can't buy love: Asymmetric beliefs about gift price and feelings of appreciation”, Journal of Experimental Social Psychology (2009); Stanford Graduate School of Business; Science News\n\nObserwuj @ukryta.lekcja i zajrzyj na kanał „Ukryta Lekcja” na YouTube.\n\n#ukrytalekcja #psychologia #prezenty #swieta #relacje",
+   "slides": [
+    {
+     "title": "dlaczego prezent <em>musi być drogi?</em>",
+     "lines": [
+      "stoisz w sklepie.",
+      "tańszy jest ładny.",
+      "a i tak bierzesz droższy.",
+      "bo ci zależy."
+     ],
+     "pose": "think"
+    },
+    {
+     "title": "to nie <em>próżność.</em>",
+     "lines": [
+      "chcesz pokazać,",
+      "że ktoś jest ważny.",
+      "tylko mierzysz to ceną."
+     ],
+     "pose": "point"
+    },
+    {
+     "kicker": "dwie strony",
+     "title": "jeden prezent, dwa widoki",
+     "lines": [
+      "ty widzisz metkę",
+      "i droższy obok.",
+      "druga osoba widzi",
+      "tylko <em>prezent.</em>"
+     ],
+     "pose": "hips"
+    },
+    {
+     "kicker": "badanie, 2009",
+     "title": "prezent na urodziny",
+     "box": {
+      "n": "232",
+      "l": "dorosłe osoby"
+     },
+     "lines": [
+      "jedni opisywali prezent,",
+      "który dali.",
+      "drudzy ten, który dostali."
+     ],
+     "pose": "point"
+    },
+    {
+     "kicker": "wynik",
+     "title": "droższy = lepszy?",
+     "lines": [
+      "dający: tak, droższy",
+      "cieszy bardziej.",
+      "obdarowani: cena",
+      "<em>bez znaczenia.</em>"
+     ],
+     "pose": "wow"
+    },
+    {
+     "title": "z pierścionkiem to samo",
+     "lines": [
+      "narzeczeni: im droższy,",
+      "tym większa wdzięczność.",
+      "narzeczone:",
+      "<em>bez różnicy.</em>"
+     ],
+     "pose": "shrug"
+    },
+    {
+     "title": "<em>ukryta lekcja:</em>",
+     "lines": [
+      "nie pytaj, ile wydać.",
+      "przypomnij sobie,",
+      "o czym ta osoba mówiła.",
+      "metkę i tak odrywasz."
+     ],
+     "pose": "wave"
+    },
+    {
+     "title": "wyślij to komuś,",
+     "lines": [
+      "kto jeszcze szuka",
+      "<em>idealnego prezentu.</em>"
+     ],
+     "pose": "wave"
+    }
+   ]
+  }
+ ]
+}
