@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-20",
+ "posts": [
+  {"type": "mm_carousel", "slug": "nasdaq-100-zmiany", "time": "08:30",
+   "pl": {"tag": "GIEŁDA", "date": "20.12.2026", "src": "Źródła: Nasdaq, EBC Financial, StockTitan",
+    "caption": "Od jutra Nasdaq-100 ma nowy skład 🔄\n\nW poniedziałek 21.12, przed startem sesji w USA, do indeksu wchodzi pięć spółek: Anthropic, General Motors, Hilton, Kimberly-Clark i Medline.\n\nWypadają: CoreWeave, Alnylam, DexCom, Microchip Technology i Old Dominion Freight Line. CoreWeave był w indeksie od czerwca, czyli tylko pół roku.\n\nTo coroczny przegląd według stałych zasad, a nie ocena, czy spółka jest dobra. Ale ma skutki: za indeksem idzie ponad 200 produktów inwestycyjnych wartych razem ponad 800 mld $.\n\nPrzesuń 👉\n\nŹródła: Nasdaq (GlobeNewswire, 11.12.2026), EBC Financial, StockTitan\nInformacja, nie porada inwestycyjna.\n\n#nasdaq #gielda #etf #wallstreet #rynki",
+    "slides": [
+     {"kind": "cover", "kicker": "NASDAQ-100", "title": "Od jutra słynny indeks ma nowy skład", "big": "5 za 5", "big_label": "tyle spółek wchodzi i wypada 21.12.2026", "down": false},
+     {"kind": "bullets", "title": "Kto wchodzi", "items": ["<b>Anthropic</b>: AI, na giełdzie od 19 listopada", "<b>General Motors</b>: samochody", "<b>Hilton</b>: hotele", "<b>Kimberly-Clark</b> (higiena) i <b>Medline</b> (sprzęt medyczny)"]},
+     {"kind": "bullets", "title": "Kto wypada", "items": ["<b>CoreWeave</b>: centra danych dla AI", "<b>Microchip Technology</b>: układy scalone", "<b>Old Dominion</b>: transport ciężarowy", "<b>DexCom</b> i <b>Alnylam</b>: branża medyczna"]},
+     {"kind": "bullets", "title": "Skąd ta zmiana", "items": ["Skład indeksu jest przeglądany co roku w grudniu", "Liczy się głównie wartość spółki na giełdzie", "CoreWeave był w indeksie od czerwca 2026"]},
+     {"kind": "why", "title": "Dlaczego to ważne", "text": "Za indeksem idą produkty warte <b>ponad 800&nbsp;mld&nbsp;$</b>. Fundusze, które go kopiują, muszą dopasować swoje portfele."}
+    ]},
+   "en": {"tag": "MARKETS", "date": "Dec 20, 2026", "src": "Sources: Nasdaq, EBC Financial, StockTitan",
+    "caption": "The Nasdaq-100 gets a new lineup tomorrow 🔄\n\nBefore the US market opens on Monday, Dec 21, five companies join the index: Anthropic, General Motors, Hilton, Kimberly-Clark and Medline.\n\nOut go CoreWeave, Alnylam, DexCom, Microchip Technology and Old Dominion Freight Line. CoreWeave had been in the index only since June, about six months.\n\nThis is a yearly, rules-based review, not a verdict on whether a company is good. But it has real effects: more than 200 investment products with over $800B in assets track the index.\n\nSwipe 👉\n\nSources: Nasdaq (GlobeNewswire, Dec 11, 2026), EBC Financial, StockTitan\nInformation, not financial advice.\n\n#nasdaq #stocks #etf #wallstreet #markets",
+    "slides": [
+     {"kind": "cover", "kicker": "NASDAQ-100", "title": "The famous index gets a new lineup tomorrow", "big": "5 for 5", "big_label": "companies changing places on Dec 21, 2026", "down": false},
+     {"kind": "bullets", "title": "Who's in", "items": ["<b>Anthropic</b>: AI, public since November 19", "<b>General Motors</b>: cars", "<b>Hilton</b>: hotels", "<b>Kimberly-Clark</b> (hygiene) and <b>Medline</b> (medical supplies)"]},
+     {"kind": "bullets", "title": "Who's out", "items": ["<b>CoreWeave</b>: data centers for AI", "<b>Microchip Technology</b>: chips", "<b>Old Dominion</b>: trucking", "<b>DexCom</b> and <b>Alnylam</b>: healthcare"]},
+     {"kind": "bullets", "title": "Why the change", "items": ["The lineup is reviewed every December", "What counts most is a company's market value", "CoreWeave had been in the index since June 2026"]},
+     {"kind": "why", "title": "Why it matters", "text": "Products worth <b>over $800B</b> track this index. Funds that copy it have to adjust their portfolios."}
+    ]}},
+
+  {"type": "mm_carousel", "slug": "super-sobota-usa", "time": "12:00",
+   "pl": {"tag": "GOSPODARKA", "date": "20.12.2026", "src": "Źródła: National Retail Federation, Yahoo Finance",
+    "caption": "Ostatnia sobota przed świętami: w USA spodziewano się rekordowych tłumów 🛍️\n\nWedług prognozy National Retail Federation w sobotę 19.12 zakupy miało robić 173,8 mln osób. Rok temu szacunek wynosił 158,9 mln. To prognoza z ankiety (ponad 7,8 tys. dorosłych, 30.11–8.12), a nie wynik końcowy.\n\nNa początku grudnia Amerykanie mieli zrobione średnio tylko 51% świątecznych zakupów. A 55% korzysta przy nich z narzędzi AI, głównie do szukania promocji i porównywania produktów.\n\nW całym sezonie (listopad i grudzień) wydatki mają pierwszy raz przekroczyć bilion dolarów: 1,013 bln $, o 4,2% więcej niż rok temu.\n\nMasz już wszystkie prezenty? 👇\n\nŹródła: National Retail Federation (NCA, Mass Market Retailers), Yahoo Finance\nInformacja, nie porada inwestycyjna.\n\n#zakupy #swieta #handel #gospodarka #usa",
+    "slides": [
+     {"kind": "cover", "kicker": "ŚWIĄTECZNE ZAKUPY W USA", "title": "Ostatnia sobota przed świętami miała być rekordowa", "big": "≈174&nbsp;mln", "big_label": "kupujących 19.12, prognoza NRF", "down": false},
+     {"kind": "bars", "title": "Ilu kupujących w tę sobotę", "a_label": "2025", "a_value": "158,9 mln", "a": 158.9, "b_label": "2026", "b_value": "173,8 mln", "b": 173.8, "note": "To prognozy z ankiet NRF, a nie wynik końcowy."},
+     {"kind": "bullets", "title": "Jak kupują Amerykanie", "items": ["W sklepach i w sieci: <b>46%</b>", "Tylko w sklepach: 29%", "Tylko w sieci: 25%", "Z pomocą narzędzi AI: 55%"]},
+     {"kind": "why", "title": "Dlaczego to ważne", "text": "Wydatki w całym sezonie mają wzrosnąć o 4,2% i pierwszy raz przekroczyć <b>bilion dolarów</b>, prognozuje NRF."}
+    ]},
+   "en": {"tag": "ECONOMY", "date": "Dec 20, 2026", "src": "Sources: National Retail Federation, Yahoo Finance",
+    "caption": "The last Saturday before Christmas was set to draw record crowds in the US 🛍️\n\nThe National Retail Federation expected 173.8 million people to shop on Saturday, Dec 19. Last year's estimate was 158.9 million. This is a survey-based forecast (more than 7,800 adults, Nov 30–Dec 8), not a final count.\n\nIn early December, Americans had finished only 51% of their holiday shopping on average. And 55% use AI tools along the way, mostly to find sales and compare products.\n\nFor the whole season (November and December), spending is forecast to top $1 trillion for the first time: $1.013T, up 4.2% from last year.\n\nAre you done with your gifts? 👇\n\nSources: National Retail Federation (NCA, Mass Market Retailers), Yahoo Finance\nInformation, not financial advice.\n\n#shopping #holidays #retail #economy #supersaturday",
+    "slides": [
+     {"kind": "cover", "kicker": "US HOLIDAY SHOPPING", "title": "The last Saturday before Christmas was set for a record", "big": "≈174M", "big_label": "shoppers expected on Dec 19, NRF forecast", "down": false},
+     {"kind": "bars", "title": "Super Saturday shoppers", "a_label": "2025", "a_value": "158.9M", "a": 158.9, "b_label": "2026", "b_value": "173.8M", "b": 173.8, "note": "Forecasts based on NRF surveys, not final counts."},
+     {"kind": "bullets", "title": "How Americans shop", "items": ["In stores and online: <b>46%</b>", "Only in stores: 29%", "Only online: 25%", "With help from AI tools: 55%"]},
+     {"kind": "why", "title": "Why it matters", "text": "Spending for the whole season is forecast to rise 4.2% and top <b>$1 trillion</b> for the first time, the NRF says."}
+    ]}},
+
+  {"type": "mm_numbers", "slug": "btc-weekend-46k", "time": "15:30",
+   "pl": {"tag": "KRYPTO", "date": "20.12.2026", "kicker": "BITCOIN W LICZBACH", "value": "≈46,5&nbsp;tys.&nbsp;$", "value_label": "niedziela 20.12, ok. 4:00 czasu polskiego",
+    "chart": {"points": [63489, 42450, 46500], "labels": ["miesiąc temu", "dołek 16.12", "dziś"]},
+    "rows": [["ETF na bitcoina w USA (18.12)", "+12,6 mln $", "upc"], ["ETF w całym tygodniu", "−902 mln $", "dn"], ["indeks strachu i chciwości", "13 na 100", "dn"]],
+    "src": "Źródła: CoinGlass, CoinGecko, SoSoValue, Farside",
+    "caption": "Bitcoin utrzymał większość piątkowo-sobotniego odbicia: ok. 46 500 $ 🪙\n\nW niedzielę ok. 4:00 czasu polskiego kosztował ok. 46 500 $. W sobotę sięgnął ok. 47 400 $, a w środę spadał do ok. 42 450 $. Miesiąc temu było to ok. 63 500 $.\n\nW piątek do amerykańskich funduszy ETF na bitcoina napłynęło netto 12,6 mln $. Mało, ale to pierwszy dzień na plusie po sześciu dniach odpływów. Cały tydzień i tak skończył się odpływem ok. 902 mln $.\n\nIndeks strachu i chciwości: 13 na 100, czyli wciąż „skrajny strach”.\n\nGdzie bitcoin będzie w Wigilię: wyżej czy niżej? 👇\n\nŹródła: CoinGlass, CoinGecko, Bitcoin.com, CryptoTicker (SoSoValue, Farside), ChainCatcher\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #krypto #btc #etf #rynki"},
+   "en": {"tag": "CRYPTO", "date": "Dec 20, 2026", "kicker": "BITCOIN BY THE NUMBERS", "value": "≈$46.5K", "value_label": "Sunday, Dec 20, about 4 a.m. CET",
+    "chart": {"points": [63489, 42450, 46500], "labels": ["a month ago", "Dec 16 low", "today"]},
+    "rows": [["US bitcoin ETFs (Dec 18)", "+$12.6M", "upc"], ["ETFs, full week", "−$902M", "dn"], ["Fear & Greed Index", "13 out of 100", "dn"]],
+    "src": "Sources: CoinGlass, CoinGecko, SoSoValue, Farside",
+    "caption": "Bitcoin holds on to most of its rebound: about $46,500 🪙\n\nOn Sunday at about 4 a.m. CET it traded at about $46,500. It touched about $47,400 on Saturday, after dropping to about $42,450 on Wednesday. A month ago it was at about $63,500.\n\nOn Friday, US spot bitcoin ETFs took in a net $12.6M. That's small, but it was the first positive day after six days of outflows. The full week still ended with about $902M in net outflows.\n\nThe Fear & Greed Index: 13 out of 100, still \"extreme fear\".\n\nWhere will bitcoin be on Christmas Eve: higher or lower? 👇\n\nSources: CoinGlass, CoinGecko, Bitcoin.com, CryptoTicker (SoSoValue, Farside), ChainCatcher\nInformation, not financial advice.\n\n#bitcoin #crypto #btc #etf #markets"}},
+
+  {"type": "mm_carousel", "slug": "tydzien-swiateczny-dane", "time": "19:30",
+   "pl": {"tag": "RYNKI", "date": "20.12.2026", "src": "Źródła: Reuters, BEA, Finwire, StockTitan",
+    "caption": "Krótki tydzień na giełdach, ale z ważnymi danymi 🎄📊\n\nPolska: w poniedziałek GUS poda płace i produkcję przemysłową za listopad, we wtorek sprzedaż detaliczną, a w środę stopę bezrobocia. GPW nie działa w czwartek 24.12 i w piątek 25.12.\n\nUSA: w środę o 14:30 naszego czasu wychodzą inflacja PCE i trzeci odczyt PKB za III kwartał. Ekonomiści w ankiecie Reuters szacują bazową inflację PCE na 3,3% rok do roku.\n\nW czwartek zaczyna się też okres tzw. rajdu Świętego Mikołaja (24.12–5.01). Od 1950 r. S&P 500 zyskiwał wtedy średnio 1,2%. Ale ostatnie trzy razy kończył go na minusie, a dane z przeszłości niczego nie gwarantują.\n\nZapisz sobie ten kalendarz 📌\n\nŹródła: Reuters (Kitco, Investing.com), BEA, Finwire, Walutomat, Strefa Inwestorów, StockTitan\nInformacja, nie porada inwestycyjna.\n\n#gielda #gospodarka #inflacja #gpw #wallstreet",
+    "slides": [
+     {"kind": "cover", "kicker": "TYDZIEŃ NA RYNKACH", "title": "Święta za pasem, a w kalendarzu ważne dane", "big": "3 dni", "big_label": "tyle sesji ma GPW w tym tygodniu, 21–23.12", "down": false},
+     {"kind": "bullets", "title": "Polska", "items": ["<b>Pn:</b> płace i produkcja przemysłowa", "<b>Wt:</b> sprzedaż detaliczna", "<b>Śr:</b> stopa bezrobocia", "<b>Czw i pt:</b> GPW nie działa"]},
+     {"kind": "bullets", "title": "USA", "items": ["<b>Śr, 14:30:</b> inflacja PCE za listopad", "<b>Śr, 14:30:</b> PKB za III kwartał, trzeci odczyt", "<b>Czw:</b> sesja tylko do 19:00", "<b>Pt:</b> giełda zamknięta"]},
+     {"kind": "bullets", "title": "Rajd Świętego Mikołaja?", "items": ["Okres: od 24.12 do 5.01", "Ostatnie trzy razy S&P 500 był <b>na minusie</b>"], "stat": "+1,2%", "stat_label": "średnia zmiana S&P 500 w tym okresie od 1950 r."},
+     {"kind": "why", "title": "Dlaczego to ważne", "text": "Inflację PCE śledzi Fed, który w grudniu <b>podniósł stopy</b>. To jedna z ostatnich dużych publikacji w tym roku."}
+    ]},
+   "en": {"tag": "MARKETS", "date": "Dec 20, 2026", "src": "Sources: Reuters, BEA, Finwire, StockTitan",
+    "caption": "A short week for markets, but with big data 🎄📊\n\nUS: on Wednesday at 8:30 a.m. ET we get PCE inflation and the third estimate of Q3 GDP. Economists polled by Reuters expect core PCE at 3.3% year over year. Markets close early on Thursday, Dec 24, and stay closed on Friday, Dec 25.\n\nPoland: wages and industrial output on Monday, retail sales on Tuesday, the jobless rate on Wednesday. The Warsaw Stock Exchange is closed on Thursday and Friday.\n\nThursday also starts the so-called Santa Claus rally window (Dec 24–Jan 5). Since 1950, the S&P 500 has gained 1.2% on average in that stretch. But it fell in each of the last three, and past data guarantees nothing.\n\nSave this calendar 📌\n\nSources: Reuters (Kitco, Investing.com), BEA, Finwire, Walutomat, Strefa Inwestorów, StockTitan\nInformation, not financial advice.\n\n#stocks #economy #inflation #wallstreet #markets",
+    "slides": [
+     {"kind": "cover", "kicker": "THE WEEK AHEAD", "title": "Christmas is close, but the calendar is still busy", "big": "3.5 days", "big_label": "of US stock trading this week, Dec 21–24", "down": false},
+     {"kind": "bullets", "title": "United States", "items": ["<b>Wed, 8:30 a.m. ET:</b> November PCE inflation", "<b>Wed, 8:30 a.m. ET:</b> Q3 GDP, third estimate", "<b>Thu:</b> early close at 1 p.m. ET", "<b>Fri:</b> markets closed"]},
+     {"kind": "bullets", "title": "Poland", "items": ["<b>Mon:</b> wages and industrial output", "<b>Tue:</b> retail sales", "<b>Wed:</b> unemployment rate", "<b>Thu and Fri:</b> Warsaw exchange closed"]},
+     {"kind": "bullets", "title": "A Santa Claus rally?", "items": ["The window: Dec 24 to Jan 5", "The S&P 500 <b>fell</b> in each of the last three"], "stat": "+1.2%", "stat_label": "average S&P 500 move in this window since 1950"},
+     {"kind": "why", "title": "Why it matters", "text": "PCE is the inflation gauge the Fed tracks, and it <b>raised rates</b> in December. It's one of the last big releases of the year."}
+    ]}},
+
+  {"type": "bangla_yt", "slug": "japonia-kfc-swieta", "time": "18:00", "src": "CNN, TableCheck, Fodor's, Atlas Obscura",
+   "caption": "U nas karp, a w Japonii… kubełek z KFC 🍗🎄\n\nSerio. W Japonii chrześcijanie to ok. 1% mieszkańców, a święta nie mają tam swojej dawnej kolacji. W 1974 roku KFC ruszyło z kampanią „Kentucky na święta” i to się przyjęło.\n\nDziś 24 grudnia to zwykle ich najmocniejszy dzień w roku: 5–10 razy większa sprzedaż niż normalnie. Świąteczne zestawy zamawia się z wyprzedzeniem, a figury Pułkownika Sandersa stoją w strojach Mikołaja 🎅\n\nSkąd pomysł? Wersji jest kilka. W jednej klient nie mógł kupić indyka. W innej kierownik lokalu poszedł z kurczakiem do przedszkola, przebrany za Mikołaja. Nie wiadomo, która jest prawdziwa.\n\nA u ciebie w Wigilię karp czy coś innego? 👇\n\nŹródła: CNN, TableCheck, Fodor's, Atlas Obscura, j-times.org\n\nObserwuj @niewiemalebangla i zajrzyj na kanał „Nie wiem, ale bangla” na YouTube.\n\n#ciekawostki #japonia #swieta #dziwnehistorie #niewiemalebangla",
+   "slides": [
+    {"head": "Wigilia z kubełkiem", "sub": "święta po japońsku", "chip": "dziwne historie", "cards": [["🇯🇵", "Japonia"], ["🍗", "kurczak z KFC"], ["🎄", "święta"]], "stamp": "serio"},
+    {"head": "Jak to możliwe?", "chip": "tło", "list": [["⛪", "Chrześcijanie to ok. <b>1%</b> mieszkańców"], ["🍽️", "Nie było tam <b>świątecznej</b> kolacji"], ["📺", "W <b>1974</b> KFC ruszyło z kampanią"], ["🍗", "Hasło: „<b>Kentucky</b> na święta”"]]},
+    {"head": "24 grudnia", "chip": "liczba", "big": "5–10×", "big_label": "tyle razy większa sprzedaż niż w zwykły dzień", "note": "zestawy zamawia się wcześniej"},
+    {"head": "Skąd ten pomysł?", "chip": "wersji jest kilka", "list": [["🦃", "Klient <b>nie mógł kupić</b> indyka, więc wziął kurczaka"], ["🎅", "Albo: kierownik poszedł do przedszkola jako <b>Mikołaj</b>"], ["🤷", "Która prawdziwa? <b>Nie wiadomo</b>"]]},
+    {"head": "A przed lokalem…", "chip": "bonus", "paper_kicker": "od połowy lat 80.", "paper": "…stoi Pułkownik Sanders. W stroju <b>Świętego Mikołaja</b>."},
+    {"head": "Wyślij to komuś", "cta": "kto w Wigilię <b>nie lubi karpia</b>", "cta_small": "jest plan B (chyba)"}
+   ]}
+ ]
+}
