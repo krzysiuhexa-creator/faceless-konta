@@ -1,0 +1,1137 @@
+{
+ "total": 351.287,
+ "frags": [
+  {
+   "id": 1,
+   "text": "Kolejka w przychodni. Na tablicy numerek czterdzieści dwa, a ty masz pięćdziesiąt siedem. Ręka sama wędruje do kieszeni. Nawet nie zauważasz kiedy.",
+   "t0": 0.5,
+   "t1": 9.35,
+   "map": [
+    [
+     0,
+     22,
+     0.5,
+     1.62966
+    ],
+    [
+     22,
+     62,
+     2.05032,
+     4.0415
+    ],
+    [
+     62,
+     88,
+     4.31138,
+     5.62426
+    ],
+    [
+     88,
+     122,
+     6.08637,
+     7.79333
+    ],
+    [
+     122,
+     147,
+     8.10984,
+     9.350380000000001
+    ]
+   ],
+   "mode": "proporcja (4 zdań / 5 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 2,
+   "text": "Winda. Dwa piętra, może dziesięć sekund. I już patrzysz w ekran, chociaż od ostatniego razu nic się tam nie zmieniło.",
+   "t0": 10.43,
+   "t1": 17.842,
+   "map": [
+    [
+     0,
+     6,
+     10.43038,
+     10.92408
+    ],
+    [
+     7,
+     40,
+     11.33798,
+     13.50968
+    ],
+    [
+     41,
+     117,
+     13.927579999999999,
+     17.84165
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 3,
+   "text": "A czasem robisz to celowo. Odkładasz telefon, żeby w spokoju coś przemyśleć. Minuta. I znowu trzymasz go w ręce. Odblokowany.",
+   "t0": 18.922,
+   "t1": 27.016,
+   "map": [
+    [
+     0,
+     26,
+     18.92165,
+     20.455949999999998
+    ],
+    [
+     27,
+     76,
+     20.87305,
+     23.365949999999998
+    ],
+    [
+     77,
+     84,
+     23.77405,
+     24.266849999999998
+    ],
+    [
+     85,
+     112,
+     24.66105,
+     25.99925
+    ],
+    [
+     113,
+     125,
+     26.34675,
+     27.01557
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 4,
+   "text": "Dziś: dlaczego nie umiesz posiedzieć dziesięciu minut bez telefonu. I co zrobić, żeby cisza w głowie przestała być taka straszna.",
+   "t0": 28.096,
+   "t1": 35.518,
+   "map": [
+    [
+     0,
+     5,
+     28.09557,
+     28.526269999999997
+    ],
+    [
+     6,
+     67,
+     28.93567,
+     31.85407
+    ],
+    [
+     68,
+     129,
+     32.155969999999996,
+     35.51829
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 5,
+   "text": "Łatwo zwalić to na smartfony. Tylko że badanie, o którym zaraz opowiem, objęło ludzi od osiemnastu do siedemdziesięciu siedmiu lat. Nie tylko tych, którzy wychowali się z ekranem.",
+   "t0": 36.598,
+   "t1": 46.098,
+   "map": [
+    [
+     0,
+     29,
+     36.59829,
+     38.05559
+    ],
+    [
+     30,
+     131,
+     38.42879,
+     43.602689999999996
+    ],
+    [
+     132,
+     179,
+     43.98889,
+     46.09758
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 6,
+   "text": "To nie jest słaba wola. To nie jest wada twojego pokolenia. Tak po prostu działa umysł. A jak działa, najlepiej widać wtedy, kiedy zabierze mu się wszystko.",
+   "t0": 47.178,
+   "t1": 56.048,
+   "map": [
+    [
+     0,
+     23,
+     47.17758,
+     48.36748
+    ],
+    [
+     24,
+     59,
+     48.64728,
+     50.43748
+    ],
+    [
+     60,
+     87,
+     50.79828,
+     52.09368
+    ],
+    [
+     88,
+     156,
+     52.47018,
+     56.04837
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 7,
+   "text": "Wyobraź sobie szczeniaka. Energia, ciekawość, zero cierpliwości. Jest stworzony do tego, żeby węszyć, gonić i zaczepiać świat.",
+   "t0": 57.128,
+   "t1": 65.427,
+   "map": [
+    [
+     0,
+     25,
+     57.12837,
+     58.322469999999996
+    ],
+    [
+     26,
+     64,
+     58.671569999999996,
+     61.27166999999999
+    ],
+    [
+     65,
+     126,
+     61.669369999999994,
+     65.42675
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 8,
+   "text": "Twój umysł jest bardzo podobny. Psycholog Timothy Wilson ujął to tak: umysł jest zaprojektowany do tego, żeby zajmować się światem. Nawet kiedy jesteś sam, uwaga zwykle ucieka na zewnątrz.",
+   "t0": 66.507,
+   "t1": 78.491,
+   "map": [
+    [
+     0,
+     31,
+     66.50675,
+     68.27465
+    ],
+    [
+     31,
+     67,
+     68.67835,
+     70.71455
+    ],
+    [
+     67,
+     126,
+     71.17915,
+     74.47885
+    ],
+    [
+     126,
+     149,
+     74.78095,
+     76.07525
+    ],
+    [
+     149,
+     188,
+     76.32675,
+     78.49083
+    ]
+   ],
+   "mode": "proporcja (4 zdań / 5 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 9,
+   "text": "Teraz zamknij tego szczeniaka w pustym pokoju. Bez piłki, bez okna, bez nikogo. Co robi? Kręci się w kółko. Skomli. Drapie w drzwi.",
+   "t0": 79.571,
+   "t1": 88.518,
+   "map": [
+    [
+     0,
+     38,
+     79.57083000000002,
+     81.88203000000001
+    ],
+    [
+     38,
+     77,
+     82.16103000000001,
+     84.44623000000001
+    ],
+    [
+     77,
+     85,
+     84.88473,
+     85.36493000000002
+    ],
+    [
+     85,
+     131,
+     85.78083000000001,
+     88.51844000000001
+    ]
+   ],
+   "mode": "proporcja (6 zdań / 4 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 10,
+   "text": "Z myślami jest tak samo. Puste dziesięć minut i głowa zaczyna skakać z tematu na temat. Trudno jej się na czymkolwiek zatrzymać.",
+   "t0": 89.598,
+   "t1": 96.73,
+   "map": [
+    [
+     0,
+     24,
+     89.59844000000002,
+     90.94854000000002
+    ],
+    [
+     25,
+     87,
+     91.32054000000002,
+     94.62634000000003
+    ],
+    [
+     88,
+     128,
+     94.96234000000003,
+     96.72962000000004
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 11,
+   "text": "A telefon? Telefon to ktoś, kto rzuca szczeniakowi piłkę co trzy sekundy. Szczeniak jest zajęty i zadowolony. Tylko że nigdy nie uczy się bawić sam.",
+   "t0": 97.81,
+   "t1": 106.747,
+   "map": [
+    [
+     0,
+     10,
+     97.80962000000005,
+     98.36062000000004
+    ],
+    [
+     11,
+     73,
+     98.82762000000005,
+     102.16362000000005
+    ],
+    [
+     74,
+     109,
+     102.51262000000004,
+     104.46462000000004
+    ],
+    [
+     110,
+     148,
+     104.76962000000005,
+     106.74731000000004
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 12,
+   "text": "Sprawdził to w 2014 roku zespół Wilsona z Uniwersytetu Wirginii. Ludzie siedzieli sami w pustym pokoju, od sześciu do piętnastu minut. Bez telefonu i bez niczego do czytania. Jedno zadanie: pomyśl o czymkolwiek.",
+   "t0": 107.827,
+   "t1": 121.749,
+   "map": [
+    [
+     0,
+     64,
+     107.82731000000005,
+     112.24831000000006
+    ],
+    [
+     65,
+     134,
+     112.63331000000005,
+     116.50131000000006
+    ],
+    [
+     135,
+     174,
+     116.78731000000005,
+     118.97031000000005
+    ],
+    [
+     175,
+     189,
+     119.29631000000005,
+     120.15331000000006
+    ],
+    [
+     190,
+     211,
+     120.52031000000005,
+     121.74902000000004
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 13,
+   "text": "Brzmi jak łatwizna. A jednak większość przyznała, że trudno im było się skupić, a myśli ciągle uciekały.",
+   "t0": 122.829,
+   "t1": 128.654,
+   "map": [
+    [
+     0,
+     19,
+     122.82902000000006,
+     123.87202000000006
+    ],
+    [
+     20,
+     104,
+     124.14502000000006,
+     128.65350000000007
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 14,
+   "text": "Potem kazali ludziom zrobić to samo w domu. Bez świadków. Mniej więcej co trzeci przyznał się, że oszukiwał: włączył muzykę, sięgnął po telefon albo wstał z krzesła.",
+   "t0": 129.734,
+   "t1": 139.114,
+   "map": [
+    [
+     0,
+     58,
+     129.73350000000005,
+     132.91850000000005
+    ],
+    [
+     58,
+     165,
+     133.29950000000005,
+     139.11411000000007
+    ]
+   ],
+   "mode": "proporcja (4 zdań / 2 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 15,
+   "text": "Ale najdziwniejszy był eksperyment z prądem. Najpierw każdy dostał krótki, nieprzyjemny impuls elektryczny. Na tyle nieprzyjemny, że większość mówiła: zapłaciłbym, żeby tego więcej nie poczuć.",
+   "t0": 140.194,
+   "t1": 151.427,
+   "map": [
+    [
+     0,
+     42,
+     140.19411000000005,
+     142.54211000000006
+    ],
+    [
+     42,
+     107,
+     142.93111000000005,
+     146.45811000000006
+    ],
+    [
+     107,
+     192,
+     146.77611000000005,
+     151.42650200000006
+    ]
+   ],
+   "mode": "proporcja (4 zdań / 3 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 16,
+   "text": "Potem piętnaście minut samemu z myślami. I jeden przycisk. Można sobie zafundować ten impuls jeszcze raz. Nikt nie każe.",
+   "t0": 151.957,
+   "t1": 159.021,
+   "map": [
+    [
+     0,
+     40,
+     151.95650200000003,
+     154.16250200000005
+    ],
+    [
+     41,
+     58,
+     154.60050200000003,
+     155.49950200000004
+    ],
+    [
+     59,
+     105,
+     155.83350200000004,
+     158.08550200000005
+    ],
+    [
+     106,
+     120,
+     158.33650200000002,
+     159.02068100000002
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": false
+  },
+  {
+   "id": 17,
+   "text": "Dwie trzecie mężczyzn nacisnęło przynajmniej raz. Wśród kobiet: co czwarta. A jeden uczestnik nacisnął sto dziewięćdziesiąt razy. Woleli coś nieprzyjemnego niż nic.",
+   "t0": 160.101,
+   "t1": 170.318,
+   "map": [
+    [
+     0,
+     49,
+     160.100681,
+     162.761681
+    ],
+    [
+     50,
+     63,
+     163.04468100000003,
+     163.70968100000002
+    ],
+    [
+     64,
+     75,
+     163.97168100000002,
+     164.58168100000003
+    ],
+    [
+     76,
+     129,
+     164.988681,
+     167.72968100000003
+    ],
+    [
+     130,
+     164,
+     168.14468100000002,
+     170.31841100000003
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 18,
+   "text": "Dobra wiadomość: szczeniaka da się nauczyć zabawy w pustym pokoju. Są na to trzy sposoby.",
+   "t0": 171.398,
+   "t1": 176.656,
+   "map": [
+    [
+     0,
+     16,
+     171.398411,
+     172.256411
+    ],
+    [
+     17,
+     66,
+     172.53641100000002,
+     175.159411
+    ],
+    [
+     67,
+     89,
+     175.45541100000003,
+     176.655969
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 19,
+   "text": "Sposób pierwszy: nie wierz prognozie. Twoja głowa z góry zakłada, że cisza będzie nudna. A to założenie bywa mocno przesadzone.",
+   "t0": 177.736,
+   "t1": 185.745,
+   "map": [
+    [
+     0,
+     16,
+     177.73596899999998,
+     178.641969
+    ],
+    [
+     17,
+     37,
+     179.047969,
+     180.030969
+    ],
+    [
+     38,
+     88,
+     180.39696899999998,
+     183.160969
+    ],
+    [
+     89,
+     127,
+     183.51596899999998,
+     185.744908
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 20,
+   "text": "W 2022 roku Aya Hatano i jej zespół przebadali dwieście pięćdziesiąt dziewięć osób w sześciu eksperymentach. W pierwszym ludzie siedzieli sami przez dwadzieścia minut. Najpierw przewidywali, jak im się spodoba. Potem mówili, jak było.",
+   "t0": 186.825,
+   "t1": 201.166,
+   "map": [
+    [
+     0,
+     108,
+     186.824908,
+     193.669908
+    ],
+    [
+     109,
+     167,
+     193.95090799999997,
+     196.979908
+    ],
+    [
+     168,
+     210,
+     197.42190799999997,
+     199.49390799999998
+    ],
+    [
+     211,
+     234,
+     199.83890799999998,
+     201.16562499999998
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 21,
+   "text": "Wynik? Za każdym razem było przyjemniej, niż ludzie zakładali. A w jednym eksperymencie samo myślenie dało podobną frajdę co przeglądanie wiadomości w internecie. Choć obstawiano, że wiadomości wygrają.",
+   "t0": 201.696,
+   "t1": 213.298,
+   "map": [
+    [
+     0,
+     6,
+     201.69562499999995,
+     202.13262499999996
+    ],
+    [
+     7,
+     62,
+     202.45762499999995,
+     205.28562499999995
+    ],
+    [
+     63,
+     162,
+     205.67862499999995,
+     210.93962499999995
+    ],
+    [
+     163,
+     202,
+     211.28762499999996,
+     213.29800799999995
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": false
+  },
+  {
+   "id": 22,
+   "text": "Zadanie na dziś: następnym razem, kiedy będziesz na coś czekać, oceń od jednego do dziesięciu, jak nudne będą trzy minuty bez telefonu. Potem je przesiedź. I oceń jeszcze raz.",
+   "t0": 214.378,
+   "t1": 224.545,
+   "map": [
+    [
+     0,
+     17,
+     214.37800799999994,
+     215.24700799999994
+    ],
+    [
+     17,
+     59,
+     215.66600799999995,
+     217.81200799999993
+    ],
+    [
+     59,
+     139,
+     218.08000799999994,
+     222.10500799999994
+    ],
+    [
+     139,
+     156,
+     222.51200799999995,
+     223.33300799999995
+    ],
+    [
+     156,
+     175,
+     223.59500799999995,
+     224.54530099999994
+    ]
+   ],
+   "mode": "proporcja (4 zdań / 5 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 23,
+   "text": "Sposób drugi: pozwól się ponudzić. Nuda to nie awaria. Często to moment, w którym głowa zaczyna układać coś po swojemu.",
+   "t0": 225.625,
+   "t1": 233.32,
+   "map": [
+    [
+     0,
+     13,
+     225.62530099999992,
+     226.40730099999993
+    ],
+    [
+     14,
+     34,
+     226.87030099999993,
+     228.00830099999993
+    ],
+    [
+     35,
+     54,
+     228.37330099999994,
+     229.69230099999993
+    ],
+    [
+     55,
+     119,
+     230.05530099999993,
+     233.32039899999992
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 24,
+   "text": "Sandi Mann i Rebekah Cadman z Uniwersytetu Central Lancashire kazały ludziom przepisywać numery z książki telefonicznej. Potem trzeba było wymyślić, do czego można użyć dwóch kubeczków ze styropianu. Znudzeni wymyślali więcej niż ci bez nudnego wstępu.",
+   "t0": 234.4,
+   "t1": 249.345,
+   "map": [
+    [
+     0,
+     120,
+     234.4003989999999,
+     241.07639899999992
+    ],
+    [
+     121,
+     199,
+     241.45539899999991,
+     245.6793989999999
+    ],
+    [
+     200,
+     252,
+     246.0413989999999,
+     249.3449139999999
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 25,
+   "text": "A najwięcej pomysłów mieli ci, którzy numery tylko czytali. Jeszcze nudniej, więcej bujania w obłokach. Dla uczciwości: to niewielkie badania, więc traktuj je jak wskazówkę, a nie prawo natury.",
+   "t0": 249.875,
+   "t1": 261.166,
+   "map": [
+    [
+     0,
+     60,
+     249.87491399999988,
+     253.17291399999988
+    ],
+    [
+     60,
+     104,
+     253.49291399999987,
+     255.9149139999999
+    ],
+    [
+     104,
+     193,
+     256.3499139999999,
+     261.1661069999999
+    ]
+   ],
+   "mode": "proporcja (4 zdań / 3 kawałków)",
+   "board_first": false
+  },
+  {
+   "id": 26,
+   "text": "Zadanie: jedna zwykła czynność dziennie bez dźwięku w uszach. Zmywanie, prysznic, droga do sklepu. Bez podcastu, bez muzyki. Niech szczeniak sam znajdzie sobie patyk.",
+   "t0": 262.246,
+   "t1": 272.676,
+   "map": [
+    [
+     0,
+     8,
+     262.24610699999994,
+     262.76210699999996
+    ],
+    [
+     9,
+     61,
+     263.11810699999995,
+     266.08510699999994
+    ],
+    [
+     62,
+     98,
+     266.40910699999995,
+     268.62110699999994
+    ],
+    [
+     99,
+     124,
+     268.92910699999993,
+     270.58210699999995
+    ],
+    [
+     125,
+     166,
+     270.8791069999999,
+     272.6759849999999
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 27,
+   "text": "Sposób trzeci: wynieś piłkę z pokoju. Pamiętasz badanie w domu? Nikt nie patrzył, a co trzeci i tak sięgnął po coś do roboty. Z pokusą na wyciągnięcie ręki trudno wygrać.",
+   "t0": 273.756,
+   "t1": 284.256,
+   "map": [
+    [
+     0,
+     14,
+     273.75598499999995,
+     274.59798499999994
+    ],
+    [
+     15,
+     37,
+     274.93898499999995,
+     276.165985
+    ],
+    [
+     38,
+     63,
+     276.62098499999996,
+     277.72798499999993
+    ],
+    [
+     64,
+     125,
+     278.01398499999993,
+     281.3219849999999
+    ],
+    [
+     126,
+     170,
+     281.61098499999997,
+     284.25587799999994
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 28,
+   "text": "Zadanie: przy jednej codziennej czynności, choćby przy pierwszej kawie, telefon zostaje w innym pokoju. Nie wyciszony. Nie ekranem w dół. W innym pokoju. Na start wystarczy dziesięć minut.",
+   "t0": 285.336,
+   "t1": 296.94,
+   "map": [
+    [
+     0,
+     9,
+     285.335878,
+     285.837878
+    ],
+    [
+     9,
+     98,
+     286.217878,
+     291.18987799999996
+    ],
+    [
+     98,
+     134,
+     291.441878,
+     293.428878
+    ],
+    [
+     134,
+     153,
+     293.680878,
+     294.726878
+    ],
+    [
+     153,
+     188,
+     295.03587799999997,
+     296.940404
+    ]
+   ],
+   "mode": "proporcja (6 zdań / 5 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 29,
+   "text": "Maskotka jedzie pociągiem. Czterdzieści minut drogi. Wyjmuje telefon, a tu czarny ekran. Bateria padła. Ładowarka została w domu.",
+   "t0": 298.02,
+   "t1": 306.805,
+   "map": [
+    [
+     0,
+     26,
+     298.02040400000004,
+     299.38240400000007
+    ],
+    [
+     27,
+     52,
+     299.65240400000005,
+     300.94540400000005
+    ],
+    [
+     53,
+     88,
+     301.21240400000005,
+     303.766404
+    ],
+    [
+     89,
+     103,
+     304.17840400000006,
+     305.03940400000005
+    ],
+    [
+     104,
+     129,
+     305.480404,
+     306.80531400000007
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 30,
+   "text": "Pierwsze pięć minut to katastrofa. Sprawdza kieszenie. Czyta naklejkę na szybie. Dwa razy. Liczy słupy za oknem.",
+   "t0": 307.335,
+   "t1": 315.054,
+   "map": [
+    [
+     0,
+     34,
+     307.3353140000001,
+     309.5253140000001
+    ],
+    [
+     35,
+     54,
+     309.97831400000007,
+     310.8833140000001
+    ],
+    [
+     55,
+     80,
+     311.2913140000001,
+     312.4643140000001
+    ],
+    [
+     81,
+     90,
+     312.8063140000001,
+     313.41331400000007
+    ],
+    [
+     91,
+     112,
+     313.8603140000001,
+     315.0536140000001
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": false
+  },
+  {
+   "id": 31,
+   "text": "Potem coś się zmienia. Patrzy na pola i chmury. Myśli płyną same. I nagle, między dwiema stacjami, wpada jej pomysł, którego szukała od tygodnia.",
+   "t0": 316.134,
+   "t1": 326.211,
+   "map": [
+    [
+     0,
+     23,
+     316.13361400000014,
+     317.53161400000016
+    ],
+    [
+     23,
+     48,
+     317.93261400000017,
+     319.4276140000001
+    ],
+    [
+     48,
+     68,
+     319.84161400000016,
+     321.0066140000001
+    ],
+    [
+     68,
+     101,
+     321.44261400000016,
+     323.36661400000014
+    ],
+    [
+     101,
+     145,
+     323.62561400000016,
+     326.21068400000013
+    ]
+   ],
+   "mode": "proporcja (4 zdań / 5 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 32,
+   "text": "Wysiada z pociągu z rozładowanym telefonem. I z naładowaną głową.",
+   "t0": 326.741,
+   "t1": 330.805,
+   "map": [
+    [
+     0,
+     43,
+     326.74068400000016,
+     328.99068400000016
+    ],
+    [
+     44,
+     65,
+     329.42368400000015,
+     330.8047740000002
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": false
+  },
+  {
+   "id": 33,
+   "text": "Ukryta lekcja: kiedy przestajesz wkładać coś do głowy, ona w końcu zaczyna coś z siebie wyjmować.",
+   "t0": 331.885,
+   "t1": 337.61,
+   "map": [
+    [
+     0,
+     15,
+     331.8847740000002,
+     332.66077400000023
+    ],
+    [
+     15,
+     54,
+     333.1207740000002,
+     335.1477740000002
+    ],
+    [
+     54,
+     97,
+     335.42277400000023,
+     337.6098540000002
+    ]
+   ],
+   "mode": "proporcja (2 zdań / 3 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 34,
+   "text": "Następnym razem, kiedy ręka sama sięgnie do kieszeni, zatrzymaj ją na trzy minuty. A w następnym odcinku: dlaczego obiecujesz sobie, że od jutra będzie inaczej.",
+   "t0": 338.69,
+   "t1": 349.287,
+   "map": [
+    [
+     0,
+     51,
+     338.68985400000025,
+     341.5758540000003
+    ],
+    [
+     51,
+     79,
+     341.91285400000027,
+     343.47285400000027
+    ],
+    [
+     79,
+     100,
+     344.4168540000003,
+     345.63185400000026
+    ],
+    [
+     100,
+     160,
+     345.9678540000003,
+     349.2866703265309
+    ]
+   ],
+   "mode": "proporcja (3 zdań / 4 kawałków)",
+   "board_first": true
+  }
+ ]
+}

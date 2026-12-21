@@ -1,6 +1,6 @@
 # Ukryta Lekcja, odcinek 7: „dlaczego nie umiesz posiedzieć 10 minut bez telefonu”
 
-Status: **czeka na nagranie** (scenariusz 17.12.2026). 34 fragmentów, 799 słów (5153 znaków), czyli ok. 5.5 min lektora (głos: klon „yooyo”, Eleven v4).
+Status: **wyprodukowany 22.12.2026, publikacja 22.12.2026 18:00** (scenariusz 17.12.2026). 34 fragmentów, 799 słów (5153 znaków), czyli ok. 5.5 min lektora (głos: klon „yooyo”, Eleven v4).
 
 **Tytuł:** dlaczego nie umiesz posiedzieć 10 minut bez telefonu
 **Miniatura:** maskotka na krześle w pustym pokoju, ręka sama wyciąga się w stronę telefonu leżącego na podłodze; obok mały szczeniak kredą skomli przy zamkniętych drzwiach; żółtą kredą „10 MINUT?”.

@@ -1,6 +1,6 @@
 # Nie wiem, ale bangla – „Dziwne historie” #7: tańcząca plaga, Strasburg 1518
 
-Status: **czeka na nagranie** (scenariusz 17.12.2026). 32 fragmentów, 617 słów (3913 znaków), czyli ok. 4.2 min lektora (głos: „Oscar – Energetic, Direct”, Eleven v4).
+Status: **wyprodukowany 22.12.2026, publikacja 22.12.2026 18:00** (scenariusz 17.12.2026). 32 fragmentów, 617 słów (3913 znaków), czyli ok. 4.2 min lektora (głos: „Oscar – Energetic, Direct”, Eleven v4).
 
 **Tytuł (polecam pierwszy):**
 1. Całe miasto tańczyło. I nie mogło przestać.

@@ -1,277 +1,307 @@
 {
-  "opis": "Stan automatu YouTube. Zmieniają go tylko zadania A (scenariusze) i B (produkcja) według PROCEDURA-YT.md.",
-  "ukryta-lekcja": {
-    "blogId": "8254291",
-    "glos": "klon „yooyo”, Eleven v4",
-    "sloty_odcinka": "wtorek i piątek 18:00 (od 6.12.2026, ≥ 2 h po utworzeniu posta)",
-    "sloty_shortsow": "17:30: po wtorku śr/czw/pt, po piątku sob/nd/pn",
-    "oczekuje": {
-      "odc": 7,
-      "fragmenty": 34,
-      "tytul": "dlaczego nie umiesz posiedzieć 10 minut bez telefonu",
-      "scenariusz": "yt/ukryta-lekcja/odc7/scenariusz.md",
-      "lektor": "yt/ukryta-lekcja/odc7/lektor.txt",
-      "od": "2026-12-17"
-    },
-    "odcinki": [
-      {
-        "odc": 1,
-        "tytul": "dlaczego zawsze zaczynasz od poniedziałku",
-        "publikacja": "2026-11-21 (wrzucony ręcznie)",
-        "shortsy_metricool": [
-          436876338,
-          436877345,
-          436877411
-        ]
-      },
-      {
-        "odc": 2,
-        "tytul": "dlaczego zawsze wracasz do starych nawyków",
-        "publikacja": "2026-11-26 18:00 (automat, Metricool)",
-        "odcinek_metricool": 438601378,
-        "shortsy_metricool": [
-          438601400,
-          438601432,
-          438601476
-        ],
-        "shortsy_daty": [
-          "2026-11-27 17:30",
-          "2026-11-28 17:30",
-          "2026-11-29 17:30"
-        ]
-      },
-      {
-        "odc": 3,
-        "tytul": "dlaczego innym dajesz świetne rady, a sobie żadnych",
-        "publikacja": "2026-12-03 18:00 (automat, Metricool)",
-        "odcinek_metricool": 449115201,
-        "shortsy_metricool": [
-          449115532,
-          449115564,
-          449115592
-        ],
-        "shortsy_daty": [
-          "2026-12-04 17:30",
-          "2026-12-05 17:30",
-          "2026-12-06 17:30"
-        ]
-      },
-      {
-        "odc": 4,
-        "tytul": "dlaczego zapominasz, po co wszedłeś do pokoju",
-        "publikacja": "2026-12-08 18:00 (automat, Metricool; produkcja 7.12 na prośbę Krzysia)",
-        "odcinek_metricool": 458391729,
-        "shortsy_metricool": [
-          458392419,
-          458392442,
-          458392473
-        ],
-        "shortsy_daty": [
-          "2026-12-09 17:30",
-          "2026-12-10 17:30",
-          "2026-12-11 17:30"
-        ]
-      },
-      {
-        "odc": 5,
-        "tytul": "dlaczego wydaje ci się, że wszyscy na ciebie patrzą",
-        "publikacja": "2026-12-11 18:00 (automat, Metricool)",
-        "odcinek_metricool": 463013539,
-        "shortsy_metricool": [
-          463013833,
-          463013853,
-          463013880
-        ],
-        "shortsy_daty": [
-          "2026-12-12 17:30",
-          "2026-12-13 17:30",
-          "2026-12-14 17:30"
-        ]
-      },
-      {
-        "odc": 6,
-        "tytul": "dlaczego zapominasz to, czego się uczyłeś",
-        "publikacja": "2026-12-15 18:00 (automat, Metricool; produkcja 14.12 na prośbę Krzysia)",
-        "odcinek_metricool": 468512817,
-        "shortsy_metricool": [
-          468513566,
-          468513612,
-          468513645
-        ],
-        "shortsy_daty": [
-          "2026-12-16 17:30",
-          "2026-12-17 17:30",
-          "2026-12-18 17:30"
-        ]
-      }
+ "opis": "Stan automatu YouTube. Zmieniają go tylko zadania A (scenariusze) i B (produkcja) według PROCEDURA-YT.md.",
+ "ukryta-lekcja": {
+  "blogId": "8254291",
+  "glos": "klon „yooyo”, Eleven v4",
+  "sloty_odcinka": "wtorek i piątek 18:00 (od 6.12.2026, ≥ 2 h po utworzeniu posta)",
+  "sloty_shortsow": "17:30: po wtorku śr/czw/pt, po piątku sob/nd/pn",
+  "oczekuje": null,
+  "odcinki": [
+   {
+    "odc": 1,
+    "tytul": "dlaczego zawsze zaczynasz od poniedziałku",
+    "publikacja": "2026-11-21 (wrzucony ręcznie)",
+    "shortsy_metricool": [
+     436876338,
+     436877345,
+     436877411
     ]
-  },
-  "bangla": {
-    "blogId": "8252917",
-    "glos": "„Oscar – Energetic, Direct”, Eleven v4",
-    "sloty_odcinka": "wtorek i piątek 18:00 (od 6.12.2026, ≥ 2 h po utworzeniu posta)",
-    "sloty_shortsow": "19:00: po wtorku śr/czw/pt, po piątku sob/nd/pn",
-    "oczekuje": {
-      "odc": 7,
-      "fragmenty": 32,
-      "tytul": "Całe miasto tańczyło. I nie mogło przestać.",
-      "scenariusz": "yt/bangla/odc7/scenariusz.md",
-      "lektor": "yt/bangla/odc7/lektor.txt",
-      "od": "2026-12-17"
-    },
-    "odcinki": [
-      {
-        "odc": 1,
-        "tytul": "Ten polski kapral pił piwo, jadł papierosy i był niedźwiedziem",
-        "publikacja": "2026-11-21 (wrzucony ręcznie)",
-        "shortsy_metricool": [
-          436988100,
-          436988147,
-          436988191
-        ]
-      },
-      {
-        "odc": 2,
-        "tytul": "Ten facet sprzedał Wieżę Eiffla. Dwa razy.",
-        "publikacja": "2026-11-28 18:00 (automat, Metricool; zaakceptowane przez Krzysia 24.11)",
-        "odcinek_metricool": 440627115,
-        "shortsy_metricool": [
-          440627130,
-          440627142,
-          440627158
-        ],
-        "shortsy_daty": [
-          "2026-11-29 19:00",
-          "2026-11-30 19:00",
-          "2026-12-01 19:00"
-        ]
-      },
-      {
-        "odc": 3,
-        "tytul": "Australia wypowiedziała wojnę ptakom. I przegrała.",
-        "publikacja": "2026-12-05 18:00 (automat, Metricool)",
-        "odcinek_metricool": 450712246,
-        "shortsy_metricool": [
-          450712671,
-          450712696,
-          450712718
-        ],
-        "shortsy_daty": [
-          "2026-12-06 19:00",
-          "2026-12-07 19:00",
-          "2026-12-08 19:00"
-        ]
-      },
-      {
-        "odc": 4,
-        "tytul": "USA i Wielka Brytania prawie poszły na wojnę. O świnię.",
-        "publikacja": "2026-12-08 18:00 (automat, Metricool; produkcja 7.12 na prośbę Krzysia)",
-        "odcinek_metricool": 458391783,
-        "shortsy_metricool": [
-          458392507,
-          458392528,
-          458392562
-        ],
-        "shortsy_daty": [
-          "2026-12-09 19:00",
-          "2026-12-10 19:00",
-          "2026-12-11 19:00"
-        ]
-      },
-      {
-        "odc": 5,
-        "tytul": "Ukradli Mona Lisę. I dopiero wtedy stała się sławna.",
-        "publikacja": "2026-12-11 18:00 (automat, Metricool)",
-        "odcinek_metricool": 463026915,
-        "shortsy_metricool": [
-          463026942,
-          463026962,
-          463027002
-        ],
-        "shortsy_daty": [
-          "2026-12-12 19:00",
-          "2026-12-13 19:00",
-          "2026-12-14 19:00"
-        ]
-      },
-      {
-        "odc": 6,
-        "tytul": "Ten kogut żył półtora roku bez głowy. I został gwiazdą.",
-        "publikacja": "2026-12-15 18:00 (automat, Metricool; produkcja 14.12 na prośbę Krzysia)",
-        "odcinek_metricool": 468512940,
-        "shortsy_metricool": [
-          468513687,
-          468513736,
-          468513793
-        ],
-        "shortsy_daty": [
-          "2026-12-16 19:00",
-          "2026-12-17 19:00",
-          "2026-12-18 19:00"
-        ]
-      }
+   },
+   {
+    "odc": 2,
+    "tytul": "dlaczego zawsze wracasz do starych nawyków",
+    "publikacja": "2026-11-26 18:00 (automat, Metricool)",
+    "odcinek_metricool": 438601378,
+    "shortsy_metricool": [
+     438601400,
+     438601432,
+     438601476
+    ],
+    "shortsy_daty": [
+     "2026-11-27 17:30",
+     "2026-11-28 17:30",
+     "2026-11-29 17:30"
     ]
-  },
-  "przetworzone": [
-    {
-      "plik": "ElevenLabs_2026-11-22T17_24_26_yooyo_ivc_s49_sim100_v4.mp3",
-      "kanal": "ukryta-lekcja",
-      "odc": 2,
-      "data": "2026-11-23"
-    },
-    {
-      "plik": "ElevenLabs_2026-11-22T17_27_35_Oscar - Energetic & Direct_pvc_s49_sim100_v4.mp3",
-      "kanal": "bangla",
-      "odc": 2,
-      "data": "2026-11-24"
-    },
-    {
-      "plik": "ElevenLabs_2026-11-30T20_30_24_yooyo_ivc_s49_sim100_v4.mp3",
-      "kanal": "ukryta-lekcja",
-      "odc": 3,
-      "data": "2026-12-01"
-    },
-    {
-      "plik": "ElevenLabs_2026-11-30T20_32_53_Oscar - Energetic & Direct_pvc_s49_sim100_v4.mp3",
-      "kanal": "bangla",
-      "odc": 3,
-      "data": "2026-12-02"
-    },
-    {
-      "plik": "ElevenLabs_2026-12-07T19_37_13_yooyo_ivc_s49_sim100_v4.mp3",
-      "kanal": "ukryta-lekcja",
-      "odc": 4,
-      "data": "2026-12-07"
-    },
-    {
-      "plik": "ElevenLabs_2026-12-07T19_41_09_Oscar - Energetic & Direct_pvc_s49_sim100_v4.mp3",
-      "kanal": "bangla",
-      "odc": 4,
-      "data": "2026-12-07"
-    },
-    {
-      "plik": "ElevenLabs_2026-12-10T19_55_47_yooyo_ivc_s50_sim75_v4.mp3",
-      "kanal": "ukryta-lekcja",
-      "odc": 5,
-      "data": "2026-12-10"
-    },
-    {
-      "plik": "ElevenLabs_2026-12-10T19_59_55_Oscar - Energetic & Direct_pvc_s50_sim75_v4.mp3",
-      "kanal": "bangla",
-      "odc": 5,
-      "data": "2026-12-10"
-    },
-    {
-      "plik": "ElevenLabs_2026-12-14T21_06_15_yooyo_ivc_s50_sim75_v4.mp3",
-      "kanal": "ukryta-lekcja",
-      "odc": 6,
-      "data": "2026-12-14"
-    },
-    {
-      "plik": "ElevenLabs_2026-12-14T21_08_29_Oscar - Energetic & Direct_pvc_s50_sim75_v4.mp3",
-      "kanal": "bangla",
-      "odc": 6,
-      "data": "2026-12-14"
-    }
+   },
+   {
+    "odc": 3,
+    "tytul": "dlaczego innym dajesz świetne rady, a sobie żadnych",
+    "publikacja": "2026-12-03 18:00 (automat, Metricool)",
+    "odcinek_metricool": 449115201,
+    "shortsy_metricool": [
+     449115532,
+     449115564,
+     449115592
+    ],
+    "shortsy_daty": [
+     "2026-12-04 17:30",
+     "2026-12-05 17:30",
+     "2026-12-06 17:30"
+    ]
+   },
+   {
+    "odc": 4,
+    "tytul": "dlaczego zapominasz, po co wszedłeś do pokoju",
+    "publikacja": "2026-12-08 18:00 (automat, Metricool; produkcja 7.12 na prośbę Krzysia)",
+    "odcinek_metricool": 458391729,
+    "shortsy_metricool": [
+     458392419,
+     458392442,
+     458392473
+    ],
+    "shortsy_daty": [
+     "2026-12-09 17:30",
+     "2026-12-10 17:30",
+     "2026-12-11 17:30"
+    ]
+   },
+   {
+    "odc": 5,
+    "tytul": "dlaczego wydaje ci się, że wszyscy na ciebie patrzą",
+    "publikacja": "2026-12-11 18:00 (automat, Metricool)",
+    "odcinek_metricool": 463013539,
+    "shortsy_metricool": [
+     463013833,
+     463013853,
+     463013880
+    ],
+    "shortsy_daty": [
+     "2026-12-12 17:30",
+     "2026-12-13 17:30",
+     "2026-12-14 17:30"
+    ]
+   },
+   {
+    "odc": 6,
+    "tytul": "dlaczego zapominasz to, czego się uczyłeś",
+    "publikacja": "2026-12-15 18:00 (automat, Metricool; produkcja 14.12 na prośbę Krzysia)",
+    "odcinek_metricool": 468512817,
+    "shortsy_metricool": [
+     468513566,
+     468513612,
+     468513645
+    ],
+    "shortsy_daty": [
+     "2026-12-16 17:30",
+     "2026-12-17 17:30",
+     "2026-12-18 17:30"
+    ]
+   },
+   {
+    "odc": 7,
+    "tytul": "dlaczego nie umiesz posiedzieć 10 minut bez telefonu",
+    "publikacja": "2026-12-22 18:00 (automat, Metricool)",
+    "odcinek_metricool": 479488821,
+    "shortsy_metricool": [
+     479489103,
+     479489129,
+     479489165
+    ],
+    "shortsy_daty": [
+     "2026-12-23 17:30",
+     "2026-12-24 17:30",
+     "2026-12-25 17:30"
+    ]
+   }
   ]
+ },
+ "bangla": {
+  "blogId": "8252917",
+  "glos": "„Oscar – Energetic, Direct”, Eleven v4",
+  "sloty_odcinka": "wtorek i piątek 18:00 (od 6.12.2026, ≥ 2 h po utworzeniu posta)",
+  "sloty_shortsow": "19:00: po wtorku śr/czw/pt, po piątku sob/nd/pn",
+  "oczekuje": null,
+  "odcinki": [
+   {
+    "odc": 1,
+    "tytul": "Ten polski kapral pił piwo, jadł papierosy i był niedźwiedziem",
+    "publikacja": "2026-11-21 (wrzucony ręcznie)",
+    "shortsy_metricool": [
+     436988100,
+     436988147,
+     436988191
+    ]
+   },
+   {
+    "odc": 2,
+    "tytul": "Ten facet sprzedał Wieżę Eiffla. Dwa razy.",
+    "publikacja": "2026-11-28 18:00 (automat, Metricool; zaakceptowane przez Krzysia 24.11)",
+    "odcinek_metricool": 440627115,
+    "shortsy_metricool": [
+     440627130,
+     440627142,
+     440627158
+    ],
+    "shortsy_daty": [
+     "2026-11-29 19:00",
+     "2026-11-30 19:00",
+     "2026-12-01 19:00"
+    ]
+   },
+   {
+    "odc": 3,
+    "tytul": "Australia wypowiedziała wojnę ptakom. I przegrała.",
+    "publikacja": "2026-12-05 18:00 (automat, Metricool)",
+    "odcinek_metricool": 450712246,
+    "shortsy_metricool": [
+     450712671,
+     450712696,
+     450712718
+    ],
+    "shortsy_daty": [
+     "2026-12-06 19:00",
+     "2026-12-07 19:00",
+     "2026-12-08 19:00"
+    ]
+   },
+   {
+    "odc": 4,
+    "tytul": "USA i Wielka Brytania prawie poszły na wojnę. O świnię.",
+    "publikacja": "2026-12-08 18:00 (automat, Metricool; produkcja 7.12 na prośbę Krzysia)",
+    "odcinek_metricool": 458391783,
+    "shortsy_metricool": [
+     458392507,
+     458392528,
+     458392562
+    ],
+    "shortsy_daty": [
+     "2026-12-09 19:00",
+     "2026-12-10 19:00",
+     "2026-12-11 19:00"
+    ]
+   },
+   {
+    "odc": 5,
+    "tytul": "Ukradli Mona Lisę. I dopiero wtedy stała się sławna.",
+    "publikacja": "2026-12-11 18:00 (automat, Metricool)",
+    "odcinek_metricool": 463026915,
+    "shortsy_metricool": [
+     463026942,
+     463026962,
+     463027002
+    ],
+    "shortsy_daty": [
+     "2026-12-12 19:00",
+     "2026-12-13 19:00",
+     "2026-12-14 19:00"
+    ]
+   },
+   {
+    "odc": 6,
+    "tytul": "Ten kogut żył półtora roku bez głowy. I został gwiazdą.",
+    "publikacja": "2026-12-15 18:00 (automat, Metricool; produkcja 14.12 na prośbę Krzysia)",
+    "odcinek_metricool": 468512940,
+    "shortsy_metricool": [
+     468513687,
+     468513736,
+     468513793
+    ],
+    "shortsy_daty": [
+     "2026-12-16 19:00",
+     "2026-12-17 19:00",
+     "2026-12-18 19:00"
+    ]
+   },
+   {
+    "odc": 7,
+    "tytul": "Całe miasto tańczyło. I nie mogło przestać.",
+    "publikacja": "2026-12-22 18:00 (automat, Metricool)",
+    "odcinek_metricool": 479503845,
+    "shortsy_metricool": [
+     479504097,
+     479504120,
+     479504155
+    ],
+    "shortsy_daty": [
+     "2026-12-23 19:00",
+     "2026-12-24 19:00",
+     "2026-12-25 19:00"
+    ]
+   }
+  ]
+ },
+ "przetworzone": [
+  {
+   "plik": "ElevenLabs_2026-11-22T17_24_26_yooyo_ivc_s49_sim100_v4.mp3",
+   "kanal": "ukryta-lekcja",
+   "odc": 2,
+   "data": "2026-11-23"
+  },
+  {
+   "plik": "ElevenLabs_2026-11-22T17_27_35_Oscar - Energetic & Direct_pvc_s49_sim100_v4.mp3",
+   "kanal": "bangla",
+   "odc": 2,
+   "data": "2026-11-24"
+  },
+  {
+   "plik": "ElevenLabs_2026-11-30T20_30_24_yooyo_ivc_s49_sim100_v4.mp3",
+   "kanal": "ukryta-lekcja",
+   "odc": 3,
+   "data": "2026-12-01"
+  },
+  {
+   "plik": "ElevenLabs_2026-11-30T20_32_53_Oscar - Energetic & Direct_pvc_s49_sim100_v4.mp3",
+   "kanal": "bangla",
+   "odc": 3,
+   "data": "2026-12-02"
+  },
+  {
+   "plik": "ElevenLabs_2026-12-07T19_37_13_yooyo_ivc_s49_sim100_v4.mp3",
+   "kanal": "ukryta-lekcja",
+   "odc": 4,
+   "data": "2026-12-07"
+  },
+  {
+   "plik": "ElevenLabs_2026-12-07T19_41_09_Oscar - Energetic & Direct_pvc_s49_sim100_v4.mp3",
+   "kanal": "bangla",
+   "odc": 4,
+   "data": "2026-12-07"
+  },
+  {
+   "plik": "ElevenLabs_2026-12-10T19_55_47_yooyo_ivc_s50_sim75_v4.mp3",
+   "kanal": "ukryta-lekcja",
+   "odc": 5,
+   "data": "2026-12-10"
+  },
+  {
+   "plik": "ElevenLabs_2026-12-10T19_59_55_Oscar - Energetic & Direct_pvc_s50_sim75_v4.mp3",
+   "kanal": "bangla",
+   "odc": 5,
+   "data": "2026-12-10"
+  },
+  {
+   "plik": "ElevenLabs_2026-12-14T21_06_15_yooyo_ivc_s50_sim75_v4.mp3",
+   "kanal": "ukryta-lekcja",
+   "odc": 6,
+   "data": "2026-12-14"
+  },
+  {
+   "plik": "ElevenLabs_2026-12-14T21_08_29_Oscar - Energetic & Direct_pvc_s50_sim75_v4.mp3",
+   "kanal": "bangla",
+   "odc": 6,
+   "data": "2026-12-14"
+  },
+  {
+   "plik": "ElevenLabs_2026-12-21T22_18_47_yooyo_ivc_s50_sim75_v4.mp3",
+   "kanal": "ukryta-lekcja",
+   "odc": 7,
+   "data": "2026-12-22"
+  },
+  {
+   "plik": "ElevenLabs_2026-12-21T22_20_45_Oscar - Energetic & Direct_pvc_s50_sim75_v4.mp3",
+   "kanal": "bangla",
+   "odc": 7,
+   "data": "2026-12-22"
+  }
+ ]
 }
