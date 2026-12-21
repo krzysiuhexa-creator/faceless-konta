@@ -1,0 +1,454 @@
+{
+ "date": "2026-12-21",
+ "posts": [
+  {
+   "type": "mm_carousel",
+   "slug": "avengers-rekord-kin",
+   "time": "08:30",
+   "pl": {
+    "tag": "BIZNES",
+    "date": "21.12.2026",
+    "src": "Źródła: The Numbers, Variety, TheWrap, Spokesman-Review",
+    "caption": "Nowy film Disneya zarobił w weekend ok. 975 mln $ 🎬💰\n\n„Avengers: Doomsday” miał w USA i Kanadzie otwarcie za ok. 365 mln $. Jeśli poniedziałkowe dane to potwierdzą, pobije rekord filmu „Spider-Man: Brand New Day” (ok. 360 mln $).\n\nNa świecie to drugie największe otwarcie w historii, po „Avengers: Endgame” (ok. 1,22 mld $). Liczby nie uwzględniają inflacji.\n\n„Diuna: Część trzecia” wystartowała w ten sam weekend: ok. 78 mln $ w USA i Kanadzie, ok. 181 mln $ na świecie. Wszystkie filmy razem zarobiły w Ameryce Północnej ponad 460 mln $, też rekordowo.\n\nTo szacunki studiów z niedzieli, ostateczne wyniki mogą się trochę różnić.\n\nNa który film idziesz? 👇\n\nŹródła: The Numbers, Variety, TheWrap, The Spokesman-Review, ecoustics\nInformacja, nie porada inwestycyjna.\n\n#disney #kino #biznes #avengers #boxoffice",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "DISNEY",
+      "title": "Avengers z rekordowym weekendem w kinach USA",
+      "big": "975&nbsp;mln",
+      "big_label": "dolarów: otwarcie na całym świecie, szacunek",
+      "down": false
+     },
+     {
+      "kind": "bars",
+      "title": "Otwarcie w USA i Kanadzie",
+      "a_label": "„Spider-Man”, 2026",
+      "a_value": "≈360 mln $",
+      "a": 360.1,
+      "b_label": "„Avengers”, 2026",
+      "b_value": "≈365 mln $",
+      "b": 365,
+      "note": "To szacunek z niedzieli. Jeśli dokładne dane go potwierdzą, będzie rekord."
+     },
+     {
+      "kind": "bullets",
+      "title": "A na całym świecie?",
+      "items": [
+       "„Avengers: Doomsday”: <b>ok. 975 mln $</b>",
+       "Więcej miało tylko „Avengers: Endgame”: ok. 1,22 mld $",
+       "Liczby nie uwzględniają inflacji"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "A co z „Diuną”?",
+      "items": [
+       "Trzecia część wystartowała w ten sam weekend",
+       "USA i Kanada: ok. 78 mln $",
+       "Cały świat: ok. 181 mln $"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Produkcja „Doomsday” kosztowała podobno <b>ok. 400&nbsp;mln&nbsp;$</b>, bez reklamy. Kina dostają część z biletów, więc liczą się też kolejne tygodnie."
+     }
+    ]
+   },
+   "en": {
+    "tag": "BUSINESS",
+    "date": "Dec 21, 2026",
+    "src": "Sources: The Numbers, Variety, TheWrap, Spokesman-Review",
+    "caption": "Disney's new movie made about $975M in one weekend 🎬💰\n\n“Avengers: Doomsday” opened to about $365M in the US and Canada. If Monday's final numbers confirm it, that beats the record set by “Spider-Man: Brand New Day” (about $360M).\n\nWorldwide, it's the second-biggest opening ever, behind “Avengers: Endgame” (about $1.22B). Figures are not adjusted for inflation.\n\n“Dune: Part Three” opened the same weekend: about $78M in the US and Canada, about $181M worldwide. All movies together made more than $460M in North America, also a record.\n\nThese are Sunday studio estimates, so final results may differ slightly.\n\nWhich one are you seeing? 👇\n\nSources: The Numbers, Variety, TheWrap, The Spokesman-Review, ecoustics\nInformation, not financial advice.\n\n#disney #movies #business #avengers #boxoffice",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "DISNEY",
+      "title": "Avengers heads for a record US opening weekend",
+      "big": "≈$975M",
+      "big_label": "worldwide opening, estimate",
+      "down": false
+     },
+     {
+      "kind": "bars",
+      "title": "US and Canada opening",
+      "a_label": "“Spider-Man”, 2026",
+      "a_value": "≈$360M",
+      "a": 360.1,
+      "b_label": "“Avengers”, 2026",
+      "b_value": "≈$365M",
+      "b": 365,
+      "note": "A Sunday estimate. If the final numbers confirm it, it's a new record."
+     },
+     {
+      "kind": "bullets",
+      "title": "And worldwide?",
+      "items": [
+       "“Avengers: Doomsday”: <b>about $975M</b>",
+       "Only “Avengers: Endgame” opened bigger: about $1.22B",
+       "Figures are not adjusted for inflation"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "What about “Dune”?",
+      "items": [
+       "Part Three opened the same weekend",
+       "US and Canada: about $78M",
+       "Worldwide: about $181M"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "“Doomsday” reportedly cost <b>about $400M</b> to make, before marketing. Theaters keep a share of ticket sales, so the next weeks matter too."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "koszyk-wigilijny-2026",
+   "time": "12:00",
+   "pl": {
+    "tag": "GOSPODARKA",
+    "date": "21.12.2026",
+    "src": "Źródła: PanParagon (RMF24, WP), Provident (PAP, TVN24)",
+    "caption": "Wigilijny koszyk droższy o 5,8%. Prawie całą podwyżkę zrobił karp 🐟\n\nAplikacja PanParagon porównała ceny 12 produktów z paragonów z 1–16 grudnia. Koszyk kosztuje 154,11 zł, rok temu 145,65 zł.\n\nKilogram karpia: 64,90 zł, czyli o 10 zł więcej. Z 12 produktów podrożały tylko trzy: karp, migdały i mąka. Sześć potaniało, najmocniej cukier (o prawie 11%). Uwaga: w drugiej połowie grudnia sklepy często robią promocje na karpia.\n\nA całe święta? W październikowym badaniu Providenta Polacy planowali wydać średnio 1410 zł, w tym 481 zł na prezenty. To o 186 zł mniej na prezenty niż rok temu.\n\nU ciebie karp jest obowiązkowy? 👇\n\nŹródła: PanParagon (RMF24, WP Kuchnia, Dziennik Łódzki, SilesiON), Barometr Providenta (PAP, TVN24)\nInformacja, nie porada inwestycyjna.\n\n#swieta #ceny #wigilia #gospodarka #finanse",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "ŚWIĘTA 2026",
+      "title": "Wigilijny koszyk podrożał. Winny głównie karp",
+      "big": "+5,8%",
+      "big_label": "koszyk 12 produktów, rok do roku",
+      "down": true
+     },
+     {
+      "kind": "bars",
+      "title": "Kilogram karpia",
+      "a_label": "grudzień 2025",
+      "a_value": "54,90 zł",
+      "a": 54.9,
+      "b_label": "grudzień 2026",
+      "b_value": "64,90 zł",
+      "b": 64.9,
+      "note": "Mediana z paragonów z 1–16 grudnia. Przed samymi świętami bywają promocje."
+     },
+     {
+      "kind": "bullets",
+      "title": "Nie wszystko drożeje",
+      "items": [
+       "Cukier: <b>o prawie 11% taniej</b>",
+       "Kapusta kiszona: o ponad 7% taniej",
+       "Śledzie, rodzynki, masa makowa: bez zmian",
+       "Drożej: karp, migdały i mąka"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "A całe święta?",
+      "text": "Polacy planowali wydać średnio <b>1410&nbsp;zł</b>, z tego 481 zł na prezenty. Na prezenty o 186 zł mniej niż rok temu (badanie Providenta)."
+     }
+    ]
+   },
+   "en": {
+    "tag": "ECONOMY",
+    "date": "Dec 21, 2026",
+    "src": "Sources: PanParagon (RMF24, WP), Provident (PAP, TVN24)",
+    "caption": "Poland's Christmas Eve basket costs 5.8% more. Almost all of it is the carp 🐟\n\nCarp is the classic Polish Christmas Eve dish. The PanParagon app compared receipt prices of 12 products from Dec 1–16. The basket costs 154.11 zł, up from 145.65 zł a year ago.\n\nA kilo of carp: 64.90 zł, up 10 zł. Only three of the 12 products got more expensive: carp, almonds and flour. Six got cheaper, led by sugar (down almost 11%). Note: stores often discount carp in the second half of December.\n\nAnd the whole holiday? In an October survey by Provident, Poles planned to spend 1,410 zł on average, including 481 zł on gifts. That's 186 zł less on gifts than last year.\n\nWhat's the must-have dish on your holiday table? 👇\n\nSources: PanParagon (RMF24, WP Kuchnia, Dziennik Łódzki, SilesiON), Provident Barometer (PAP, TVN24)\nInformation, not financial advice.\n\n#christmas #prices #poland #economy #inflation",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "CHRISTMAS IN POLAND",
+      "title": "The Christmas Eve basket costs more. Blame the carp",
+      "big": "+5.8%",
+      "big_label": "12-product basket, year over year",
+      "down": true
+     },
+     {
+      "kind": "bars",
+      "title": "A kilo of carp",
+      "a_label": "Dec 2025",
+      "a_value": "54.90 zł",
+      "a": 54.9,
+      "b_label": "Dec 2026",
+      "b_value": "64.90 zł",
+      "b": 64.9,
+      "note": "Median from Dec 1–16 receipts. Stores often run deals right before Christmas."
+     },
+     {
+      "kind": "bullets",
+      "title": "Not everything went up",
+      "items": [
+       "Sugar: <b>almost 11% cheaper</b>",
+       "Sauerkraut: over 7% cheaper",
+       "Herring, raisins, poppy seed filling: no change",
+       "Up: carp, almonds and flour"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "And the whole holiday?",
+      "text": "Poles planned to spend <b>1,410&nbsp;zł</b> on average, 481 zł of it on gifts. That's 186 zł less on gifts than last year (Provident survey)."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_numbers",
+   "slug": "btc-tydzien-na-minusie",
+   "time": "15:30",
+   "pl": {
+    "tag": "KRYPTO",
+    "date": "21.12.2026",
+    "kicker": "BITCOIN W LICZBACH",
+    "value": "≈46,1&nbsp;tys.&nbsp;$",
+    "value_label": "poniedziałek 21.12, ok. 3:00 czasu polskiego",
+    "chart": {
+     "points": [
+      47600,
+      42450,
+      46100
+     ],
+     "labels": [
+      "tydzień temu",
+      "dołek 16.12",
+      "dziś"
+     ]
+    },
+    "rows": [
+     [
+      "cały tydzień 14–20.12",
+      "ok. −2,4%",
+      "dn"
+     ],
+     [
+      "Ethereum",
+      "≈1 540 $",
+      ""
+     ],
+     [
+      "opcje wygasające 25.12 (Deribit)",
+      "≈9,7 mld $",
+      ""
+     ]
+    ],
+    "src": "Źródła: KuCoin, Trading Economics, FinanceFeeds, CryptoTicker",
+    "caption": "Bitcoin zamknął tydzień na minusie, choć mocno odbił od dołka 🪙\n\nTydzień zaczął przy ok. 47 600 $, w środę spadł do ok. 42 450 $, a skończył przy ok. 46 400 $. To ok. −2,4% (nasze wyliczenie). W poniedziałek ok. 3:00 czasu polskiego kosztował ok. 46 100 $.\n\nCo dalej w kalendarzu? W piątek 25.12 o 9:00 czasu polskiego na giełdzie Deribit wygasają opcje na ok. 210 tys. bitcoinów, warte ok. 9,7 mld $. Przy tak dużych terminach kurs bywa nerwowy, ale to nie mówi, w którą stronę pójdzie.\n\nJaki kurs obstawiasz na koniec roku? 👇\n\nŹródła: KuCoin, Trading Economics, FinanceFeeds (Binance), CryptoTicker (Coinbase, Deribit), Archyde\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #krypto #btc #ethereum #rynki"
+   },
+   "en": {
+    "tag": "CRYPTO",
+    "date": "Dec 21, 2026",
+    "kicker": "BITCOIN BY THE NUMBERS",
+    "value": "≈$46.1K",
+    "value_label": "Monday, Dec 21, about 3 a.m. CET",
+    "chart": {
+     "points": [
+      47600,
+      42450,
+      46100
+     ],
+     "labels": [
+      "a week ago",
+      "Dec 16 low",
+      "today"
+     ]
+    },
+    "rows": [
+     [
+      "full week, Dec 14–20",
+      "about −2.4%",
+      "dn"
+     ],
+     [
+      "Ethereum",
+      "≈$1,540",
+      ""
+     ],
+     [
+      "options expiring Dec 25 (Deribit)",
+      "≈$9.7B",
+      ""
+     ]
+    ],
+    "src": "Sources: KuCoin, Trading Economics, FinanceFeeds, CryptoTicker",
+    "caption": "Bitcoin ends the week lower, even after a strong bounce 🪙\n\nIt started the week near $47,600, dropped to about $42,450 on Wednesday and finished near $46,400. That's about −2.4% (our math). On Monday at about 3 a.m. CET it traded near $46,100.\n\nWhat's next on the calendar? On Friday, Dec 25, at 3 a.m. ET, options on about 210,000 bitcoins, worth about $9.7B, expire on the Deribit exchange. Prices can get jumpy around expiries this big, but that doesn't tell us which way they'll go.\n\nWhat's your year-end price guess? 👇\n\nSources: KuCoin, Trading Economics, FinanceFeeds (Binance), CryptoTicker (Coinbase, Deribit), Archyde\nInformation, not financial advice.\n\n#bitcoin #crypto #btc #ethereum #markets"
+   }
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "starship-podwojne-lapanie",
+   "time": "19:30",
+   "pl": {
+    "tag": "BIZNES",
+    "date": "21.12.2026",
+    "src": "Źródła: Spaceflight Now, investingLive, TipRanks, The Next Web",
+    "caption": "SpaceX chce złapać całą rakietę. Kolejna próba startu dziś, najwcześniej o 22:00 🚀\n\nW niedzielę start Starshipa odwołano. Powód: wyciek w naziemnej instalacji, która tankuje rakietę. Nowe okno otwiera się w poniedziałek o 22:00 czasu polskiego i trwa 75 minut. Zapasowy termin to wtorek (stan na poniedziałek rano, plany mogą się zmienić).\n\nCel: wieża startowa ma złapać obie części rakiety z jednego lotu. Najpierw dolny stopień, a po ok. 22,5 godziny na orbicie górny. Tego jeszcze nikt nie zrobił. Po drodze Starship ma wypuścić 24 satelity Starlink.\n\nSpaceX jest na giełdzie. W piątek akcje kosztowały na zamknięciu 154 $.\n\nUda się tym razem? 👇\n\nŹródła: Spaceflight Now, investingLive, TipRanks, Outlook India, The Next Web\nInformacja, nie porada inwestycyjna.\n\n#spacex #starship #kosmos #technologia #biznes",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "SPACEX",
+      "title": "SpaceX znów spróbuje złapać całą rakietę. Może już dziś",
+      "big": "22:00",
+      "big_label": "najwcześniejszy start Starshipa, 21.12, czas polski",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Co się stało w niedzielę",
+      "items": [
+       "Start odwołano <b>niedługo przed odlotem</b>",
+       "Wyciek w naziemnej instalacji do tankowania",
+       "Zapasowy termin: wtorek 22.12"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Jaki jest plan",
+      "items": [
+       "Wieża ma złapać <b>oba stopnie</b> z jednego lotu",
+       "Górny ma wrócić po ok. 22,5 godziny",
+       "Po drodze: 24 satelity Starlink"
+      ],
+      "stat": "1 raz",
+      "stat_label": "tyle razy złapano dotąd górny stopień (14.11.2026)"
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Jeśli da się odzyskać <b>całą rakietę</b>, kolejne loty mogą być dużo tańsze. Na tym SpaceX opiera swój plan."
+     }
+    ]
+   },
+   "en": {
+    "tag": "BUSINESS",
+    "date": "Dec 21, 2026",
+    "src": "Sources: Spaceflight Now, investingLive, TipRanks, The Next Web",
+    "caption": "SpaceX wants to catch an entire rocket. The next try is today, 4 p.m. ET at the earliest 🚀\n\nSunday's Starship launch was called off because of a leak in the ground system that fuels the rocket. The new window opens Monday at 4 p.m. ET and lasts 75 minutes. Tuesday is the backup (as of Monday morning CET, plans may change).\n\nThe goal: the launch tower catches both parts of the rocket from a single flight. First the booster, then, after about 22.5 hours in orbit, the upper stage. Nobody has done that before. Along the way, Starship is set to release 24 Starlink satellites.\n\nSpaceX is a public company. Its stock closed at $154 on Friday.\n\nWill it work this time? 👇\n\nSources: Spaceflight Now, investingLive, TipRanks, Outlook India, The Next Web\nInformation, not financial advice.\n\n#spacex #starship #space #tech #business",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "SPACEX",
+      "title": "SpaceX will try again to catch a whole rocket, maybe today",
+      "big": "4 p.m.",
+      "big_label": "Eastern Time, Dec 21: earliest Starship launch",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "What happened Sunday",
+      "items": [
+       "The launch was called off <b>shortly before liftoff</b>",
+       "A leak in the ground fueling system",
+       "Backup date: Tuesday, Dec 22"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "The plan",
+      "items": [
+       "The tower should catch <b>both stages</b> from one flight",
+       "The upper stage returns after about 22.5 hours",
+       "On the way: 24 Starlink satellites"
+      ],
+      "stat": "Once",
+      "stat_label": "how often the upper stage has been caught (Nov 14, 2026)"
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "If the <b>whole rocket</b> can be recovered, future flights could get much cheaper. SpaceX has built its plan around that."
+     }
+    ]
+   }
+  },
+  {
+   "type": "bangla_yt",
+   "slug": "noc-rzodkiewek",
+   "time": "18:00",
+   "src": "Smithsonian, NPR, HowStuffWorks, SDP Noticias",
+   "caption": "W Meksyku 23 grudnia wszyscy patrzą na… rzodkiewki 🇲🇽🔪\n\nSerio. W mieście Oaxaca co roku jest Noc Rzodkiewek. Ludzie rzeźbią w nich szopki, tancerzy i całe sceny z historii, a potem walczą o nagrody. Pierwszy oficjalny konkurs odbył się w 1897 roku. W środę będzie edycja nr 129, z ponad setką uczestników.\n\nI to nie są takie rzodkiewki jak na kanapkę. Hoduje się je specjalnie na konkurs, a największe ważą ok. 3 kg. Jeść się ich raczej nie da 😅\n\nWedług legendy wszystko zaczęło się od dwóch zakonników, którzy znaleźli na polu zapomniane, wielkie i powykręcane rzodkiewki i zanieśli je na świąteczny targ.\n\nCo by było u nas? Noc Buraka? 👇\n\nŹródła: Smithsonian Magazine, NPR, HowStuffWorks, SDP Noticias, Wikipedia\n\nObserwuj @niewiemalebangla i zajrzyj na kanał „Nie wiem, ale bangla” na YouTube.\n\n#ciekawostki #meksyk #swieta #dziwnehistorie #niewiemalebangla",
+   "slides": [
+    {
+     "head": "Noc Rzodkiewek",
+     "sub": "święto, które naprawdę istnieje",
+     "chip": "dziwne historie",
+     "cards": [
+      [
+       "🇲🇽",
+       "Meksyk"
+      ],
+      [
+       "🔪",
+       "rzeźbienie"
+      ],
+      [
+       "🏆",
+       "nagrody"
+      ]
+     ],
+     "stamp": "serio"
+    },
+    {
+     "head": "O co chodzi?",
+     "chip": "zasady",
+     "list": [
+      [
+       "📅",
+       "Co roku <b>23 grudnia</b> w mieście Oaxaca"
+      ],
+      [
+       "🔪",
+       "Ludzie rzeźbią w <b>rzodkiewkach</b>"
+      ],
+      [
+       "🎄",
+       "Szopki, tancerze, sceny z historii"
+      ],
+      [
+       "🏆",
+       "Najlepsi dostają <b>nagrody</b>"
+      ]
+     ]
+    },
+    {
+     "head": "To nie są zwykłe rzodkiewki",
+     "chip": "liczba",
+     "big": "3 kg",
+     "big_label": "tyle mogą ważyć największe",
+     "note": "hodowane tylko na konkurs"
+    },
+    {
+     "head": "Skąd ten pomysł?",
+     "chip": "tło",
+     "list": [
+      [
+       "🥬",
+       "Rolnicy rzeźbili je, żeby <b>przyciągnąć klientów</b> na targu"
+      ],
+      [
+       "👀",
+       "Legenda: dwaj zakonnicy znaleźli na polu <b>„potwory”</b>"
+      ],
+      [
+       "📜",
+       "Oficjalny konkurs jest od <b>1897</b> roku"
+      ]
+     ]
+    },
+    {
+     "head": "Jest jeden haczyk",
+     "chip": "usterka",
+     "paper_kicker": "problem każdego rzeźbiarza",
+     "paper": "Rzodkiewka <b>szybko więdnie</b>. Dzieło trzeba ciągle polewać wodą."
+    },
+    {
+     "head": "Wyślij to komuś",
+     "cta": "kto z jedzenia zrobi <b>dzieło sztuki</b>",
+     "cta_small": "albo chociaż kanapkę (chyba)"
+    }
+   ]
+  }
+ ]
+}
