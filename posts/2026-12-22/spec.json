@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-22",
+ "posts": [
+  {"type": "mm_carousel", "slug": "wall-street-4-sesje", "time": "08:30",
+   "pl": {"tag": "GIEŁDA", "date": "22.12.2026", "src": "Źródła: AP, The Company Chronicle, Eurasia Business News, SEC",
+     "caption": "Wall Street rośnie czwarty dzień z rzędu 📈\n\nW poniedziałek S&P 500 zyskał 0,66% i zamknął się na poziomie 7349 pkt. Dow Jones poszedł w górę o 0,45%, a Nasdaq o 0,52%.\n\nNajmocniej w S&P 500 urósł General Motors: +7,4% (m.in. po wejściu do indeksu Nasdaq-100). Capital One ogłosił przejęcie serwisu Cars.com za 17 $ za akcję, czyli ok. 993 mln $.\n\nAle jest też druga strona: rentowność 10-letnich obligacji USA wróciła powyżej 5%, pierwszy raz od 8 grudnia. Gdy rosną odsetki od obligacji, akcje mają mocniejszą konkurencję.\n\nPrzetrwa ta seria do świąt? 👇\n\nŹródła: AP, The Company Chronicle, Eurasia Business News, Capital One (SEC)\nInformacja, nie porada inwestycyjna.\n\n#wallstreet #gielda #sp500 #akcje #rynki",
+     "slides": [
+      {"kind": "cover", "kicker": "WALL STREET", "title": "Czwarta sesja wzrostów z rzędu w USA", "big": "+0,66%", "big_label": "S&P 500 w poniedziałek 21.12", "down": false},
+      {"kind": "bullets", "title": "Poniedziałek w liczbach", "items": ["S&P 500: <b>7349,16 pkt</b> (+0,66%)", "Dow Jones: 49&nbsp;799,83 pkt (+0,45%)", "Nasdaq: 25&nbsp;017,28 pkt (+0,52%)"]},
+      {"kind": "bullets", "title": "Kto się wyróżnił", "items": ["General Motors: <b>+7,4%</b>, m.in. po wejściu do Nasdaq-100", "Capital One kupuje Cars.com za ok. 993 mln $", "To 17 $ za akcję, w gotówce"]},
+      {"kind": "why", "title": "Na co uważać", "text": "Rentowność 10-letnich obligacji USA wróciła powyżej <b>5%</b>, pierwszy raz od 8 grudnia. Wyższe odsetki to mocniejsza konkurencja dla akcji."}
+     ]},
+   "en": {"tag": "STOCKS", "date": "Dec 22, 2026", "src": "Sources: AP, The Company Chronicle, Eurasia Business News, SEC",
+     "caption": "Wall Street is up four days in a row 📈\n\nOn Monday the S&P 500 gained 0.66% to close at 7,349. The Dow rose 0.45% and the Nasdaq 0.52%.\n\nThe top S&P 500 gainer was General Motors: +7.4% (partly after joining the Nasdaq-100). Capital One announced a deal to buy Cars.com for $17 a share, about $993M.\n\nThe other side: the 10-year Treasury yield climbed back above 5% for the first time since Dec 8. When bonds pay more, stocks face tougher competition.\n\nWill the streak last until Christmas? 👇\n\nSources: AP, The Company Chronicle, Eurasia Business News, Capital One (SEC)\nInformation, not financial advice.\n\n#wallstreet #stocks #sp500 #investing #markets",
+     "slides": [
+      {"kind": "cover", "kicker": "WALL STREET", "title": "US stocks rise for a fourth straight session", "big": "+0.66%", "big_label": "S&P 500 on Monday, Dec 21", "down": false},
+      {"kind": "bullets", "title": "Monday by the numbers", "items": ["S&P 500: <b>7,349.16</b> (+0.66%)", "Dow: 49,799.83 (+0.45%)", "Nasdaq: 25,017.28 (+0.52%)"]},
+      {"kind": "bullets", "title": "Standouts", "items": ["General Motors: <b>+7.4%</b>, partly after joining the Nasdaq-100", "Capital One is buying Cars.com for about $993M", "That's $17 a share, in cash"]},
+      {"kind": "why", "title": "What to watch", "text": "The 10-year Treasury yield is back above <b>5%</b> for the first time since Dec 8. Higher bond yields mean tougher competition for stocks."}
+     ]}},
+
+  {"type": "mm_carousel", "slug": "starship-booster-zlapany", "time": "12:00",
+   "pl": {"tag": "BIZNES", "date": "22.12.2026", "src": "Źródła: Spaceflight Now, Engadget, FlightGlobal, Yahoo Finance",
+     "caption": "Połowa planu SpaceX już się udała. Druga część dziś wieczorem 🚀\n\nStarship wystartował w poniedziałek ok. 22:00 czasu polskiego. Ok. 6 minut po starcie wieża złapała ramionami dolny stopień rakiety (booster Super Heavy). Po drodze Starship wypuścił 24 satelity Starlink.\n\nGórny stopień krąży wokół Ziemi. Ma wrócić dziś wieczorem czasu polskiego i też ma zostać złapany przez wieżę, ale tylko jeśli wszystko będzie w porządku. Inaczej SpaceX posadzi go w oceanie.\n\nJeśli się uda, będzie to pierwsze odzyskanie całej rakiety orbitalnej. W listopadzie wyszło na odwrót: wieża złapała górny stopień, a booster wpadł do Zatoki Meksykańskiej.\n\nTrzymasz kciuki? 👇\n\nŹródła: Spaceflight Now, Engadget, FlightGlobal, Yahoo Finance\nInformacja, nie porada inwestycyjna.\n\n#spacex #starship #kosmos #technologia #biznes",
+     "slides": [
+      {"kind": "cover", "kicker": "SPACEX", "title": "Wieża złapała booster. Górny stopień wraca dziś", "big": "1 z 2", "big_label": "części Starshipa już złapane", "down": false},
+      {"kind": "bullets", "title": "Co się udało", "items": ["Start: poniedziałek, ok. 22:00 czasu polskiego", "Wieża złapała booster <b>ok. 6 min po starcie</b>", "Na orbitę trafiły 24 satelity Starlink"]},
+      {"kind": "bullets", "title": "Co dalej", "items": ["Górny stopień krąży wokół Ziemi", "Powrót: <b>dziś wieczorem</b> czasu polskiego", "Chwyt tylko, gdy wszystko będzie w porządku"]},
+      {"kind": "why", "title": "Dlaczego to ważne", "text": "Jeśli się uda, to <b>pierwsze odzyskanie całej rakiety</b> orbitalnej. W listopadzie było na odwrót: złapano górny stopień, a booster wpadł do morza."}
+     ]},
+   "en": {"tag": "BUSINESS", "date": "Dec 22, 2026", "src": "Sources: Spaceflight Now, Engadget, FlightGlobal, Yahoo Finance",
+     "caption": "Half of SpaceX's plan has worked. The second half comes later today 🚀\n\nStarship lifted off on Monday shortly after 4 p.m. ET. About 6 minutes later, the launch tower caught the Super Heavy booster with its arms. Along the way, Starship released 24 Starlink satellites.\n\nThe upper stage is still orbiting Earth. It's due back about 21–22.5 hours after launch, and SpaceX plans to catch it with the tower too, but only if everything looks good. Otherwise it will splash down in the ocean.\n\nIf it works, it will be the first full recovery of an orbital rocket. In November it went the other way: the tower caught the upper stage, but the booster ended up in the Gulf of Mexico.\n\nFingers crossed? 👇\n\nSources: Spaceflight Now, Engadget, FlightGlobal, Yahoo Finance\nInformation, not financial advice.\n\n#spacex #starship #space #tech #business",
+     "slides": [
+      {"kind": "cover", "kicker": "SPACEX", "title": "The tower caught the booster. The upper stage is next", "big": "1 of 2", "big_label": "Starship stages caught so far", "down": false},
+      {"kind": "bullets", "title": "What worked", "items": ["Liftoff: Monday, shortly after 4 p.m. ET", "Booster caught <b>about 6 min after launch</b>", "24 Starlink satellites reached orbit"]},
+      {"kind": "bullets", "title": "What's next", "items": ["The upper stage is still in orbit", "Return: <b>about 21–22.5 hours</b> after launch", "A catch only if everything looks good"]},
+      {"kind": "why", "title": "Why it matters", "text": "Success would mean the <b>first full recovery</b> of an orbital rocket. In November it was the reverse: the upper stage was caught, the booster was lost at sea."}
+     ]}},
+
+  {"type": "mm_numbers", "slug": "btc-dwa-lata-strat", "time": "15:30",
+   "pl": {"tag": "KRYPTO", "date": "22.12.2026", "mood": "down", "kicker": "BITCOIN W LICZBACH", "value": "≈45,5&nbsp;tys.&nbsp;$", "value_label": "wtorek 22.12, ok. 3:45 czasu polskiego",
+     "chart": {"points": [87500, 45500], "labels": ["początek 2026", "dziś"]},
+     "rows": [["od początku 2026", "ok. −48%", "dn"], ["cały 2025", "−6,3%", "dn"], ["odpływ z ETF-ów, 14–18.12", "≈902 mln $", "dn"], ["Ethereum", "≈1,5 tys. $", ""]],
+     "src": "Źródła: Yahoo Finance, Coin Alert News, KuCoin, Aktualita",
+     "caption": "Bitcoin zmierza po coś, czego jeszcze nie było: dwa lata strat z rzędu 📉\n\nRok 2025 bitcoin skończył na minusie (−6,3%). Rok 2026 zaczął przy ok. 87 500 $. We wtorek ok. 3:45 czasu polskiego kosztował ok. 45 500 $, czyli ok. 48% mniej (nasze wyliczenie).\n\nŻeby 2026 skończył się na plusie, kurs musiałby w 9 dni wrócić powyżej ok. 87 500 $. Wcześniej po każdym stratnym roku, np. 2018 i 2022, przychodził rok wzrostów. To jednak historia, nie prognoza.\n\nZ amerykańskich funduszy ETF na bitcoina w tygodniu 14–18 grudnia odpłynęło ok. 902 mln $.\n\nJak myślisz, gdzie bitcoin skończy rok? 👇\n\nŹródła: Yahoo Finance, Coin Alert News, KuCoin, Aktualita (Farside, Yahoo Finance), The Company Chronicle (SoSoValue)\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #krypto #btc #ethereum #rynki"},
+   "en": {"tag": "CRYPTO", "date": "Dec 22, 2026", "mood": "down", "kicker": "BITCOIN BY THE NUMBERS", "value": "≈$45.5K", "value_label": "Tuesday, Dec 22, about 2:45 a.m. UTC",
+     "chart": {"points": [87500, 45500], "labels": ["start of 2026", "today"]},
+     "rows": [["since the start of 2026", "about −48%", "dn"], ["all of 2025", "−6.3%", "dn"], ["ETF outflows, Dec 14–18", "≈$902M", "dn"], ["Ethereum", "≈$1.5K", ""]],
+     "src": "Sources: Yahoo Finance, Coin Alert News, KuCoin, Aktualita",
+     "caption": "Bitcoin is heading for something it has never done: two losing years in a row 📉\n\nBitcoin ended 2025 down 6.3%. It started 2026 near $87,500. On Tuesday at about 2:45 a.m. UTC it traded near $45,500, about 48% lower (our math).\n\nFor 2026 to finish in the green, the price would need to get back above about $87,500 within 9 days. In the past, every losing year, like 2018 and 2022, was followed by a winning one. That's history, not a forecast.\n\nUS spot bitcoin ETFs saw about $902M in net outflows during Dec 14–18.\n\nWhere do you think bitcoin ends the year? 👇\n\nSources: Yahoo Finance, Coin Alert News, KuCoin, Aktualita (Farside, Yahoo Finance), The Company Chronicle (SoSoValue)\nInformation, not financial advice.\n\n#bitcoin #crypto #btc #ethereum #markets"}},
+
+  {"type": "mm_carousel", "slug": "przemysl-listopad-9-proc", "time": "19:30",
+   "pl": {"tag": "GOSPODARKA", "date": "22.12.2026", "src": "Źródła: GUS (Forsal, Polskie Radio, Finwire, TVN24)",
+     "caption": "Polskie fabryki mocno przyspieszyły 🏭\n\nProdukcja przemysłowa w listopadzie była o 9,0% wyższa niż rok wcześniej (GUS, dane z poniedziałku). Ekonomiści ankietowani przez PAP Biznes spodziewali się 7,5%. W październiku wynik był na lekkim minusie: −0,1%.\n\nNajmocniej urosła produkcja energii i gazu: +13,3%. Przetwórstwo przemysłowe, czyli główna część przemysłu: +8,9%.\n\nA pensje? Przeciętne wynagrodzenie w firmach wyniosło w listopadzie 9597,30 zł brutto, o 5,7% więcej niż rok temu. Ekonomiści liczyli na 5,9%. Zatrudnienie było o 0,7% niższe niż rok wcześniej.\n\nCzujesz, że w twojej branży jest więcej pracy? 👇\n\nŹródła: GUS (Forsal, Polskie Radio, Finwire, TVN24)\nInformacja, nie porada inwestycyjna.\n\n#gospodarka #polska #przemysl #wynagrodzenia #gus",
+     "slides": [
+      {"kind": "cover", "kicker": "POLSKA", "title": "Polskie fabryki mocno przyspieszyły w listopadzie", "big": "+9,0%", "big_label": "produkcja przemysłowa rok do roku", "down": false},
+      {"kind": "bullets", "title": "Więcej, niż czekano", "items": ["Prognoza ekonomistów (PAP Biznes): <b>+7,5%</b>", "Październik: −0,1% rok do roku", "Po usunięciu sezonowości: +7,3%"]},
+      {"kind": "bullets", "title": "Gdzie najmocniej", "items": ["Energia i gaz: <b>+13,3%</b>", "Przetwórstwo przemysłowe: +8,9%", "Górnictwo: +8,3%"]},
+      {"kind": "why", "title": "A pensje?", "text": "Średnia płaca w firmach: <b>9597,30&nbsp;zł</b> brutto, o 5,7% więcej niż rok temu. Ekonomiści liczyli na 5,9%. Zatrudnienie: −0,7%."}
+     ]},
+   "en": {"tag": "ECONOMY", "date": "Dec 22, 2026", "src": "Sources: Statistics Poland (Forsal, Polskie Radio, Finwire, TVN24)",
+     "caption": "Polish factories sped up sharply 🏭\n\nIndustrial output in November was 9.0% higher than a year earlier, Statistics Poland (GUS) said on Monday. Economists polled by PAP Biznes expected 7.5%. October was slightly negative: −0.1%.\n\nThe biggest jump was in energy and gas: +13.3%. Manufacturing, the core of industry: +8.9%.\n\nAnd wages? The average gross wage at Polish companies was 9,597.30 zł in November, up 5.7% from a year ago. Economists expected 5.9%. Employment was 0.7% lower than a year earlier.\n\nIs your industry getting busier? 👇\n\nSources: Statistics Poland (Forsal, Polskie Radio, Finwire, TVN24)\nInformation, not financial advice.\n\n#economy #poland #manufacturing #wages #europe",
+     "slides": [
+      {"kind": "cover", "kicker": "POLAND", "title": "Polish factories sped up sharply in November", "big": "+9.0%", "big_label": "industrial output, year over year", "down": false},
+      {"kind": "bullets", "title": "Better than expected", "items": ["Economists' forecast (PAP Biznes): <b>+7.5%</b>", "October: −0.1% year over year", "Seasonally adjusted: +7.3%"]},
+      {"kind": "bullets", "title": "Biggest gains", "items": ["Energy and gas: <b>+13.3%</b>", "Manufacturing: +8.9%", "Mining: +8.3%"]},
+      {"kind": "why", "title": "And wages?", "text": "Average gross pay at companies: <b>9,597.30&nbsp;zł</b>, up 5.7% from a year ago. Economists expected 5.9%. Employment: −0.7%."}
+     ]}},
+
+  {"type": "ukryta_yt", "slug": "efekt-posiadania", "time": "19:00",
+   "src": "Kahneman, Knetsch, Thaler, Journal of Political Economy (1990)",
+   "caption": "Dlaczego tak trudno oddać rzecz, której nie używasz? 📦\n\nTo nie sentymentalizm. Psychologowie nazywają to efektem posiadania: rzecz wydaje się cenniejsza tylko dlatego, że jest nasza. Oddanie jej mózg traktuje jak stratę, a strata boli bardziej niż taki sam zysk cieszy.\n\nDaniel Kahneman, Jack Knetsch i Richard Thaler sprawdzili to na studentach Uniwersytetu Cornella. Połowa dostała kubek z uczelnianego sklepu (6 $). Właściciele nie chcieli go oddać taniej niż za 5,25 $ (mediana). Pozostali byli gotowi zapłacić najwyżej 2,25–2,75 $. Teoria przewidywała ok. 11 transakcji, a w kolejnych rundach było ich od 1 do 4.\n\nTo nie znaczy, że trzeba wszystko wyrzucać. Tylko że słowo „moje” podbija cenę w naszej głowie.\n\nZapisz to przed świątecznymi porządkami.\n\nŹródła: Kahneman, Knetsch, Thaler, „Experimental Tests of the Endowment Effect and the Coase Theorem”, Journal of Political Economy (1990); Kahneman, Knetsch, Thaler, „Anomalies: The Endowment Effect, Loss Aversion, and Status Quo Bias”, Journal of Economic Perspectives (1991)\n\nObserwuj @ukryta.lekcja i zajrzyj na kanał „Ukryta Lekcja” na YouTube.\n\n#ukrytalekcja #psychologia #porzadki #nawyki #swieta",
+   "slides": [
+    {"title": "dlaczego trudno <em>oddać</em> starą rzecz?", "lines": ["nie używasz jej od lat.", "wyjmujesz z szafy.", "patrzysz chwilę.", "i odkładasz z powrotem."], "pose": "think"},
+    {"title": "to nie <em>sentymentalizm.</em>", "lines": ["to efekt posiadania.", "rzecz jest cenniejsza,", "bo jest twoja."], "pose": "point"},
+    {"kicker": "mechanizm", "title": "oddać = stracić", "lines": ["oddanie mózg liczy", "jak stratę.", "a strata boli bardziej", "niż taki sam <em>zysk.</em>"], "pose": "hips"},
+    {"kicker": "eksperyment, cornell", "title": "zwykły kubek z uczelni", "box": {"n": "6 $", "l": "cena w sklepie"}, "lines": ["połowa studentów", "dostała kubek.", "reszta mogła go kupić."], "pose": "point"},
+    {"title": "ile za ten kubek?", "bars": {"a": ["kupujący", "2,25–2,75 $", 2.5], "b": ["właściciele", "5,25 $", 5.25]}, "lines": ["ten sam kubek.", "około <em>dwa razy</em> droższy,", "gdy jest twój."], "pose": "wow"},
+    {"title": "handel prawie stanął", "lines": ["teoria: ok. 11 wymian.", "w praktyce: od 1 do 4.", "mało kto chciał", "<em>oddać</em> swój kubek."], "pose": "shrug"},
+    {"title": "<em>ukryta lekcja:</em>", "lines": ["nie pytaj, czy szkoda.", "zapytaj: kupić to dziś?", "jeśli nie, trzyma cię", "tylko słowo „moje”."], "pose": "wave"},
+    {"title": "wyślij to komuś,", "lines": ["kto przed świętami", "robi <em>porządki w szafie.</em>"], "pose": "wave"}
+   ]}
+ ]
+}
