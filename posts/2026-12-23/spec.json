@@ -1,0 +1,442 @@
+{
+ "date": "2026-12-23",
+ "posts": [
+  {
+   "type": "mm_carousel",
+   "slug": "wall-street-chipy-ustawa",
+   "time": "08:30",
+   "review": true,
+   "pl": {
+    "tag": "GIEŁDA",
+    "date": "23.12.2026",
+    "mood": "down",
+    "src": "Źródła: Eurasia Business News, Journal Arta, Fortune, KuCoin",
+    "caption": "Koniec serii wzrostów na Wall Street. Winne chipy 📉\n\nWe wtorek S&P 500 spadł o 0,42% do 7318 pkt, a Nasdaq o 1,08%. Dow Jones prawie bez zmian (−0,04%). S&P 500 i Nasdaq zakończyły serię czterech sesji wzrostów.\n\nPowód: Izba Reprezentantów USA jednogłośnie (331:0) przyjęła ustawę o kontroli eksportu, wcześniej przegłosowaną w Senacie. Zaostrza ona limity sprzedaży najnowocześniejszych chipów AI do Chin. Teraz decyzja należy do prezydenta Trumpa. Chiny zapowiadają odpowiedź.\n\nAkcje Nvidii spadły o 4,6%, do 134,93 $. Tego samego dnia agencja S&P Global obniżyła ocenę kredytową spółki z AA do AA-.\n\nDziś o 14:30 czasu polskiego ważne dane z USA: inflacja PCE.\n\nCo dalej z chipami? 👇\n\nŹródła: Eurasia Business News, Journal Arta, Fortune, KuCoin, Benzinga\nInformacja, nie porada inwestycyjna.\n\n#wallstreet #gielda #nvidia #chipy #rynki",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WALL STREET",
+      "title": "Chipy w dół, koniec serii wzrostów",
+      "big": "−1,08%",
+      "big_label": "Nasdaq we wtorek 22.12",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "Wtorek w liczbach",
+      "items": [
+       "S&P 500: <b>7318,07 pkt</b> (−0,42%)",
+       "Nasdaq: 24&nbsp;745,98 pkt (−1,08%)",
+       "Dow Jones: 49&nbsp;781,23 pkt (−0,04%)"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Co się stało",
+      "items": [
+       "Izba Reprezentantów: ustawa o eksporcie chipów <b>331:0</b>",
+       "Ostrzejsze limity sprzedaży chipów AI do Chin",
+       "Teraz podpis prezydenta, Chiny grożą odpowiedzią"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Nvidia pod presją",
+      "items": [
+       "Kurs: <b>−4,6%</b>, do 134,93 $",
+       "S&P Global obniżył jej ocenę kredytową",
+       "Z AA do AA-"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Na co patrzeć dziś",
+      "text": "O 14:30 czasu polskiego dane o inflacji PCE z USA. To wskaźnik, który <b>Fed</b> obserwuje najuważniej."
+     }
+    ]
+   },
+   "en": {
+    "tag": "STOCKS",
+    "date": "Dec 23, 2026",
+    "mood": "down",
+    "src": "Sources: Eurasia Business News, Journal Arta, Fortune, KuCoin",
+    "caption": "Wall Street's winning streak is over. Chips led the drop 📉\n\nOn Tuesday the S&P 500 fell 0.42% to 7,318 and the Nasdaq lost 1.08%. The Dow was nearly flat (−0.04%). The S&P 500 and Nasdaq ended four-session winning streaks.\n\nThe trigger: the US House voted 331-0 for an export control bill already passed by the Senate. It tightens limits on selling the most advanced AI chips to China. It now goes to President Trump. China has warned of countermeasures.\n\nNvidia shares fell 4.6% to $134.93. The same day S&P Global cut the company's credit rating from AA to AA-.\n\nToday at 8:30 a.m. ET: key US inflation data (PCE).\n\nWhat's next for chips? 👇\n\nSources: Eurasia Business News, Journal Arta, Fortune, KuCoin, Benzinga\nInformation, not financial advice.\n\n#wallstreet #stocks #nvidia #chips #markets",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WALL STREET",
+      "title": "Chips slide, winning streak ends",
+      "big": "−1.08%",
+      "big_label": "Nasdaq on Tuesday, Dec 22",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "Tuesday by the numbers",
+      "items": [
+       "S&P 500: <b>7,318.07</b> (−0.42%)",
+       "Nasdaq: 24,745.98 (−1.08%)",
+       "Dow: 49,781.23 (−0.04%)"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "What happened",
+      "items": [
+       "US House passed a chip export bill <b>331-0</b>",
+       "Tighter limits on AI chip sales to China",
+       "Next: Trump's signature; China warns of response"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Pressure on Nvidia",
+      "items": [
+       "Shares: <b>−4.6%</b> to $134.93",
+       "S&P Global cut its credit rating",
+       "From AA to AA-"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "What to watch today",
+      "text": "At 8:30 a.m. ET: US PCE inflation data, the gauge the <b>Fed</b> watches most closely."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "starship-cala-rakieta",
+   "time": "12:00",
+   "pl": {
+    "tag": "TECHNOLOGIA",
+    "date": "23.12.2026",
+    "src": "Źródła: Spaceflight Now, Teslarati, CNBC, Space.com",
+    "caption": "Udało się. SpaceX złapał całą rakietę 🚀\n\nWe wtorek ok. 20:46 czasu polskiego wieża w Teksasie złapała ramionami górny stopień Starshipa. Ok. 22,5 godziny po starcie. W poniedziałek, krótko po starcie, złapała dolny stopień (booster Super Heavy).\n\nTo pierwszy raz, gdy z jednego lotu odzyskano w całości rakietę orbitalną. Po drodze Starship wypuścił 24 satelity Starlink.\n\nElon Musk zapowiada, że oba stopnie polecą jeszcze raz. Kiedy – jeszcze nie wiadomo.\n\nRakieta wielokrotnego użytku to tańsze loty. Myślisz, że to zmieni rynek kosmiczny? 👇\n\nŹródła: Spaceflight Now, Teslarati, CNBC, Space.com, Stocktwits\nInformacja, nie porada inwestycyjna.\n\n#spacex #starship #kosmos #technologia #biznes",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "SPACEX",
+      "title": "Wieża złapała całego Starshipa",
+      "big": "2 z 2",
+      "big_label": "stopnie rakiety złapane przez wieżę",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Jak to wyglądało",
+      "items": [
+       "Poniedziałek: start, wieża łapie <b>booster</b>",
+       "Po drodze: <b>24 satelity</b> Starlink",
+       "Wtorek ok. 20:46: wieża łapie <b>górny stopień</b>"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Dlaczego to rekord",
+      "items": [
+       "Pierwsze odzyskanie <b>całej</b> rakiety orbitalnej",
+       "Lot nr 16, ok. 22,5 h od startu do złapania statku",
+       "Musk: oba stopnie <b>polecą znowu</b>"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Rakietę, którą da się złapać i użyć ponownie, można wysyłać <b>taniej i częściej</b>. Z całą rakietą orbitalną nikt wcześniej tego nie zrobił."
+     }
+    ]
+   },
+   "en": {
+    "tag": "TECH",
+    "date": "Dec 23, 2026",
+    "src": "Sources: Spaceflight Now, Teslarati, CNBC, Space.com",
+    "caption": "They did it. SpaceX caught the entire rocket 🚀\n\nOn Tuesday at about 2:46 p.m. ET, the tower in Texas caught Starship's upper stage with its arms, about 22.5 hours after liftoff. On Monday, shortly after launch, it caught the Super Heavy booster.\n\nIt's the first time an orbital rocket has been recovered in its entirety from one flight. Along the way, Starship released 24 Starlink satellites.\n\nElon Musk says both stages will fly again. No date yet.\n\nReusable rockets mean cheaper launches. Will this change the space business? 👇\n\nSources: Spaceflight Now, Teslarati, CNBC, Space.com, Stocktwits\nInformation, not financial advice.\n\n#spacex #starship #space #tech #business",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "SPACEX",
+      "title": "The tower caught the whole Starship",
+      "big": "2 of 2",
+      "big_label": "rocket stages caught by the tower",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "How it went",
+      "items": [
+       "Monday: launch, tower catches the <b>booster</b>",
+       "Along the way: <b>24 Starlink</b> satellites",
+       "Tuesday ~2:46 p.m. ET: tower catches the <b>ship</b>"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Why it's a first",
+      "items": [
+       "First <b>full</b> recovery of an orbital rocket",
+       "Flight 16, about 22.5 h from launch to ship catch",
+       "Musk: both stages <b>will fly again</b>"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "A rocket you can catch and reuse can fly <b>cheaper and more often</b>. No one had done it with a whole orbital rocket before."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_numbers",
+   "slug": "btc-odbicie-6-proc",
+   "time": "15:30",
+   "pl": {
+    "tag": "KRYPTO",
+    "date": "23.12.2026",
+    "kicker": "BITCOIN W LICZBACH",
+    "value": "≈47,5&nbsp;tys.&nbsp;$",
+    "value_label": "noc z 22 na 23.12 (różne giełdy)",
+    "chart": {
+     "points": [
+      87500,
+      44800,
+      47500
+     ],
+     "labels": [
+      "początek 2026",
+      "dołek we wtorek",
+      "noc na środę"
+     ]
+    },
+    "rows": [
+     [
+      "zmiana w 24 h",
+      "ok. +6%",
+      "upc"
+     ],
+     [
+      "dołek we wtorek",
+      "≈44,8 tys. $",
+      ""
+     ],
+     [
+      "od początku 2026",
+      "ok. −46%",
+      "dn"
+     ],
+     [
+      "Ethereum",
+      "≈1,5 tys. $",
+      ""
+     ]
+    ],
+    "src": "Źródła: Business Recorder, KuCoin, Eurasia Business News, Benzinga",
+    "caption": "Bitcoin odbił o ok. 6% w 24 godziny 📈\n\nWe wtorek spadał w okolice 44 800 $. W nocy na środę kosztował już ok. 47 500 $ (zależnie od giełdy 47 100–47 900 $). Ethereum: ok. 1500 $.\n\nTo dalej ok. 46% mniej niż na początku 2026 r., gdy bitcoin kosztował ok. 87 500 $ (nasze wyliczenie).\n\nDziś o 14:30 czasu polskiego dane o inflacji PCE z USA. Takie dane często ruszają też rynkiem krypto.\n\nOdbicie czy tylko chwila oddechu? 👇\n\nŹródła: Business Recorder, KuCoin, Eurasia Business News, Benzinga, Yahoo Finance\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #krypto #btc #ethereum #rynki"
+   },
+   "en": {
+    "tag": "CRYPTO",
+    "date": "Dec 23, 2026",
+    "kicker": "BITCOIN BY THE NUMBERS",
+    "value": "≈$47.5K",
+    "value_label": "overnight Dec 22–23 (various exchanges)",
+    "chart": {
+     "points": [
+      87500,
+      44800,
+      47500
+     ],
+     "labels": [
+      "start of 2026",
+      "Tuesday low",
+      "overnight"
+     ]
+    },
+    "rows": [
+     [
+      "24-hour move",
+      "about +6%",
+      "upc"
+     ],
+     [
+      "Tuesday low",
+      "≈$44.8K",
+      ""
+     ],
+     [
+      "since start of 2026",
+      "about −46%",
+      "dn"
+     ],
+     [
+      "Ethereum",
+      "≈$1.5K",
+      ""
+     ]
+    ],
+    "src": "Sources: Business Recorder, KuCoin, Eurasia Business News, Benzinga",
+    "caption": "Bitcoin bounced about 6% in 24 hours 📈\n\nOn Tuesday it dipped to around $44,800. Overnight into Wednesday it traded near $47,500 ($47,100–47,900 depending on the exchange). Ethereum: about $1,500.\n\nThat's still about 46% below the start of 2026, when bitcoin was near $87,500 (our math).\n\nToday at 8:30 a.m. ET: US PCE inflation data. Releases like this often move crypto too.\n\nReal rebound or just a breather? 👇\n\nSources: Business Recorder, KuCoin, Eurasia Business News, Benzinga, Yahoo Finance\nInformation, not financial advice.\n\n#bitcoin #crypto #btc #ethereum #markets"
+   }
+  },
+  {
+   "type": "bangla_yt",
+   "slug": "taniec-1518-skrot",
+   "time": "18:00",
+   "review": true,
+   "src": "Public Domain Review, History.com, Nat Geo",
+   "caption": "Strasburg, lipiec 1518. Kobieta wychodzi przed dom i zaczyna tańczyć. Bez muzyki i bez powodu 💃\n\nTańczy kilka dni. Po tygodniu tańczy już ponad 30 osób, a po miesiącu, według kroniki, dotkniętych jest ok. 400. Lekarze uznają, że to „gorąca krew”, i zalecają… tańczyć dalej. Miasto oddaje sale cechów, stawia scenę na targu i płaci muzykom.\n\nCo to było? Najpopularniejsza teoria mówi o masowej chorobie psychogennej, ale pewności nie ma do dziś.\n\nCały odcinek: kanał „Nie wiem, ale bangla” na YouTube. Jest w nim święty Wit, czerwone buty i spór o sporysz.\n\nWyślij to komuś, kto na każdym weselu mówi „jeszcze jedna piosenka i idziemy” 👇\n\nŹródła: The Public Domain Review (John Waller), History.com, Discover Magazine, National Geographic, Smithsonian Magazine\n\nObserwuj @niewiemalebangla i zajrzyj na kanał „Nie wiem, ale bangla” na YouTube.\n\n#historia #ciekawostki #dziwnehistorie #tańczącaplaga #niewiemalebangla",
+   "slides": [
+    {
+     "head": "Całe miasto tańczyło",
+     "sub": "i nie mogło przestać",
+     "chip": "dziwne historie",
+     "cards": [
+      [
+       "🏰",
+       "Strasburg, 1518"
+      ],
+      [
+       "💃",
+       "bez muzyki"
+      ],
+      [
+       "🥁",
+       "orkiestra od miasta"
+      ]
+     ],
+     "stamp": "serio"
+    },
+    {
+     "head": "Jak to się zaczęło?",
+     "chip": "lipiec 1518",
+     "list": [
+      [
+       "☀️",
+       "14 lipca kobieta zaczyna <b>tańczyć na ulicy</b>"
+      ],
+      [
+       "🔁",
+       "Tańczy przez <b>kilka dni</b>"
+      ],
+      [
+       "👥",
+       "Po tygodniu tańczy <b>ponad 30 osób</b>"
+      ]
+     ]
+    },
+    {
+     "head": "Po miesiącu",
+     "chip": "według kroniki",
+     "big": "~400",
+     "big_label": "osób dotkniętych tańcem",
+     "note": "Tak podaje kronika z epoki. Dokładnych liczb <b>nikt nie zna</b>."
+    },
+    {
+     "head": "Recepta lekarzy",
+     "chip": "serio",
+     "paper_kicker": "diagnoza: „gorąca krew”",
+     "paper": "Lekarstwo? <b>Tańczyć dalej.</b> Miasto oddało sale cechów, postawiło scenę i zapłaciło muzykom."
+    },
+    {
+     "head": "Cały odcinek",
+     "chip": "youtube",
+     "paper_kicker": "święty Wit, czerwone buty i sporysz",
+     "paper": "Kanał <b>„Nie wiem, ale bangla”</b> na YouTube."
+    },
+    {
+     "head": "Wyślij to komuś",
+     "cta": "kto mówi „jeszcze <b>jedna piosenka</b>”",
+     "cta_small": "i zostaje do rana (chyba)"
+    }
+   ]
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "sprzedaz-detaliczna-listopad",
+   "time": "19:30",
+   "pl": {
+    "tag": "GOSPODARKA",
+    "date": "23.12.2026",
+    "src": "Źródła: GUS (ISBnews, Bank.pl, CEO.com.pl, Finwire)",
+    "caption": "Polacy w listopadzie kupowali dużo więcej 🛒\n\nSprzedaż detaliczna w cenach stałych była o 5,4% wyższa niż rok wcześniej (GUS, dane z wtorku). Ekonomiści spodziewali się 4,2%. W październiku wzrost wynosił 3,5%.\n\nNajmocniej urosła sprzedaż mebli, RTV i AGD: +11,7%. Leki i kosmetyki: +8,6%. Jedyna grupa na minusie: prasa, książki i sklepy specjalistyczne (−2,2%).\n\nZakupy w internecie były o 17% wyższe niż rok temu (w cenach bieżących), a ich udział w całej sprzedaży wzrósł z 11% do 12%.\n\nA ty już po świątecznych zakupach? 👇\n\nŹródła: GUS (ISBnews/Investing.com, Bank.pl, CEO.com.pl, Finwire)\nInformacja, nie porada inwestycyjna.\n\n#gospodarka #polska #zakupy #handel #gus",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "POLSKA",
+      "title": "Sprzedaż w sklepach mocno w górę",
+      "big": "+5,4%",
+      "big_label": "sprzedaż detaliczna w listopadzie r/r",
+      "down": false
+     },
+     {
+      "kind": "bars",
+      "title": "Wzrost sprzedaży rok do roku",
+      "a_label": "październik",
+      "a_value": "+3,5%",
+      "a": 3.5,
+      "b_label": "listopad",
+      "b_value": "+5,4%",
+      "b": 5.4,
+      "note": "Ekonomiści spodziewali się w listopadzie 4,2%."
+     },
+     {
+      "kind": "bullets",
+      "title": "Co sprzedawało się najlepiej",
+      "items": [
+       "Meble, RTV, AGD: <b>+11,7%</b>",
+       "Leki i kosmetyki: +8,6%",
+       "Prasa i książki: −2,2% (jedyny minus)"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Internet rośnie",
+      "text": "Sprzedaż w sieci: <b>+17%</b> rok do roku. Jej udział w całym handlu wzrósł z 11% do 12%."
+     }
+    ]
+   },
+   "en": {
+    "tag": "ECONOMY",
+    "date": "Dec 23, 2026",
+    "src": "Sources: Statistics Poland (ISBnews, Bank.pl, CEO.com.pl, Finwire)",
+    "caption": "Poles spent a lot more in November 🛒\n\nRetail sales at constant prices were 5.4% higher than a year earlier, Statistics Poland (GUS) said on Tuesday. Economists expected 4.2%. October's growth was 3.5%.\n\nThe biggest jump: furniture, electronics and appliances, +11.7%. Pharmacy and cosmetics: +8.6%. The only group in the red: press, books and specialist stores (−2.2%).\n\nOnline sales were up 17% from a year ago (current prices), and their share of all retail rose from 11% to 12%.\n\nDone with your holiday shopping yet? 👇\n\nSources: Statistics Poland (ISBnews/Investing.com, Bank.pl, CEO.com.pl, Finwire)\nInformation, not financial advice.\n\n#economy #poland #retail #shopping #europe",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "POLAND",
+      "title": "Polish retail sales jump",
+      "big": "+5.4%",
+      "big_label": "November retail sales, year on year",
+      "down": false
+     },
+     {
+      "kind": "bars",
+      "title": "Sales growth, year on year",
+      "a_label": "October",
+      "a_value": "+3.5%",
+      "a": 3.5,
+      "b_label": "November",
+      "b_value": "+5.4%",
+      "b": 5.4,
+      "note": "Economists expected 4.2% for November."
+     },
+     {
+      "kind": "bullets",
+      "title": "Best sellers",
+      "items": [
+       "Furniture, electronics, appliances: <b>+11.7%</b>",
+       "Pharmacy and cosmetics: +8.6%",
+       "Press and books: −2.2% (only decline)"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Online keeps growing",
+      "text": "Online sales: <b>+17%</b> year on year. Their share of all retail rose from 11% to 12%."
+     }
+    ]
+   }
+  }
+ ]
+}
