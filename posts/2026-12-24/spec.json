@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-24",
+ "posts": [
+  {"type": "mm_carousel", "slug": "dow-znow-50k", "time": "08:30",
+   "pl": {"tag": "GIEŁDA", "date": "24.12.2026", "src": "Źródła: AP, Yahoo Finance, GSM Global News, KuCoin",
+    "caption": "Dow Jones znów powyżej 50 000 pkt 📈\n\nW środę Dow Jones wzrósł o 0,65% do 50 106,46 pkt. To jego pierwsze zamknięcie powyżej 50 000 pkt od 9 grudnia. S&P 500 zyskał 0,82% (7378,44 pkt), a Nasdaq 1,14% (25 028,96 pkt).\n\nChipy odrobiły wtorkowe straty: Nvidia +4,4% (we wtorek −4,6%), Broadcom +2,8%.\n\nTego samego dnia dane o inflacji PCE w USA za listopad: 3,8% rok do roku, a inflacja bazowa 3,4%, najwyżej od 2023 r. Rynek liczy się z dalszymi podwyżkami stóp przez Fed.\n\nDziś Wall Street kończy sesję wcześniej, o 19:00 czasu polskiego. W piątek giełdy w USA są zamknięte.\n\nŚwiąteczny rajd czy tylko odbicie? 👇\n\nŹródła: AP (Yahoo Finance), Yahoo Finance, GSM Global News, KuCoin\nInformacja, nie porada inwestycyjna.\n\n#wallstreet #gielda #dowjones #inflacja #rynki",
+    "slides": [
+     {"kind": "cover", "kicker": "WALL STREET", "title": "Dow Jones znów powyżej 50&nbsp;000 pkt", "big": "+0,65%", "big_label": "Dow Jones w środę 23.12", "down": false},
+     {"kind": "bullets", "title": "Środa w liczbach", "items": ["Dow Jones: <b>50&nbsp;106,46 pkt</b> (+0,65%)", "S&P 500: 7378,44 pkt (+0,82%)", "Nasdaq: 25&nbsp;028,96 pkt (+1,14%)"]},
+     {"kind": "bullets", "title": "Chipy odrabiają straty", "items": ["Nvidia: <b>+4,4%</b> po wtorkowym −4,6%", "Broadcom: +2,8%", "Dow pierwszy raz od 9.12 ponad 50&nbsp;000 pkt"]},
+     {"kind": "bullets", "title": "Inflacja PCE w USA, listopad", "items": ["Ogółem: <b>3,8%</b> rok do roku", "Bazowa: 3,4%, najwyżej od 2023 r.", "Cel Fedu to 2%"]},
+     {"kind": "why", "title": "Na co patrzeć dziś", "text": "Wall Street kończy dziś sesję o <b>19:00</b> czasu polskiego, w piątek jest zamknięta. Przy wysokiej inflacji rynek liczy się z dalszymi podwyżkami stóp."}
+    ]},
+   "en": {"tag": "STOCKS", "date": "Dec 24, 2026", "src": "Sources: AP, Yahoo Finance, GSM Global News, KuCoin",
+    "caption": "The Dow is back above 50,000 📈\n\nOn Wednesday the Dow rose 0.65% to 50,106.46, its first close above 50,000 since Dec 9. The S&P 500 gained 0.82% (7,378.44) and the Nasdaq 1.14% (25,028.96).\n\nChips recovered Tuesday's losses: Nvidia +4.4% (after −4.6% on Tuesday), Broadcom +2.8%.\n\nThe same day, November PCE inflation came in at 3.8% year over year, with core at 3.4%, the highest since 2023. Markets expect further Fed rate hikes.\n\nToday US markets close early, at 1 p.m. ET, and stay closed on Friday.\n\nHoliday rally or just a bounce? 👇\n\nSources: AP (Yahoo Finance), Yahoo Finance, GSM Global News, KuCoin\nInformation, not financial advice.\n\n#wallstreet #stocks #dowjones #inflation #markets",
+    "slides": [
+     {"kind": "cover", "kicker": "WALL STREET", "title": "The Dow is back above 50,000", "big": "+0.65%", "big_label": "Dow on Wednesday, Dec 23", "down": false},
+     {"kind": "bullets", "title": "Wednesday by the numbers", "items": ["Dow: <b>50,106.46</b> (+0.65%)", "S&P 500: 7,378.44 (+0.82%)", "Nasdaq: 25,028.96 (+1.14%)"]},
+     {"kind": "bullets", "title": "Chips bounce back", "items": ["Nvidia: <b>+4.4%</b> after Tuesday's −4.6%", "Broadcom: +2.8%", "Dow's first close above 50,000 since Dec 9"]},
+     {"kind": "bullets", "title": "US PCE inflation, November", "items": ["Headline: <b>3.8%</b> year over year", "Core: 3.4%, highest since 2023", "The Fed's target is 2%"]},
+     {"kind": "why", "title": "What to watch today", "text": "US markets close early today at <b>1 p.m. ET</b> and are shut on Friday. With inflation this high, markets expect more rate hikes."}
+    ]}},
+
+  {"type": "mm_carousel", "slug": "usa-chiny-rozejm", "time": "12:00", "review": true,
+   "pl": {"tag": "GOSPODARKA", "date": "24.12.2026", "src": "Źródła: Al Jazeera, Yahoo Finance, GSM Global News",
+    "caption": "USA i Chiny przedłużają rozejm handlowy o pół roku 🤝\n\nW środę sekretarz skarbu USA Scott Bessent i przedstawiciel handlowy Jamieson Greer ogłosili, że rozejm potrwa do 10 lipca 2027 r. Miał wygasnąć 10 stycznia. Pekin jeszcze tego nie potwierdził.\n\nRozejm z 2025 r. obniżył cła USA na towary z Chin ze 145% do 30%, a chińskie cła na towary z USA ze 125% do 10%. Chiny nie ograniczają też eksportu metali ziem rzadkich.\n\nSpór o eksport najnowocześniejszych chipów AI trwa dalej.\n\nTo dobra wiadomość dla firm czy tylko odłożenie problemu? 👇\n\nŹródła: Al Jazeera, Yahoo Finance, GSM Global News, Farm Progress\nInformacja, nie porada inwestycyjna.\n\n#usa #chiny #handel #cla #gospodarka",
+    "slides": [
+     {"kind": "cover", "kicker": "USA – CHINY", "title": "Rozejm handlowy przedłużony o pół roku", "big": "6 mies.", "big_label": "nowy termin: 10 lipca 2027 r.", "down": false},
+     {"kind": "bullets", "title": "Co ogłoszono", "items": ["Ogłosili to <b>Scott Bessent</b> i Jamieson Greer", "Rozejm miał wygasnąć 10 stycznia", "Pekin jeszcze tego nie potwierdził"]},
+     {"kind": "bars", "title": "Cła USA na towary z Chin", "a_label": "przed rozejmem", "a_value": "145%", "a": 145, "b_label": "po rozejmie (2025)", "b_value": "30%", "b": 30, "note": "Chiny obniżyły swoje cła ze 125% do 10%."},
+     {"kind": "why", "title": "Dlaczego to ważne", "text": "Chiny dalej nie ograniczają eksportu <b>metali ziem rzadkich</b>. Ale spór o chipy AI trwa, a to rozejm, nie trwała umowa."}
+    ]},
+   "en": {"tag": "ECONOMY", "date": "Dec 24, 2026", "src": "Sources: Al Jazeera, Yahoo Finance, GSM Global News",
+    "caption": "The US and China extend their trade truce by six months 🤝\n\nOn Wednesday Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said the truce will run until July 10, 2027. It was set to expire on Jan 10. Beijing has not confirmed it yet.\n\nThe 2025 truce cut US tariffs on Chinese goods from 145% to 30%, and China's tariffs on US goods from 125% to 10%. China also keeps rare earth exports flowing.\n\nThe fight over exports of the most advanced AI chips goes on.\n\nGood news for business or just kicking the can? 👇\n\nSources: Al Jazeera, Yahoo Finance, GSM Global News, Farm Progress\nInformation, not financial advice.\n\n#usa #china #trade #tariffs #economy",
+    "slides": [
+     {"kind": "cover", "kicker": "US – CHINA", "title": "Trade truce extended by six months", "big": "6 mo.", "big_label": "new end date: July 10, 2027", "down": false},
+     {"kind": "bullets", "title": "What was announced", "items": ["Announced by <b>Scott Bessent</b> and Jamieson Greer", "The truce was set to expire on Jan 10", "Beijing has not confirmed it yet"]},
+     {"kind": "bars", "title": "US tariffs on Chinese goods", "a_label": "before the truce", "a_value": "145%", "a": 145, "b_label": "after (2025)", "b_value": "30%", "b": 30, "note": "China cut its tariffs from 125% to 10%."},
+     {"kind": "why", "title": "Why it matters", "text": "China keeps <b>rare earth</b> exports flowing. But the AI chip dispute goes on, and this is a truce, not a lasting deal."}
+    ]}},
+
+  {"type": "mm_numbers", "slug": "btc-wigilia-47k", "time": "15:30",
+   "pl": {"tag": "KRYPTO", "date": "24.12.2026", "kicker": "BITCOIN W LICZBACH", "value": "≈47&nbsp;tys.&nbsp;$", "value_label": "stan na 24.12, 1:00",
+    "chart": {"points": [44800, 47500, 46975], "labels": ["dołek we wtorek", "noc na środę", "dziś 1:00"]},
+    "rows": [["zmiana w 24 h", "ok. −2%", "dn"], ["Ethereum", "≈1,52 tys. $", ""], ["indeks strachu", "13: skrajny strach", "dn"]],
+    "src": "Źródła: KuCoin, Yahoo Finance, TokenPost, Crypto Briefing",
+    "caption": "Bitcoin w Wigilię: ok. 47 000 $ 🎄\n\nDziś o 1:00 czasu polskiego bitcoin kosztował ok. 46 980 $, ok. 2% mniej niż dobę wcześniej. Ethereum: ok. 1520 $.\n\nNastroje dalej słabe: indeks strachu i chciwości (Crypto Fear & Greed) wynosi 13, czyli „skrajny strach”. Dzień wcześniej było 10.\n\nWe wtorek bitcoin spadał w okolice 44 800 $, w nocy na środę odbił do ok. 47 500 $.\n\nJak myślisz, gdzie bitcoin skończy rok? 👇\n\nŹródła: KuCoin, Yahoo Finance, TokenPost, Crypto Briefing\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #krypto #btc #ethereum #rynki"},
+   "en": {"tag": "CRYPTO", "date": "Dec 24, 2026", "kicker": "BITCOIN BY THE NUMBERS", "value": "≈$47K", "value_label": "as of Dec 24, 00:00 UTC",
+    "chart": {"points": [44800, 47500, 46975], "labels": ["Tuesday low", "overnight Wed", "today 00:00 UTC"]},
+    "rows": [["24-hour move", "about −2%", "dn"], ["Ethereum", "≈$1.52K", ""], ["Fear & Greed", "13: extreme fear", "dn"]],
+    "src": "Sources: KuCoin, Yahoo Finance, TokenPost, Crypto Briefing",
+    "caption": "Bitcoin on Christmas Eve: about $47,000 🎄\n\nAt 00:00 UTC today bitcoin traded near $46,980, down about 2% from a day earlier. Ethereum: about $1,520.\n\nSentiment is still weak: the Crypto Fear & Greed Index stands at 13, \"extreme fear\", up from 10 a day earlier.\n\nOn Tuesday bitcoin dipped to around $44,800, then bounced to about $47,500 overnight into Wednesday.\n\nWhere do you think bitcoin ends the year? 👇\n\nSources: KuCoin, Yahoo Finance, TokenPost, Crypto Briefing\nInformation, not financial advice.\n\n#bitcoin #crypto #btc #ethereum #markets"}},
+
+  {"type": "ukryta_yt", "slug": "bez-telefonu-skrot", "time": "19:00",
+   "src": "Wilson i in., Science (2014); Hatano i in., J. Exp. Psychol. (2022)",
+   "caption": "Dlaczego tak trudno posiedzieć 10 minut bez telefonu? 📱\n\nTo nie słaba wola ani wina twojego pokolenia. Umysł jest stworzony do zaczepiania świata, a pusty pokój go męczy.\n\nW 2014 r. zespół Timothy'ego Wilsona z Uniwersytetu Wirginii sadzał ludzi (w wieku od 18 do 77 lat) samych z myślami na 6–15 minut. Bez telefonu i bez lektury. W domu ok. co trzeci przyznał, że oszukiwał. A w wersji z przyciskiem, który dawał nieprzyjemny impuls elektryczny, przez 15 minut nacisnęło go 67% mężczyzn i 25% kobiet. Jedna osoba zrobiła to 190 razy.\n\nDobra wiadomość: w badaniu Ayi Hatano z 2022 r. ludzie za każdym razem oceniali czas na myślenie lepiej, niż zakładali przed nim.\n\nCały odcinek: kanał „Ukryta Lekcja” na YouTube. Są w nim 3 sposoby, żeby cisza w głowie przestała być straszna.\n\nWyślij to komuś, kto sięga po telefon nawet w windzie.\n\nŹródła: Wilson i in., „Just think: The challenges of the disengaged mind”, Science (2014); University of Virginia (2014); BPS Research Digest (2014); Hatano i in., Journal of Experimental Psychology: General (2022); APA (2022)\n\nObserwuj @ukryta.lekcja i zajrzyj na kanał „Ukryta Lekcja” na YouTube.\n\n#ukrytalekcja #psychologia #telefon #nuda #skupienie",
+   "slides": [
+    {"title": "dlaczego <em>10 minut</em> bez telefonu to tak dużo?", "lines": ["kolejka. winda. minuta ciszy.", "i ręka już w kieszeni."], "pose": "think"},
+    {"title": "to nie <em>słaba wola.</em>", "lines": ["umysł jest stworzony", "do zaczepiania świata.", "pusty pokój go męczy."], "pose": "point"},
+    {"kicker": "eksperyment, 2014", "title": "sam na sam z myślami", "box": {"n": "6–15 min", "l": "bez telefonu i lektury"}, "lines": ["wiek: od 18 do 77 lat.", "w domu oszukiwał", "ok. <em>co trzeci.</em>"], "pose": "point"},
+    {"title": "przycisk z prądem", "lines": ["najpierw nieprzyjemny impuls.", "potem 15 minut samemu.", "i przycisk: możesz <em>jeszcze raz.</em>"], "pose": "wow"},
+    {"title": "kto nacisnął?", "bars": {"a": ["kobiety", "25%", 25], "b": ["mężczyźni", "67%", 67]}, "lines": ["a jedna osoba:", "<em>190 razy.</em>"], "pose": "shrug"},
+    {"kicker": "badanie, 2022", "title": "cisza jest lepsza, niż myślisz", "lines": ["przed: „będzie nudno”.", "po: przyjemniej,", "niż <em>zakładali.</em>"], "pose": "hips"},
+    {"title": "<em>ukryta lekcja:</em>", "lines": ["kiedy przestajesz", "wkładać coś do głowy,", "ona zaczyna coś", "z siebie wyjmować."], "pose": "wave"},
+    {"title": "cały odcinek:", "lines": ["kanał „ukryta lekcja” na youtube.", "wyślij to komuś, kto sięga", "po telefon <em>nawet w windzie.</em>"], "pose": "wave"}
+   ]}
+ ]
+}
