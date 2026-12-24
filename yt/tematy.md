@@ -10,7 +10,7 @@ Automat bierze tematy po kolei, od góry. Krzysiu może skreślić temat (usuną
 - [zrobione odc5] dlaczego wydaje ci się, że wszyscy na ciebie patrzą — efekt reflektora, Gilovich, Medvec, Savitsky 2000 (koszulka)
 - [zrobione odc6] dlaczego zapominasz to, czego się uczyłeś — efekt testowania, Roediger i Karpicke 2006; krzywa zapominania
 - [zrobione odc7] dlaczego nie umiesz posiedzieć 10 minut bez telefonu — Wilson i in. 2014 (wybór prądu zamiast siedzenia z myślami)
-- dlaczego obiecujesz sobie, że „od jutra” będzie inaczej — przyszły „ja” jak obcy, Hershfield i in. 2011
+- [w toku odc8] dlaczego obiecujesz sobie, że „od jutra” będzie inaczej — przyszły „ja” jak obcy, Hershfield i in. 2011
 - dlaczego pierwsze wrażenie tak trudno zmienić — Willis i Todorov 2006 (twarz w 100 ms), Ambady i Rosenthal 1993
 - dlaczego czas leci coraz szybciej — percepcja czasu, nowość i wspomnienia („paradoks wakacji”)
 - dlaczego odkładasz rzeczy, które zajmują 5 minut — prokrastynacja jako ucieczka od emocji, Sirois i Pychyl 2013
@@ -27,7 +27,7 @@ Automat bierze tematy po kolei, od góry. Krzysiu może skreślić temat (usuną
 - [zrobione odc5] jak ukradziono Mona Lisę i dlaczego dzięki temu stała się sławna — Vincenzo Peruggia, 1911
 - [zrobione odc6] kogut, który żył półtora roku bez głowy — Mike, Kolorado 1945
 - [zrobione odc7] tańcząca plaga — Strasburg 1518 (ostrożnie z liczbami ofiar, źródła się różnią)
-- fałszerz, który sprzedał Göringowi podrobionego Vermeera — Han van Meegeren
+- [w toku odc8] fałszerz, który sprzedał Göringowi podrobionego Vermeera — Han van Meegeren
 - kot, który był „burmistrzem” miasteczka na Alasce — Stubbs, Talkeetna
 - jak ktoś ukradł trumnę Charliego Chaplina — Szwajcaria 1978
 - gołąb, który dostał medal — Cher Ami, 1918
