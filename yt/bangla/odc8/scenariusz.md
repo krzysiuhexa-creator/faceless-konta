@@ -1,6 +1,6 @@
 # Nie wiem, ale bangla – „Dziwne historie” #8: fałszerz, który oszukał Göringa (Han van Meegeren)
 
-Status: **czeka na nagranie** (scenariusz 24.12.2026). 33 fragmentów, 686 słów (4520 znaków), czyli ok. 4.7 min lektora (głos: „Oscar – Energetic, Direct”, Eleven v4).
+Status: **czeka na nagranie** (scenariusz 24.12.2026). 33 fragmentów, 688 słów (4528 znaków), czyli ok. 4.7 min lektora (głos: „Oscar – Energetic, Direct”, Eleven v4).
 
 **Tytuł (polecam pierwszy):**
 1. Oszukał Göringa. A potem musiał udowodnić, że jest oszustem.
@@ -84,7 +84,7 @@ Status: **czeka na nagranie** (scenariusz 24.12.2026). 33 fragmentów, 686 słó
 **F21.** Han trafia do aresztu. Zarzut: współpraca z wrogiem i sprzedaż nazistom skarbu narodowego. Za to grozi nawet kara śmierci.
 *Plansza:* kraty kredą, tabliczka „WSPÓŁPRACA Z WROGIEM”; spokojna plansza, bez żartów
 
-**F22.** Han milczy. Ale nie długo. Według relacji w końcu mówi: obraz u Göringa to nie żaden Vermeer. To van Meegeren. Ja go namalowałem!
+**F22.** Han milczy. Ale nie trwa to długo. Według relacji w końcu mówi: obraz u Göringa to nie żaden Vermeer. To van Meegeren. Ja go namalowałem!
 *Plansza:* dymek z wielkim „JA GO NAMALOWAŁEM!” w kolorze akcentu; śledczy z opadniętymi szczękami; pieczątka „według relacji”
 
 **F23.** Tylko że to brzmi jak najgorsza wymówka świata. Facet, który sprzedał Göringowi arcydzieło, twierdzi, że sam je namalował? Jasne. A Wieżę Eiffla też sprzedałeś?
