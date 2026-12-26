@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-26",
+ "posts": [
+  {"type": "mm_carousel", "slug": "coinbase-exploit", "time": "08:30", "review": true,
+   "pl": {"tag": "KRYPTO", "date": "26.12.2026", "src": "Źródła: CoinDesk, crypto.news, Yahoo Finance (za TheStreet)",
+     "caption": "Coinbase okradziony w Boże Narodzenie 🎄🔓\n\nW piątek 25 grudnia Coinbase potwierdził, że ktoś wykorzystał błąd na platformie i wypłacił środki firmy. Według giełdy pieniądze klientów są bezpieczne, a błąd został już załatany.\n\nCoinbase nie podał kwoty. Analitycy on-chain szacują ją na ok. 80 mln $. Wypłacono głównie stablecoina USDC i trochę cbBTC, potem zamieniono je na ether (ETH) i DAI.\n\nGiełda ściga sprawców i próbuje odzyskać pieniądze.\n\nTrzymasz krypto na giełdzie czy we własnym portfelu? 👇\n\nŹródła: CoinDesk, crypto.news, Yahoo Finance (za TheStreet)\nInformacja, nie porada inwestycyjna.\n\n#krypto #coinbase #bitcoin #bezpieczenstwo #rynki",
+     "slides": [
+      {"kind": "cover", "kicker": "COINBASE", "title": "Włamanie w Boże Narodzenie", "big": "≈80&nbsp;mln&nbsp;$", "big_label": "szacunek analityków on-chain", "down": true},
+      {"kind": "bullets", "title": "Co się stało", "items": ["Ktoś wykorzystał <b>błąd na platformie</b>", "Wypłacił pieniądze firmy, nie klientów", "Błąd jest już załatany"]},
+      {"kind": "bullets", "title": "Co wiemy o kwocie", "items": ["Coinbase <b>nie podał</b> kwoty", "Szacunki analityków: <b>ok. 80 mln $</b>", "Głównie USDC, potem zamiana na ETH i DAI"]},
+      {"kind": "why", "title": "Dlaczego to ważne", "text": "Coinbase to jedna z największych giełd krypto. Firma mówi, że <b>środki klientów są bezpieczne</b>, i próbuje odzyskać pieniądze."}
+     ]},
+   "en": {"tag": "CRYPTO", "date": "Dec 26, 2026", "src": "Sources: CoinDesk, crypto.news, Yahoo Finance (via TheStreet)",
+     "caption": "Coinbase hit by an exploit on Christmas Day 🎄🔓\n\nOn Friday, Dec 25, Coinbase confirmed that someone used a platform bug to withdraw company funds. The exchange says customer funds are safe and the bug has been patched.\n\nCoinbase did not give an amount. Onchain analysts estimate about $80M. Mostly USDC plus some cbBTC was withdrawn, then swapped into ether (ETH) and DAI.\n\nThe exchange says it is pursuing those responsible and working to recover the funds.\n\nDo you keep your crypto on an exchange or in your own wallet? 👇\n\nSources: CoinDesk, crypto.news, Yahoo Finance (via TheStreet)\nInformation, not financial advice.\n\n#crypto #coinbase #bitcoin #security #markets",
+     "slides": [
+      {"kind": "cover", "kicker": "COINBASE", "title": "A Christmas Day exploit", "big": "≈$80M", "big_label": "onchain analysts' estimate", "down": true},
+      {"kind": "bullets", "title": "What happened", "items": ["Someone used a <b>platform bug</b>", "Company funds were taken, not customers'", "The bug has been patched"]},
+      {"kind": "bullets", "title": "What we know about the amount", "items": ["Coinbase <b>did not</b> give a figure", "Analysts' estimate: <b>about $80M</b>", "Mostly USDC, then swapped into ETH and DAI"]},
+      {"kind": "why", "title": "Why it matters", "text": "Coinbase is one of the biggest crypto exchanges. It says <b>customer funds are safe</b> and is working to recover the money."}
+     ]}},
+
+  {"type": "mm_carousel", "slug": "paliwa-swieta-limity", "time": "12:00",
+   "pl": {"tag": "POLSKA", "date": "26.12.2026", "src": "Źródła: obwieszczenie ME (za podatki.biz), Auto Świat, Eska, Globenergia",
+     "caption": "Ile najwyżej zapłacisz za paliwo w święta? ⛽\n\nOd 24 do 28 grudnia obowiązują nowe ceny maksymalne: benzyna 95 – 5,93 zł/l (+1 gr), benzyna 98 – 6,57 zł/l (+2 gr), olej napędowy – 6,97 zł/l (+6 gr). Najmocniej podrożał diesel.\n\nTo limity: stacje mogą sprzedawać taniej, ale nie drożej. Za przekroczenie grozi kara do 1 mln zł.\n\nProgram „Ceny Paliw Niżej” (niższy VAT i akcyza, ceny maksymalne) działa do 31 grudnia. Decyzję o tym, co dalej w 2027 r., rząd ma dopiero ogłosić.\n\nTankujesz przed Sylwestrem czy czekasz na decyzję? 👇\n\nŹródła: obwieszczenie Ministra Energii z 23.12.2026 (za podatki.biz), Auto Świat, Eska, Globenergia\nInformacja, nie porada inwestycyjna.\n\n#paliwa #cenypaliw #gospodarka #polska #diesel",
+     "slides": [
+      {"kind": "cover", "kicker": "CENY PALIW", "title": "Świąteczne limity na stacjach", "big": "6,97&nbsp;zł", "big_label": "maks. cena litra diesla, 24–28.12", "down": false},
+      {"kind": "bullets", "title": "Ceny maksymalne za litr", "items": ["Benzyna 95: <b>5,93 zł</b> (+1 gr)", "Benzyna 98: 6,57 zł (+2 gr)", "Olej napędowy: <b>6,97 zł</b> (+6 gr)"]},
+      {"kind": "bullets", "title": "Jak to działa", "items": ["Stacje mogą sprzedawać taniej, nie drożej", "Za przekroczenie: kara do 1 mln zł", "VAT na paliwa obniżony do 8%"]},
+      {"kind": "why", "title": "Co dalej", "text": "Program „Ceny Paliw Niżej” działa do <b>31 grudnia</b>. Decyzję o 2027 r. rząd ma dopiero ogłosić."}
+     ]},
+   "en": {"tag": "POLAND", "date": "Dec 26, 2026", "src": "Sources: Energy Ministry notice (via podatki.biz), Auto Świat, Eska, Globenergia",
+     "caption": "How much can fuel cost in Poland over Christmas? ⛽\n\nFrom Dec 24 to Dec 28 new maximum prices apply: 95 gasoline – 5.93 zł/l (+1 gr), 98 gasoline – 6.57 zł/l (+2 gr), diesel – 6.97 zł/l (+6 gr). Diesel rose the most.\n\nThese are caps: stations can sell for less, but not more. Breaking them can cost up to 1 million zł in fines.\n\nThe “Lower Fuel Prices” (CPN) program – lower VAT and excise plus price caps – runs until Dec 31. The government has yet to announce what happens in 2027.\n\nWould you fill up before New Year's Eve or wait for the decision? 👇\n\nSources: Polish Energy Minister's notice of Dec 23, 2026 (via podatki.biz), Auto Świat, Eska, Globenergia\nInformation, not financial advice.\n\n#fuelprices #poland #economy #diesel #markets",
+     "slides": [
+      {"kind": "cover", "kicker": "FUEL PRICES", "title": "Poland's Christmas price caps", "big": "6.97&nbsp;zł", "big_label": "max price per liter of diesel, Dec 24–28", "down": false},
+      {"kind": "bullets", "title": "Maximum prices per liter", "items": ["95 gasoline: <b>5.93 zł</b> (+1 gr)", "98 gasoline: 6.57 zł (+2 gr)", "Diesel: <b>6.97 zł</b> (+6 gr)"]},
+      {"kind": "bullets", "title": "How it works", "items": ["Stations can sell for less, not more", "Breaking the cap: fines up to 1M zł", "VAT on fuel cut to 8%"]},
+      {"kind": "why", "title": "What's next", "text": "The “Lower Fuel Prices” program runs until <b>Dec 31</b>. The government has yet to announce its decision on 2027."}
+     ]}},
+
+  {"type": "mm_numbers", "slug": "btc-weekend-50k", "time": "15:30",
+   "pl": {"tag": "KRYPTO", "date": "26.12.2026", "kicker": "BITCOIN W WEEKEND", "value": "≈50&nbsp;tys.&nbsp;$", "value_label": "stan na 26.12, ok. 3:30",
+     "chart": {"points": [46980, 49120, 50014], "labels": ["24.12, 1:00", "25.12, 1:00", "26.12, 3:30"]},
+     "rows": [["Ethereum", "≈1,59 tys. $", ""], ["indeks strachu i chciwości", "15: skrajny strach", "dn"], ["vs rekord z X 2025 (ok. 126 tys. $)", "ok. −60%", "dn"]],
+     "src": "Źródła: CoinMarketCap (za IT Times), KuCoin, The Rio Times, CryptoTicker",
+     "caption": "Bitcoin wrócił w okolice 50 000 $ 🎄\n\nDziś ok. 3:30 czasu polskiego bitcoin kosztował ok. 50 000 $ (CoinMarketCap). Dwa dni wcześniej, w Wigilię o 1:00, było to ok. 47 000 $. Ethereum: ok. 1590 $.\n\nOdbicie przyszło po wygaśnięciu świątecznych opcji wartych ok. 10 mld $ i przy małych obrotach w święta.\n\nNastroje wciąż w strefie „skrajnego strachu” (indeks: 15 w piątek). Do rekordu z października 2025 r. (ok. 126 000 $) brakuje ok. 60%.\n\nUtrzyma się nad 50 000 $ do Sylwestra? 👇\n\nŹródła: CoinMarketCap (za IT Times), KuCoin, The Rio Times, CryptoTicker\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #krypto #btc #ethereum #rynki"},
+   "en": {"tag": "CRYPTO", "date": "Dec 26, 2026", "kicker": "BITCOIN THIS WEEKEND", "value": "≈$50K", "value_label": "as of Dec 26, ~02:30 UTC",
+     "chart": {"points": [46980, 49120, 50014], "labels": ["Dec 24, 00:00 UTC", "Dec 25, 00:00 UTC", "Dec 26, 02:30 UTC"]},
+     "rows": [["Ethereum", "≈$1.59K", ""], ["Fear & Greed Index", "15: extreme fear", "dn"], ["vs Oct 2025 record (~$126K)", "about −60%", "dn"]],
+     "src": "Sources: CoinMarketCap (via IT Times), KuCoin, The Rio Times, CryptoTicker",
+     "caption": "Bitcoin is back around $50,000 🎄\n\nAt about 02:30 UTC today bitcoin traded near $50,000 (CoinMarketCap). Two days earlier, at 00:00 UTC on Dec 24, it was about $47,000. Ethereum: about $1,590.\n\nThe bounce came after about $10B in Christmas options expired, on thin holiday volume.\n\nSentiment is still in \"extreme fear\" (index at 15 on Friday). Bitcoin remains about 60% below its October 2025 record (about $126,000).\n\nWill it hold above $50,000 until New Year's Eve? 👇\n\nSources: CoinMarketCap (via IT Times), KuCoin, The Rio Times, CryptoTicker\nInformation, not financial advice.\n\n#bitcoin #crypto #btc #ethereum #markets"}},
+
+  {"type": "mm_carousel", "slug": "tokio-inflacja-3-1", "time": "19:30",
+   "pl": {"tag": "GOSPODARKA", "date": "26.12.2026", "src": "Źródła: Yahoo Finance, Longbridge (za Wallstreetcn)",
+     "caption": "Inflacja w Tokio najwyżej od półtora roku 🇯🇵\n\nW grudniu ceny w Tokio (bez świeżej żywności) wzrosły o 3,1% rok do roku. W listopadzie było to 2,9%. To najszybsze tempo od czerwca 2025 r. Analitycy spodziewali się 3,2%.\n\nWskaźnik bez świeżej żywności i energii wzrósł do 2,6% z 2,5%.\n\nDane z Tokio pokazują z wyprzedzeniem, co dzieje się w całej Japonii. Dane przyszły ok. tydzień po tym, jak Bank Japonii podniósł stopy o 0,25 pkt proc.\n\nCzy Japonia nadal walczy z inflacją? 👇\n\nŹródła: Yahoo Finance, Longbridge (za Wallstreetcn)\nInformacja, nie porada inwestycyjna.\n\n#japonia #inflacja #gospodarka #bankjaponii #rynki",
+     "slides": [
+      {"kind": "cover", "kicker": "JAPONIA", "title": "Inflacja w Tokio przyspiesza", "big": "3,1%", "big_label": "ceny bez świeżej żywności, grudzień r/r", "down": false},
+      {"kind": "bars", "title": "Inflacja bazowa w Tokio", "a_label": "listopad", "a_value": "2,9%", "a": 2.9, "b_label": "grudzień", "b_value": "3,1%", "b": 3.1, "note": "Najszybciej od czerwca 2025 r. Prognoza: 3,2%."},
+      {"kind": "bullets", "title": "W liczbach", "items": ["Bez świeżej żywności: <b>3,1%</b> (prognoza 3,2%)", "Bez żywności i energii: 2,6% (było 2,5%)", "Ok. tydzień wcześniej Bank Japonii podniósł stopy"]},
+      {"kind": "why", "title": "Dlaczego to ważne", "text": "Tokio pokazuje z wyprzedzeniem, co dzieje się z cenami w całej Japonii. To dane, na które <b>patrzy Bank Japonii</b>."}
+     ]},
+   "en": {"tag": "ECONOMY", "date": "Dec 26, 2026", "src": "Sources: Yahoo Finance, Longbridge (via Wallstreetcn)",
+     "caption": "Tokyo inflation hits an 18-month high 🇯🇵\n\nIn December, Tokyo prices excluding fresh food rose 3.1% from a year earlier, up from 2.9% in November. It's the fastest pace since June 2025. Analysts expected 3.2%.\n\nThe measure excluding fresh food and energy rose to 2.6% from 2.5%.\n\nTokyo data is an early signal for prices across Japan. It came about a week after the Bank of Japan raised rates by 25 basis points.\n\nIs Japan still fighting inflation? 👇\n\nSources: Yahoo Finance, Longbridge (via Wallstreetcn)\nInformation, not financial advice.\n\n#japan #inflation #economy #bankofjapan #markets",
+     "slides": [
+      {"kind": "cover", "kicker": "JAPAN", "title": "Tokyo inflation speeds up", "big": "3.1%", "big_label": "prices ex fresh food, December y/y", "down": false},
+      {"kind": "bars", "title": "Tokyo core inflation", "a_label": "November", "a_value": "2.9%", "a": 2.9, "b_label": "December", "b_value": "3.1%", "b": 3.1, "note": "Fastest since June 2025. Forecast: 3.2%."},
+      {"kind": "bullets", "title": "By the numbers", "items": ["Ex fresh food: <b>3.1%</b> (forecast 3.2%)", "Ex fresh food and energy: 2.6% (was 2.5%)", "About a week earlier the BOJ raised rates"]},
+      {"kind": "why", "title": "Why it matters", "text": "Tokyo is an early signal for prices across Japan. It's data the <b>Bank of Japan watches</b> closely."}
+     ]}},
+
+  {"type": "ukryta_yt", "slug": "regula-szczytu-i-konca", "time": "19:00",
+   "src": "Kahneman, Fredrickson, Schreiber, Redelmeier, Psychological Science (1993)",
+   "caption": "Dlaczego jeden kiepski wieczór potrafi zepsuć wspomnienie całych świąt? 🎄\n\nTo nie twoja niewdzięczność. Pamięć nie zapisuje doświadczenia minuta po minucie. Zapamiętuje najmocniejszy moment i to, jak się skończyło. Psychologowie nazywają to regułą szczytu i końca.\n\nW 1993 r. Daniel Kahneman i jego zespół kazali ludziom trzymać rękę w wodzie o temperaturze 14°C. Raz przez 60 sekund. Drugi raz przez 60 sekund, a potem jeszcze 30, podczas których woda lekko się ogrzewała, do ok. 15°C. Dłuższa próba miała w sobie cały ból krótszej i jeszcze więcej. A jednak większość osób wolała powtórzyć właśnie ją, bo lepiej się kończyła.\n\nDługość doświadczenia prawie się nie liczyła. Liczył się koniec.\n\nDziś drugi dzień świąt. Wciąż możesz zdecydować, jak się skończą.\n\nZapisz, żeby pamiętać o tym przy następnym spotkaniu.\n\nŹródła: Kahneman, Fredrickson, Schreiber, Redelmeier, „When More Pain Is Preferred to Less: Adding a Better End”, Psychological Science (1993); Laws of UX: Peak-End Rule\n\nObserwuj @ukryta.lekcja i zajrzyj na kanał „Ukryta Lekcja” na YouTube.\n\n#ukrytalekcja #psychologia #pamiec #swieta #kahneman",
+   "slides": [
+    {"title": "dlaczego <em>koniec</em> zmienia całe wspomnienie?", "lines": ["trzy dobre dni świąt.", "jeden kłótliwy wieczór.", "i to on zostaje w głowie."], "pose": "think"},
+    {"title": "to nie <em>niewdzięczność.</em>", "lines": ["pamięć nie nagrywa filmu.", "zapisuje najmocniejszy moment", "i to, jak się skończyło."], "pose": "point"},
+    {"kicker": "eksperyment, 1993", "title": "ręka w zimnej wodzie", "box": {"n": "14°C", "l": "przez 60 sekund"}, "lines": ["raz: 60 sekund i koniec.", "drugi raz: 60 sekund", "i <em>30 więcej</em>, odrobinę cieplej."], "pose": "point"},
+    {"title": "która próba bolała dłużej?", "bars": {"a": ["krótsza", "60 s", 60], "b": ["dłuższa", "90 s", 90]}, "lines": ["dłuższa miała cały ból krótszej.", "i jeszcze trochę."], "pose": "shrug"},
+    {"title": "którą chcieli powtórzyć?", "lines": ["większość wybrała", "<em>dłuższą.</em>", "bo kończyła się lżej."], "pose": "wow"},
+    {"kicker": "reguła szczytu i końca", "title": "długość prawie się nie liczy", "lines": ["liczy się szczyt", "i <em>ostatnie chwile.</em>"], "pose": "hips"},
+    {"title": "<em>ukryta lekcja:</em>", "lines": ["nie wszystko da się naprawić.", "ale zakończenie wciąż", "jest w twoich rękach.", "dziś drugi dzień świąt."], "pose": "wave"},
+    {"title": "zapisz to", "lines": ["na następne spotkanie,", "kłótnię albo pożegnanie.", "<em>koniec zostaje najdłużej.</em>"], "pose": "wave"}
+   ]}
+ ]
+}

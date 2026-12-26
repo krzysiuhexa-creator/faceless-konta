@@ -163,7 +163,7 @@ body{{background:#15191a;color:{CH};font-family:'Kalam',cursive}}
 .base{{position:absolute;height:0;border-top:7px solid {CH}}}
 .brand{{position:absolute;right:64px;bottom:50px;font-family:'Caveat';font-weight:700;font-size:46px;letter-spacing:2px;opacity:.8;color:{YL}}}
 .src{{position:absolute;left:64px;bottom:58px;font-size:24px;opacity:.6;max-width:600px;line-height:1.3}}
-.swipe{{position:absolute;left:84px;bottom:110px;font-family:'Caveat';font-weight:700;font-size:44px;color:{YL}}}
+.swipe{{position:absolute;left:84px;bottom:110px;font-family:'Kalam';font-weight:700;font-size:40px;color:{YL}}}
 .dots{{position:absolute;left:0;right:0;bottom:22px;text-align:center;font-size:0}}
 .dots i{{display:inline-block;width:12px;height:12px;border-radius:50%;background:rgba(237,235,228,.25);margin:0 6px}}
 .dots i.on{{background:{YL}}}
