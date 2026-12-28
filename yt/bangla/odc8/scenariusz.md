@@ -1,6 +1,6 @@
 # Nie wiem, ale bangla – „Dziwne historie” #8: fałszerz, który oszukał Göringa (Han van Meegeren)
 
-Status: **czeka na nagranie** (scenariusz 24.12.2026). 33 fragmentów, 688 słów (4528 znaków), czyli ok. 4.7 min lektora (głos: „Oscar – Energetic, Direct”, Eleven v4).
+Status: **wyprodukowany 28.12.2026, publikacja 29.12.2026 18:00** (scenariusz 24.12.2026). 33 fragmentów, 688 słów (4528 znaków), czyli ok. 4.7 min lektora (głos: „Oscar – Energetic, Direct”, Eleven v4).
 
 **Tytuł (polecam pierwszy):**
 1. Oszukał Göringa. A potem musiał udowodnić, że jest oszustem.

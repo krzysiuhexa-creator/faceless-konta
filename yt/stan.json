@@ -5,14 +5,7 @@
   "glos": "klon „yooyo”, Eleven v4",
   "sloty_odcinka": "wtorek i piątek 18:00 (od 6.12.2026, ≥ 2 h po utworzeniu posta)",
   "sloty_shortsow": "17:30: po wtorku śr/czw/pt, po piątku sob/nd/pn",
-  "oczekuje": {
-   "odc": 8,
-   "fragmenty": 33,
-   "tytul": "dlaczego obiecujesz sobie, że od jutra będzie inaczej",
-   "scenariusz": "yt/ukryta-lekcja/odc8/scenariusz.md",
-   "lektor": "yt/ukryta-lekcja/odc8/lektor.txt",
-   "od": "2026-12-24"
-  },
+  "oczekuje": null,
   "odcinki": [
    {
     "odc": 1,
@@ -119,6 +112,22 @@
      "2026-12-24 17:30",
      "2026-12-25 17:30"
     ]
+   },
+   {
+    "odc": 8,
+    "tytul": "dlaczego obiecujesz sobie, że od jutra będzie inaczej",
+    "publikacja": "2026-12-29 18:00 (automat, Metricool)",
+    "odcinek_metricool": 490736912,
+    "shortsy_metricool": [
+     490738253,
+     490738288,
+     490738316
+    ],
+    "shortsy_daty": [
+     "2026-12-30 17:30",
+     "2026-12-31 17:30",
+     "2027-01-01 17:30"
+    ]
    }
   ]
  },
@@ -127,14 +136,7 @@
   "glos": "„Oscar – Energetic, Direct”, Eleven v4",
   "sloty_odcinka": "wtorek i piątek 18:00 (od 6.12.2026, ≥ 2 h po utworzeniu posta)",
   "sloty_shortsow": "19:00: po wtorku śr/czw/pt, po piątku sob/nd/pn",
-  "oczekuje": {
-   "odc": 8,
-   "fragmenty": 33,
-   "tytul": "Oszukał Göringa. A potem musiał udowodnić, że jest oszustem.",
-   "scenariusz": "yt/bangla/odc8/scenariusz.md",
-   "lektor": "yt/bangla/odc8/lektor.txt",
-   "od": "2026-12-24"
-  },
+  "oczekuje": null,
   "odcinki": [
    {
     "odc": 1,
@@ -241,6 +243,22 @@
      "2026-12-24 19:00",
      "2026-12-25 19:00"
     ]
+   },
+   {
+    "odc": 8,
+    "tytul": "Oszukał Göringa. A potem musiał udowodnić, że jest oszustem.",
+    "publikacja": "2026-12-29 18:00 (automat, Metricool)",
+    "odcinek_metricool": 490738400,
+    "shortsy_metricool": [
+     490738442,
+     490738500,
+     490738537
+    ],
+    "shortsy_daty": [
+     "2026-12-30 19:00",
+     "2026-12-31 19:00",
+     "2027-01-01 19:00"
+    ]
    }
   ]
  },
@@ -316,6 +334,18 @@
    "kanal": "bangla",
    "odc": 7,
    "data": "2026-12-22"
+  },
+  {
+   "plik": "ElevenLabs_2026-12-28T12_20_37_yooyo_ivc_s50_sim75_v4.mp3",
+   "kanal": "ukryta-lekcja",
+   "odc": 8,
+   "data": "2026-12-28"
+  },
+  {
+   "plik": "ElevenLabs_2026-12-28T12_26_20_Oscar - Energetic & Direct_pvc_s50_sim75_v4.mp3",
+   "kanal": "bangla",
+   "odc": 8,
+   "data": "2026-12-28"
   }
  ]
 }

@@ -1,0 +1,1079 @@
+{
+ "total": 323.907,
+ "frags": [
+  {
+   "id": 1,
+   "text": "Jest jedenasta w nocy. Leżysz z telefonem i mówisz sobie: dobra, od jutra wstaję wcześniej. Bez dyskusji.",
+   "t0": 0.5,
+   "t1": 7.48,
+   "map": [
+    [
+     0,
+     23,
+     0.5,
+     1.85492
+    ],
+    [
+     23,
+     54,
+     2.21152,
+     4.03195
+    ],
+    [
+     54,
+     105,
+     4.50438,
+     7.4800699999999996
+    ]
+   ],
+   "mode": "proporcja (4 zdań / 3 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 2,
+   "text": "Rano budzik. Drzemka. Druga drzemka. I ta sama myśl, tylko przesunięta o jeden dzień: no to od jutra.",
+   "t0": 8.56,
+   "t1": 16.193,
+   "map": [
+    [
+     0,
+     12,
+     8.56007,
+     9.39104
+    ],
+    [
+     13,
+     21,
+     9.78524,
+     10.31894
+    ],
+    [
+     22,
+     36,
+     10.86004,
+     11.64754
+    ],
+    [
+     37,
+     85,
+     12.18944,
+     14.706339999999999
+    ],
+    [
+     86,
+     101,
+     15.30434,
+     16.192520000000002
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 3,
+   "text": "I to nie tylko z budzikiem. Siłownia od jutra. Nauka od jutra. Oszczędzanie od pierwszego. Jutro zawsze wygląda na świetny dzień, żeby zacząć.",
+   "t0": 17.273,
+   "t1": 26.827,
+   "map": [
+    [
+     0,
+     27,
+     17.27252,
+     18.45042
+    ],
+    [
+     28,
+     46,
+     18.79232,
+     20.11252
+    ],
+    [
+     47,
+     62,
+     20.41752,
+     21.70102
+    ],
+    [
+     63,
+     90,
+     22.07812,
+     23.70182
+    ],
+    [
+     91,
+     142,
+     24.18442,
+     26.82699
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 4,
+   "text": "Dziś: dlaczego obiecujesz sobie, że od jutra będzie inaczej. I jak sprawić, żeby jutrzejszy ty przestał dostawać same rachunki.",
+   "t0": 27.907,
+   "t1": 35.773,
+   "map": [
+    [
+     0,
+     5,
+     27.906989999999997,
+     28.337489999999995
+    ],
+    [
+     6,
+     60,
+     28.82699,
+     31.640789999999996
+    ],
+    [
+     61,
+     127,
+     31.970789999999994,
+     35.772909999999996
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 5,
+   "text": "Łatwo powiedzieć: jestem leniwy. Tylko że leniwy człowiek nie planowałby niczego. A ty planujesz. I to bardzo ambitnie. Tyle że dla kogoś innego.",
+   "t0": 36.853,
+   "t1": 45.882,
+   "map": [
+    [
+     0,
+     35,
+     36.852909999999994,
+     38.773909999999994
+    ],
+    [
+     35,
+     77,
+     39.19031,
+     41.51441
+    ],
+    [
+     77,
+     118,
+     41.80761,
+     44.021609999999995
+    ],
+    [
+     118,
+     145,
+     44.40680999999999,
+     45.881949999999996
+    ]
+   ],
+   "mode": "proporcja (6 zdań / 4 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 6,
+   "text": "To nie jest słaba wola. To jest to, jak twoja głowa widzi przyszłego ciebie. Trochę jak kogoś obcego.",
+   "t0": 46.412,
+   "t1": 52.093,
+   "map": [
+    [
+     0,
+     77,
+     46.41195,
+     50.53595
+    ],
+    [
+     77,
+     101,
+     50.839949999999995,
+     52.09325
+    ]
+   ],
+   "mode": "proporcja (3 zdań / 2 kawałków)",
+   "board_first": false
+  },
+  {
+   "id": 7,
+   "text": "Wyobraź sobie, że za ścianą mieszka sąsiad. Nigdy go nie widziałeś. Wiesz tylko, że nazywa się tak samo jak ty. I że wprowadza się jutro.",
+   "t0": 53.173,
+   "t1": 60.815,
+   "map": [
+    [
+     0,
+     43,
+     53.173249999999996,
+     55.52375
+    ],
+    [
+     44,
+     67,
+     55.86895,
+     56.90885
+    ],
+    [
+     68,
+     111,
+     57.22575,
+     59.32875
+    ],
+    [
+     112,
+     137,
+     59.64465,
+     60.81493
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 8,
+   "text": "Wieczorem masz ciężkie pudło. Nudny formularz. Brudne naczynia. Co z nimi robisz? Wystawiasz pod jego drzwi. Przecież on sobie poradzi.",
+   "t0": 61.895,
+   "t1": 69.713,
+   "map": [
+    [
+     0,
+     34,
+     61.89493000000001,
+     63.517930000000014
+    ],
+    [
+     34,
+     73,
+     63.77813000000001,
+     65.66163
+    ],
+    [
+     73,
+     89,
+     66.06813000000002,
+     66.83983
+    ],
+    [
+     89,
+     113,
+     67.23463000000001,
+     68.37343000000001
+    ],
+    [
+     113,
+     135,
+     68.69063,
+     69.71304
+    ]
+   ],
+   "mode": "proporcja (6 zdań / 5 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 9,
+   "text": "I w twojej głowie on zawsze sobie radzi. Jest wyspany, zmotywowany i ma mnóstwo czasu. Taki lepszy ty. Tylko że ty go wcale nie znasz.",
+   "t0": 70.793,
+   "t1": 79.838,
+   "map": [
+    [
+     0,
+     40,
+     70.79304000000003,
+     72.96464000000003
+    ],
+    [
+     41,
+     86,
+     73.23664000000004,
+     76.15844000000004
+    ],
+    [
+     87,
+     102,
+     76.45374000000004,
+     77.54664000000004
+    ],
+    [
+     103,
+     134,
+     77.94334000000003,
+     79.83807000000004
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 10,
+   "text": "A rano okazuje się, że sąsiad zza ściany to ty. Z tymi samymi pudłami pod drzwiami. I z nową obietnicą na jutro.",
+   "t0": 80.918,
+   "t1": 88.086,
+   "map": [
+    [
+     0,
+     47,
+     80.91807000000006,
+     84.16147000000005
+    ],
+    [
+     48,
+     83,
+     84.48147000000006,
+     86.29027000000006
+    ],
+    [
+     84,
+     112,
+     86.54387000000006,
+     88.08589000000006
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 11,
+   "text": "Sprawdzili to w skanerze mózgu. Zespół Hala Hershfielda, 2009 rok. Osiemnaście osób oceniało, jakie cechy pasują do nich dzisiaj, do nich za dziesięć lat i do znanego aktora.",
+   "t0": 89.166,
+   "t1": 100.024,
+   "map": [
+    [
+     0,
+     25,
+     89.16589000000008,
+     90.59669000000007
+    ],
+    [
+     25,
+     72,
+     90.86339000000007,
+     93.57369000000007
+    ],
+    [
+     72,
+     133,
+     93.96139000000007,
+     97.43539000000007
+    ],
+    [
+     133,
+     174,
+     97.72839000000008,
+     100.02353000000006
+    ]
+   ],
+   "mode": "proporcja (3 zdań / 4 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 12,
+   "text": "Kiedy myśleli o sobie dzisiaj, pewien obszar mózgu pracował mocno. Kiedy o sobie za dziesięć lat, wyraźnie słabiej. Przyszły ja wypadał bliżej obcego z ekranu.",
+   "t0": 101.104,
+   "t1": 110.184,
+   "map": [
+    [
+     0,
+     66,
+     101.10353000000008,
+     104.49753000000008
+    ],
+    [
+     67,
+     115,
+     104.82353000000008,
+     107.27753000000008
+    ],
+    [
+     116,
+     159,
+     107.64053000000008,
+     110.18376000000008
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 13,
+   "text": "I ciekawostka. U kogo ta różnica była większa, ten w późniejszym teście chętniej brał mniejsze pieniądze od razu zamiast większych za jakiś czas.",
+   "t0": 111.264,
+   "t1": 119.054,
+   "map": [
+    [
+     0,
+     14,
+     111.26376000000009,
+     111.9917600000001
+    ],
+    [
+     15,
+     145,
+     112.3457600000001,
+     119.05418000000009
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 14,
+   "text": "A teraz moje ulubione. Emily Pronin z Princeton i jej zespół. Studenci mieli dla nauki wypić obrzydliwą miksturę: ketchup z sosem sojowym. Pytanie brzmiało: ile?",
+   "t0": 120.134,
+   "t1": 130.545,
+   "map": [
+    [
+     0,
+     22,
+     120.1341800000001,
+     121.49818000000012
+    ],
+    [
+     23,
+     61,
+     121.8261800000001,
+     123.96218000000012
+    ],
+    [
+     62,
+     113,
+     124.3091800000001,
+     127.0431800000001
+    ],
+    [
+     114,
+     138,
+     127.3981800000001,
+     128.7501800000001
+    ],
+    [
+     139,
+     156,
+     129.08618000000013,
+     129.9431800000001
+    ],
+    [
+     157,
+     161,
+     130.24918000000008,
+     130.54529000000008
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 15,
+   "text": "Ci, którzy mieli pić od razu, deklarowali mniej więcej dwie łyżki. Ci, którzy mieli pić dopiero w następnym semestrze, około pół szklanki. Mniej więcej tyle, ile zapisywali innym ludziom.",
+   "t0": 131.625,
+   "t1": 141.748,
+   "map": [
+    [
+     0,
+     66,
+     131.6252900000001,
+     134.96329000000011
+    ],
+    [
+     67,
+     138,
+     135.3662900000001,
+     138.9022900000001
+    ],
+    [
+     139,
+     187,
+     139.21329000000011,
+     141.7475800000001
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 16,
+   "text": "Czyli przyszłemu sobie nalewasz jak obcemu. Nie dlatego, że go nie lubisz. Po prostu nie czujesz jego żołądka.",
+   "t0": 142.828,
+   "t1": 148.56,
+   "map": [
+    [
+     0,
+     43,
+     142.8275800000001,
+     145.13958000000008
+    ],
+    [
+     44,
+     74,
+     145.4325800000001,
+     146.71758000000008
+    ],
+    [
+     75,
+     110,
+     146.96758000000008,
+     148.56014000000008
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 17,
+   "text": "Dobra wiadomość: z tym sąsiadem da się zaprzyjaźnić. Są na to trzy sposoby.",
+   "t0": 149.64,
+   "t1": 154.211,
+   "map": [
+    [
+     0,
+     75,
+     149.64014000000006,
+     154.21054600000008
+    ]
+   ],
+   "mode": "proporcja (3 zdań / 1 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 18,
+   "text": "Sposób pierwszy: zobacz go. Obcemu łatwo wystawić pudło za drzwi. Komuś, komu patrzysz w twarz, dużo trudniej.",
+   "t0": 155.291,
+   "t1": 162.914,
+   "map": [
+    [
+     0,
+     16,
+     155.29054600000006,
+     156.33554600000008
+    ],
+    [
+     17,
+     27,
+     156.76154600000007,
+     157.40854600000006
+    ],
+    [
+     28,
+     65,
+     157.92554600000005,
+     160.01854600000007
+    ],
+    [
+     66,
+     110,
+     160.51454600000005,
+     162.91401300000007
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 19,
+   "text": "W 2011 roku zespół Hershfielda pokazał ludziom w wirtualnej rzeczywistości lustro. A w nim ich własną twarz. Połowie badanych postarzoną do mniej więcej siedemdziesięciu lat.",
+   "t0": 163.994,
+   "t1": 175.01,
+   "map": [
+    [
+     0,
+     82,
+     163.99401300000005,
+     169.28501300000005
+    ],
+    [
+     83,
+     108,
+     169.71401300000005,
+     171.35501300000004
+    ],
+    [
+     109,
+     174,
+     171.85401300000004,
+     175.01030300000005
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 20,
+   "text": "Potem każdy miał w wyobraźni rozdzielić tysiąc dolarów. Ci, którzy zobaczyli siebie starszych, odłożyli na emeryturę średnio sto siedemdziesiąt dwa dolary. Pozostali osiemdziesiąt. Ponad dwa razy więcej.",
+   "t0": 176.09,
+   "t1": 188.168,
+   "map": [
+    [
+     0,
+     55,
+     176.09030300000003,
+     179.14430300000004
+    ],
+    [
+     56,
+     155,
+     179.56130300000004,
+     184.55330300000003
+    ],
+    [
+     156,
+     180,
+     184.97030300000003,
+     186.40030300000004
+    ],
+    [
+     181,
+     203,
+     186.88430300000005,
+     188.16782000000003
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 21,
+   "text": "Zadanie na dziś: zanim powiesz „od jutra”, zobacz jutrzejszego siebie w konkretnej chwili. Siódma rano, dzwoni budzik. Jak się czujesz? Co zastajesz pod drzwiami?",
+   "t0": 189.248,
+   "t1": 199.321,
+   "map": [
+    [
+     0,
+     16,
+     189.24782000000002,
+     190.13082
+    ],
+    [
+     17,
+     90,
+     190.51582000000002,
+     194.60682000000003
+    ],
+    [
+     91,
+     118,
+     195.10382,
+     196.64682000000002
+    ],
+    [
+     119,
+     135,
+     197.06782,
+     197.75382000000002
+    ],
+    [
+     136,
+     162,
+     198.10182,
+     199.3205
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 22,
+   "text": "Sposób drugi: napisz do niego. Zwykły list. Brzmi naiwnie, ale ktoś to sprawdził.",
+   "t0": 200.4,
+   "t1": 205.877,
+   "map": [
+    [
+     0,
+     13,
+     200.4005,
+     201.2565
+    ],
+    [
+     14,
+     30,
+     201.65249999999997,
+     202.49149999999997
+    ],
+    [
+     31,
+     43,
+     202.8465,
+     203.6035
+    ],
+    [
+     44,
+     81,
+     203.8835,
+     205.876879
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 23,
+   "text": "W 2018 roku blisko pięciuset studentów napisało list do samego siebie. Jedni do siebie za trzy miesiące, drudzy za dwadzieścia lat. Ci od dwudziestu lat w kolejnych dniach częściej ćwiczyli. I dłużej.",
+   "t0": 206.957,
+   "t1": 219.742,
+   "map": [
+    [
+     0,
+     70,
+     206.956879,
+     211.89587899999998
+    ],
+    [
+     71,
+     131,
+     212.331879,
+     215.41087899999997
+    ],
+    [
+     132,
+     190,
+     215.87087899999997,
+     218.92587899999998
+    ],
+    [
+     191,
+     200,
+     219.23487899999998,
+     219.74175899999997
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 24,
+   "text": "Zadanie: pięć zdań do siebie za dwadzieścia lat. Kim jesteś teraz, na czym ci zależy i czego się boisz. Nie musisz tego nikomu wysyłać. Wystarczy, że go poznasz.",
+   "t0": 220.822,
+   "t1": 230.474,
+   "map": [
+    [
+     0,
+     9,
+     220.82175899999996,
+     221.29975899999997
+    ],
+    [
+     9,
+     44,
+     221.68075899999997,
+     223.53875899999997
+    ],
+    [
+     44,
+     102,
+     223.91875899999997,
+     226.98875899999996
+    ],
+    [
+     102,
+     161,
+     227.37175899999997,
+     230.47360899999995
+    ]
+   ],
+   "mode": "proporcja (5 zdań / 4 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 25,
+   "text": "Sposób trzeci: licz w dniach. „Kiedyś”, „za rok”, „za trzydzieści lat” brzmi jak inna planeta. A na innej planecie mieszka obcy.",
+   "t0": 231.554,
+   "t1": 240.205,
+   "map": [
+    [
+     0,
+     15,
+     231.55360899999994,
+     232.44260899999995
+    ],
+    [
+     15,
+     31,
+     232.78160899999995,
+     233.64260899999996
+    ],
+    [
+     31,
+     70,
+     234.08660899999995,
+     236.30360899999994
+    ],
+    [
+     70,
+     93,
+     236.59560899999994,
+     237.89560899999995
+    ],
+    [
+     93,
+     128,
+     238.27360899999994,
+     240.20507399999997
+    ]
+   ],
+   "mode": "proporcja (4 zdań / 5 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 26,
+   "text": "Neil Lewis i Daphna Oyserman w 2015 roku pytali ponad tysiąc osób, kiedy zaczną oszczędzać na emeryturę. Jednym mówili: za trzydzieści lat. Innym: za dziesięć tysięcy dziewięćset pięćdziesiąt dni. Ci od dni planowali zacząć cztery razy wcześniej.",
+   "t0": 241.285,
+   "t1": 257.333,
+   "map": [
+    [
+     0,
+     116,
+     241.28507399999995,
+     248.24907399999995
+    ],
+    [
+     116,
+     147,
+     248.71707399999994,
+     250.58107399999994
+    ],
+    [
+     147,
+     197,
+     250.95907399999996,
+     253.95007399999994
+    ],
+    [
+     197,
+     246,
+     254.41407399999994,
+     257.3333819999999
+    ]
+   ],
+   "mode": "proporcja (6 zdań / 4 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 27,
+   "text": "Zadanie: weź jedną rzecz, którą odkładasz, i zamiast „kiedyś” policz dni do terminu. Egzamin nie jest „w czerwcu”. Jest za tyle a tyle dni. Zapisz tę liczbę tam, gdzie ją zobaczysz codziennie.",
+   "t0": 258.413,
+   "t1": 270.65,
+   "map": [
+    [
+     0,
+     8,
+     258.413382,
+     258.90938200000005
+    ],
+    [
+     9,
+     84,
+     259.266382,
+     263.798382
+    ],
+    [
+     85,
+     114,
+     264.225382,
+     265.831382
+    ],
+    [
+     115,
+     139,
+     266.168382,
+     267.709382
+    ],
+    [
+     140,
+     192,
+     268.13838200000004,
+     270.64967000000007
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 28,
+   "text": "Wieczór. Maskotka patrzy na zlew pełen naczyń. Przykleja na nim karteczkę: „Dla jutrzejszej mnie”. I idzie spać.",
+   "t0": 271.73,
+   "t1": 278.513,
+   "map": [
+    [
+     0,
+     8,
+     271.7296700000001,
+     272.20767000000006
+    ],
+    [
+     9,
+     46,
+     272.5306700000001,
+     274.5546700000001
+    ],
+    [
+     47,
+     74,
+     274.8836700000001,
+     276.10667000000007
+    ],
+    [
+     75,
+     98,
+     276.3726700000001,
+     277.43367000000006
+    ],
+    [
+     99,
+     112,
+     277.8166700000001,
+     278.5132320000001
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 29,
+   "text": "Rano wchodzi do kuchni. Zlew dalej pełny. Karteczka dalej wisi. I maskotka jest wściekła. Tylko na kogo właściwie?",
+   "t0": 279.593,
+   "t1": 287.42,
+   "map": [
+    [
+     0,
+     21,
+     279.5932320000001,
+     280.86323200000015
+    ],
+    [
+     21,
+     64,
+     281.16223200000013,
+     283.81023200000016
+    ],
+    [
+     64,
+     89,
+     284.09823200000017,
+     285.58223200000015
+    ],
+    [
+     89,
+     114,
+     285.94223200000016,
+     287.41995500000013
+    ]
+   ],
+   "mode": "proporcja (5 zdań / 4 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 30,
+   "text": "Następnego wieczoru zostawia coś innego. Jeden umyty kubek. Kawę obok ekspresu. I nową karteczkę: „Kawa gotowa. Od wczorajszej ciebie”.",
+   "t0": 288.5,
+   "t1": 296.948,
+   "map": [
+    [
+     0,
+     36,
+     288.49995500000017,
+     290.5139550000002
+    ],
+    [
+     36,
+     83,
+     290.81895500000013,
+     293.3959550000002
+    ],
+    [
+     83,
+     99,
+     293.68595500000015,
+     294.59995500000014
+    ],
+    [
+     99,
+     135,
+     294.99195500000013,
+     296.9476920000002
+    ]
+   ],
+   "mode": "proporcja (6 zdań / 4 kawałków)",
+   "board_first": true
+  },
+  {
+   "id": 31,
+   "text": "Rano czyta to z kubkiem w ręku. I pierwszy raz od dawna ma ochotę coś zostawić także na pojutrze.",
+   "t0": 297.478,
+   "t1": 303.22,
+   "map": [
+    [
+     0,
+     31,
+     297.4776920000002,
+     299.2506920000002
+    ],
+    [
+     32,
+     97,
+     299.5406920000002,
+     303.21971500000024
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": false
+  },
+  {
+   "id": 32,
+   "text": "Ukryta lekcja: jutrzejszy ty nie przyjdzie silniejszy. Przyjdzie z tym, co mu dziś zostawisz.",
+   "t0": 304.3,
+   "t1": 310.057,
+   "map": [
+    [
+     0,
+     14,
+     304.2997150000003,
+     305.13671500000027
+    ],
+    [
+     15,
+     54,
+     305.48571500000025,
+     307.63771500000024
+    ],
+    [
+     55,
+     93,
+     307.95671500000026,
+     310.0572370000002
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  },
+  {
+   "id": 33,
+   "text": "Dziś wieczorem zostaw sobie pod drzwiami jedną małą rzecz. Taką, z której jutro się ucieszysz. A w następnym odcinku: dlaczego pierwsze wrażenie tak trudno zmienić.",
+   "t0": 311.137,
+   "t1": 321.907,
+   "map": [
+    [
+     0,
+     58,
+     311.13723700000025,
+     314.6002370000003
+    ],
+    [
+     59,
+     94,
+     315.03323700000027,
+     316.93823700000024
+    ],
+    [
+     95,
+     117,
+     317.44223700000026,
+     318.70023700000024
+    ],
+    [
+     118,
+     164,
+     319.07023700000025,
+     321.9066859795921
+    ]
+   ],
+   "mode": "zdania",
+   "board_first": true
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Ukryta Lekcja, odcinek 8: „dlaczego obiecujesz sobie, że od jutra będzie inaczej”
 
-Status: **czeka na nagranie** (scenariusz 24.12.2026). 33 fragmentów, 739 słów (4654 znaków), czyli ok. 5 min lektora (głos: klon „yooyo”, Eleven v4).
+Status: **wyprodukowany 28.12.2026, publikacja 29.12.2026 18:00** (scenariusz 24.12.2026). 33 fragmentów, 739 słów (4654 znaków), czyli ok. 5 min lektora (głos: klon „yooyo”, Eleven v4).
 
 **Tytuł:** dlaczego obiecujesz sobie, że od jutra będzie inaczej
 **Miniatura:** dwie ściany obok siebie: po lewej maskotka wystawia ciężkie pudło pod drzwi z tabliczką „JUTRO”, po prawej za ścianą ta sama maskotka w kapeluszu i płaszczu, jak obcy, otwiera drzwi i widzi stos pudeł; żółtą kredą „OD JUTRA”.
