@@ -1,0 +1,452 @@
+{
+ "date": "2026-12-29",
+ "posts": [
+  {
+   "type": "mm_carousel",
+   "slug": "gpw-po-swietach-wall-street",
+   "time": "08:30",
+   "pl": {
+    "tag": "GIEŁDA",
+    "date": "29.12.2026",
+    "src": "Źródła: inwestycje.pl, XYZ, AP (Yahoo Finance), STL News, XTB",
+    "caption": "Po świętach GPW ruszyła w górę, a Wall Street lekko w dół 📈📉\n\nPoniedziałek był pierwszą sesją w Warszawie po przerwie świątecznej. WIG20 zyskał 1,24% i zamknął się na poziomie 4167,88 pkt. Najmocniej rosły PGE (ponad 5%), Kruk i Orlen (po ponad 3%).\n\nW Nowym Jorku było spokojniej: S&P 500 −0,16% (7418,97 pkt), Dow Jones −0,11%, Nasdaq −0,38%. W dół ciągnęły duże spółki technologiczne.\n\nMimo to S&P 500 jest w tym roku ok. 8,4% na plusie.\n\nZostały jeszcze dwie sesje w tym roku na GPW. Jak skończy WIG20? 👇\n\nŹródła: inwestycje.pl, XYZ, AP (Yahoo Finance), STL News, XTB\nInformacja, nie porada inwestycyjna.\n\n#gielda #gpw #wig20 #wallstreet #rynki",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "GPW I WALL STREET",
+      "title": "Po świętach Warszawa w górę, Nowy Jork w dół",
+      "big": "+1,24%",
+      "big_label": "WIG20 w poniedziałek, 4167,88 pkt",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Warszawa",
+      "items": [
+       "Pierwsza sesja po przerwie świątecznej",
+       "WIG20: <b>+1,24%</b>, do 4167,88 pkt",
+       "PGE ponad +5%, Kruk i Orlen ponad +3%",
+       "Słabiej: Pepco, Allegro, CD Projekt"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Nowy Jork",
+      "items": [
+       "S&P 500: −0,16%, do 7418,97 pkt",
+       "Dow Jones: −0,11%, Nasdaq: −0,38%",
+       "W dół ciągnęły duże spółki technologiczne"
+      ]
+     },
+     {
+      "kind": "bars",
+      "title": "S&P 500 w tym roku",
+      "a_label": "koniec 2025",
+      "a_value": "6845,50 pkt",
+      "a": 6845.5,
+      "b_label": "28.12.2026",
+      "b_value": "7418,97 pkt",
+      "b": 7418.97,
+      "note": "To ok. 8,4% w górę od początku roku."
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "To ostatni tydzień roku. Na GPW zostały jeszcze <b>2 sesje</b>, potem przerwa na Sylwestra i Nowy Rok."
+     }
+    ]
+   },
+   "en": {
+    "tag": "STOCKS",
+    "date": "Dec 29, 2026",
+    "src": "Sources: inwestycje.pl, XYZ, AP (Yahoo Finance), STL News, XTB",
+    "caption": "After Christmas, Warsaw rallied while Wall Street slipped 📈📉\n\nMonday was the Warsaw Stock Exchange's first session after the holiday break. The WIG20 gained 1.24% to close at 4,167.88. PGE led with a gain of more than 5%, while Kruk and Orlen each rose more than 3%.\n\nNew York was quieter: S&P 500 −0.16% (7,418.97), Dow −0.11%, Nasdaq −0.38%. Big Tech dragged the market lower.\n\nStill, the S&P 500 is up about 8.4% this year.\n\nWarsaw has two sessions left in 2026. Where will the WIG20 finish? 👇\n\nSources: inwestycje.pl, XYZ, AP (Yahoo Finance), STL News, XTB\nInformation, not financial advice.\n\n#stocks #poland #wallstreet #markets #investing",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WARSAW & WALL STREET",
+      "title": "After Christmas: Warsaw up, New York down",
+      "big": "+1.24%",
+      "big_label": "WIG20 on Monday, 4,167.88",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Warsaw",
+      "items": [
+       "First session after the holiday break",
+       "WIG20: <b>+1.24%</b> to 4,167.88",
+       "PGE up 5%+, Kruk and Orlen up 3%+",
+       "Laggards: Pepco, Allegro, CD Projekt"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "New York",
+      "items": [
+       "S&P 500: −0.16% to 7,418.97",
+       "Dow: −0.11%, Nasdaq: −0.38%",
+       "Big Tech dragged the market lower"
+      ]
+     },
+     {
+      "kind": "bars",
+      "title": "S&P 500 this year",
+      "a_label": "end of 2025",
+      "a_value": "6,845.50",
+      "a": 6845.5,
+      "b_label": "Dec 28, 2026",
+      "b_value": "7,418.97",
+      "b": 7418.97,
+      "note": "That's about 8.4% higher since January."
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "It's the last week of the year. Warsaw has <b>2 sessions</b> left before the New Year's break."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "mt-gox-34-tys-btc",
+   "time": "12:00",
+   "pl": {
+    "tag": "KRYPTO",
+    "date": "29.12.2026",
+    "src": "Źródła: The Block, The Crypto Basic, Cryptonomist, Arkham",
+    "mood": "down",
+    "caption": "Portfele Mt. Gox obudziły się po pół roku. Ruszyło 34 358 BTC 👀\n\nW poniedziałek nad ranem (ok. 5:30 czasu polskiego) z portfeli przypisanych Mt. Gox wyszło ok. 34 358 BTC, czyli ok. 1,66 mld $. Trafiły na nowe adresy. To pierwszy taki ruch od 2 czerwca.\n\nMt. Gox to giełda kryptowalut, która upadła w 2014 r. Spłaty wierzycieli trwają od lipca 2024 r., a termin przesunięto do 31 października 2027 r.\n\nNie wiadomo, czy to spłaty, sprzedaż, czy tylko przeniesienie między własnymi portfelami. Rynek boi się jednak, że część monet może trafić na sprzedaż.\n\nCo myślisz: spłaty czy zwykłe przetasowanie? 👇\n\nŹródła: The Block, The Crypto Basic, Cryptonomist, Arkham\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #krypto #mtgox #btc #kryptowaluty",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "MT. GOX",
+      "title": "Portfele upadłej giełdy ruszyły po pół roku",
+      "big": "34&nbsp;358",
+      "big_label": "BTC (ok. 1,66 mld $) na nowych adresach",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Co się stało",
+      "items": [
+       "Poniedziałek nad ranem: przelewy na nowe adresy",
+       "Pierwszy taki ruch od <b>2 czerwca</b>",
+       "Na adresach Mt. Gox zostało ok. 29 BTC (Arkham)"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Czym jest Mt. Gox",
+      "items": [
+       "Giełda krypto, która upadła w <b>2014 r.</b>",
+       "Spłaty wierzycieli trwają od lipca 2024 r.",
+       "Termin spłat: <b>31 października 2027</b>"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Nie wiadomo, czy to spłaty, czy przeniesienie. Rynek boi się, że część monet <b>trafi na sprzedaż</b>."
+     }
+    ]
+   },
+   "en": {
+    "tag": "CRYPTO",
+    "date": "Dec 29, 2026",
+    "src": "Sources: The Block, The Crypto Basic, Cryptonomist, Arkham",
+    "mood": "down",
+    "caption": "Mt. Gox wallets woke up after six months. 34,358 BTC just moved 👀\n\nEarly Monday (around 04:30 UTC), wallets linked to Mt. Gox sent about 34,358 BTC, roughly $1.66B, to new addresses. It's the first such move since June 2.\n\nMt. Gox is the crypto exchange that collapsed in 2014. Creditor repayments have been running since July 2024, and the deadline was extended to Oct 31, 2027.\n\nIt's unclear whether this is repayments, a sale or just a shuffle between its own wallets. But the market worries some of the coins could be sold.\n\nWhat's your take: repayments or a reshuffle? 👇\n\nSources: The Block, The Crypto Basic, Cryptonomist, Arkham\nInformation, not financial advice.\n\n#bitcoin #crypto #mtgox #btc #cryptocurrency",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "MT. GOX",
+      "title": "A collapsed exchange's wallets move again",
+      "big": "34,358",
+      "big_label": "BTC (about $1.66B) sent to new addresses",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "What happened",
+      "items": [
+       "Early Monday: transfers to new addresses",
+       "First such move since <b>June 2</b>",
+       "About 29 BTC left on Mt. Gox addresses (Arkham)"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "What is Mt. Gox",
+      "items": [
+       "A crypto exchange that collapsed in <b>2014</b>",
+       "Creditor repayments since July 2024",
+       "Repayment deadline: <b>Oct 31, 2027</b>"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "It's unclear if this is repayments or a reshuffle. The market fears some coins <b>could be sold</b>."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_numbers",
+   "slug": "btc-wtorek-49k",
+   "time": "15:30",
+   "pl": {
+    "tag": "KRYPTO",
+    "date": "29.12.2026",
+    "kicker": "BITCOIN WE WTOREK",
+    "value": "≈49&nbsp;tys.&nbsp;$",
+    "value_label": "stan na 29.12, ok. 1:00–2:30",
+    "chart": {
+     "points": [
+      87509,
+      47700,
+      49000
+     ],
+     "labels": [
+      "koniec 2025",
+      "dołek 28.12",
+      "dziś"
+     ]
+    },
+    "rows": [
+     [
+      "vs koniec 2025",
+      "ok. −44%",
+      "dn"
+     ],
+     [
+      "dołek w poniedziałek",
+      "≈47,7 tys. $",
+      "dn"
+     ],
+     [
+      "Ethereum",
+      "≈1575 $",
+      ""
+     ]
+    ],
+    "src": "Źródła: KuCoin, Bitget, The Crypto Basic, UkrMedia",
+    "caption": "Bitcoin odrobił poniedziałkowy spadek, ale wciąż jest pod 50 000 $ 🪙\n\nW nocy z poniedziałku na wtorek bitcoin kosztował ok. 49 000 $ (KuCoin, Bitget). W poniedziałek na chwilę zszedł do ok. 47 700 $ (The Crypto Basic, UkrMedia), po tym jak ruszyły portfele Mt. Gox.\n\nEthereum: ok. 1575 $.\n\nOd początku roku bitcoin traci ok. 44% (koniec 2025 r.: ok. 87 500 $).\n\nZostały 3 dni roku. Pęknie jeszcze 50 000 $? 👇\n\nŹródła: KuCoin, Bitget, The Crypto Basic, UkrMedia\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #krypto #btc #ethereum #kryptowaluty"
+   },
+   "en": {
+    "tag": "CRYPTO",
+    "date": "Dec 29, 2026",
+    "kicker": "BITCOIN ON TUESDAY",
+    "value": "≈$49K",
+    "value_label": "as of Dec 29, ~00:00–01:30 UTC",
+    "chart": {
+     "points": [
+      87509,
+      47700,
+      49000
+     ],
+     "labels": [
+      "end of 2025",
+      "Dec 28 low",
+      "today"
+     ]
+    },
+    "rows": [
+     [
+      "vs end of 2025",
+      "about −44%",
+      "dn"
+     ],
+     [
+      "Monday's low",
+      "≈$47.7K",
+      "dn"
+     ],
+     [
+      "Ethereum",
+      "≈$1,575",
+      ""
+     ]
+    ],
+    "src": "Sources: KuCoin, Bitget, The Crypto Basic, UkrMedia",
+    "caption": "Bitcoin recovered Monday's drop, but it's still below $50,000 🪙\n\nOvernight into Tuesday, bitcoin traded around $49,000 (KuCoin, Bitget). On Monday it briefly fell to about $47,700 (The Crypto Basic, UkrMedia) after Mt. Gox wallets moved.\n\nEthereum: about $1,575.\n\nBitcoin is down about 44% this year (end of 2025: about $87,500).\n\n3 days left in the year. Will it reclaim $50,000? 👇\n\nSources: KuCoin, Bitget, The Crypto Basic, UkrMedia\nInformation, not financial advice.\n\n#bitcoin #crypto #btc #ethereum #cryptocurrency"
+   }
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "fed-protokol-styczen",
+   "time": "19:30",
+   "pl": {
+    "tag": "GOSPODARKA",
+    "date": "29.12.2026",
+    "src": "Źródła: Admiral Markets, Longbridge, The Inference, XTB (dane CME FedWatch)",
+    "caption": "Jutro Fed pokaże, o czym rozmawiał przed grudniową podwyżką 🏦\n\nW środę 30 grudnia o 20:00 czasu polskiego Fed opublikuje protokół z posiedzenia 8–9 grudnia. Wtedy podniósł stopy o 0,25 pkt proc., do 4,00–4,25%. Decyzja zapadła jednogłośnie (12:0) i była drugą podwyżką w tym roku.\n\nInflacja wciąż jest wysoko: wskaźnik PCE za listopad to 3,8% r/r, a bazowy 3,4%. Cel Fed to 2%.\n\nRynek wycenia ok. 85% szans na kolejną podwyżkę 27 stycznia (dane CME FedWatch).\n\nPotwierdzi to protokół? 👇\n\nŹródła: Admiral Markets, Longbridge, The Inference, XTB (dane CME FedWatch)\nInformacja, nie porada inwestycyjna.\n\n#fed #stopyprocentowe #inflacja #gospodarka #rynki",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "FED",
+      "title": "Jutro protokół Fed. Rynek czeka na sygnał",
+      "big": "85%",
+      "big_label": "szans na podwyżkę 27 stycznia (CME FedWatch)",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Co było w grudniu",
+      "items": [
+       "9 grudnia: podwyżka o <b>0,25 pkt proc.</b>",
+       "Stopy: 4,00–4,25%",
+       "Głosowanie 12:0, druga podwyżka w 2026 r."
+      ]
+     },
+     {
+      "kind": "bars",
+      "title": "Inflacja PCE w USA",
+      "a_label": "cel Fed",
+      "a_value": "2%",
+      "a": 2.0,
+      "b_label": "listopad 2026",
+      "b_value": "3,8%",
+      "b": 3.8,
+      "note": "Inflacja bazowa PCE: 3,4% r/r."
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Protokół: <b>środa, 20:00</b> czasu polskiego. Pokaże, jak bardzo Fed martwi się inflacją przed decyzją 27 stycznia."
+     }
+    ]
+   },
+   "en": {
+    "tag": "ECONOMY",
+    "date": "Dec 29, 2026",
+    "src": "Sources: Admiral Markets, Longbridge, The Inference, XTB (CME FedWatch data)",
+    "caption": "Tomorrow the Fed shows what it discussed before December's hike 🏦\n\nOn Wednesday, Dec 30, at 2 p.m. ET, the Fed releases the minutes of its Dec 8–9 meeting. It raised rates by 0.25 points to 4.00–4.25%. The vote was unanimous (12–0), and it was the second hike this year.\n\nInflation is still high: November PCE inflation was 3.8% year over year, with core at 3.4%. The Fed's target is 2%.\n\nMarkets price about an 85% chance of another hike on Jan 27 (CME FedWatch data).\n\nWill the minutes back that up? 👇\n\nSources: Admiral Markets, Longbridge, The Inference, XTB (CME FedWatch data)\nInformation, not financial advice.\n\n#fed #interestrates #inflation #economy #markets",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "FED",
+      "title": "Fed minutes tomorrow. Markets want a signal",
+      "big": "85%",
+      "big_label": "odds of a Jan 27 hike (CME FedWatch)",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "What happened in December",
+      "items": [
+       "Dec 9: a <b>0.25-point</b> hike",
+       "Rates: 4.00–4.25%",
+       "Vote 12–0, second hike of 2026"
+      ]
+     },
+     {
+      "kind": "bars",
+      "title": "US PCE inflation",
+      "a_label": "Fed target",
+      "a_value": "2%",
+      "a": 2.0,
+      "b_label": "Nov 2026",
+      "b_value": "3.8%",
+      "b": 3.8,
+      "note": "Core PCE inflation: 3.4% year over year."
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "Minutes: <b>Wednesday, 2 p.m. ET</b>. They'll show how worried the Fed is about inflation before Jan 27."
+     }
+    ]
+   }
+  },
+  {
+   "type": "ukryta_yt",
+   "slug": "efekt-obdarowanego-postepu",
+   "time": "19:00",
+   "src": "Nunes i Drèze, Journal of Consumer Research (2006)",
+   "caption": "Dlaczego łatwiej kończysz to, co już zaczęte? 🎟️\n\nTo nie kwestia silnej woli. Psychologowie nazywają to efektem obdarowanego postępu: kiedy czujesz, że już ruszyłeś, meta wydaje się bliżej i łatwiej do niej dojść.\n\nJoseph Nunes i Xavier Drèze sprawdzili to na myjni samochodowej. 300 klientów dostało karty lojalnościowe. Jedni: 8 pustych pól do darmowego mycia. Drudzy: 10 pól, z czego 2 już podbite. W obu przypadkach trzeba było przyjechać 8 razy. Kartę zapełniło 19% osób z pierwszej grupy i 34% z drugiej. Ci drudzy przyjeżdżali też coraz częściej, im bliżej było nagrody.\n\nPrzed nowym rokiem kusi, żeby zaczynać od zera. A przecież masz już za sobą sporo pieczątek.\n\nZapisz, zanim napiszesz listę postanowień.\n\nŹródła: Nunes, Drèze, „The Endowed Progress Effect: How Artificial Advancement Increases Effort”, Journal of Consumer Research (2006); Knowledge at Wharton; Coglode\n\nObserwuj @ukryta.lekcja i zajrzyj na kanał „Ukryta Lekcja” na YouTube.\n\n#ukrytalekcja #psychologia #motywacja #nowyrok #nawyki",
+   "slides": [
+    {
+     "title": "dlaczego łatwiej kończysz to, co <em>już zaczęte?</em>",
+     "lines": [
+      "dwie karty na myjni.",
+      "tyle samo myć do darmowego.",
+      "jedną kończy prawie 2× więcej osób."
+     ],
+     "pose": "think"
+    },
+    {
+     "title": "to nie <em>silna wola.</em>",
+     "lines": [
+      "to efekt obdarowanego postępu.",
+      "gdy czujesz, że już ruszyłeś,",
+      "meta wydaje się bliżej."
+     ],
+     "pose": "point"
+    },
+    {
+     "kicker": "eksperyment, myjnia samochodowa",
+     "title": "300 kart lojalnościowych",
+     "box": {
+      "n": "8",
+      "l": "myć do darmowego"
+     },
+     "lines": [
+      "karta A: 8 pustych pól.",
+      "karta B: 10 pól,",
+      "ale <em>2 już podbite.</em>"
+     ],
+     "pose": "point"
+    },
+    {
+     "title": "kto zapełnił kartę?",
+     "bars": {
+      "a": [
+       "8 pustych",
+       "19%",
+       19
+      ],
+      "b": [
+       "2 podbite",
+       "34%",
+       34
+      ]
+     },
+     "lines": [
+      "ta sama droga.",
+      "inny start."
+     ],
+     "pose": "wow"
+    },
+    {
+     "title": "i robili to <em>szybciej.</em>",
+     "lines": [
+      "im bliżej było nagrody,",
+      "tym częściej przyjeżdżali."
+     ],
+     "pose": "hips"
+    },
+    {
+     "title": "<em>ukryta lekcja:</em>",
+     "lines": [
+      "nowy rok nie zaczyna się od zera.",
+      "policz, co już masz za sobą.",
+      "to są twoje pieczątki."
+     ],
+     "pose": "wave"
+    },
+    {
+     "title": "zapisz to",
+     "lines": [
+      "zanim napiszesz listę",
+      "postanowień od nowa.",
+      "<em>start nie musi być pusty.</em>"
+     ],
+     "pose": "wave"
+    }
+   ]
+  }
+ ]
+}
