@@ -1,0 +1,415 @@
+{
+ "date": "2026-12-30",
+ "posts": [
+  {
+   "type": "mm_carousel",
+   "slug": "wig20-szosty-wzrost",
+   "time": "08:30",
+   "pl": {
+    "tag": "GIEŁDA",
+    "date": "30.12.2026",
+    "src": "Źródła: ISBnews (inwestycje.pl), XYZ, Strefa Biznesu, Strefa Inwestorów",
+    "caption": "WIG20 rośnie szóstą sesję z rzędu, a mWIG40 bije rekord 📈\n\nWe wtorek WIG20 zyskał 1,60% i zamknął się na poziomie 4234,61 pkt. Najmocniej rosły Tauron (+3,57%) i Orlen (+3,46%), mocne były też banki.\n\nmWIG40 ustanowił nowy rekord wszech czasów. Szerokiemu WIG-owi do rekordu brakuje ok. 500 pkt.\n\nDziś ostatnia sesja roku: 31 grudnia GPW jest zamknięta.\n\nJak myślisz, WIG20 zamknie rok siódmym wzrostem z rzędu? 👇\n\nŹródła: ISBnews (inwestycje.pl), XYZ, Strefa Biznesu, Strefa Inwestorów\nInformacja, nie porada inwestycyjna.\n\n#gielda #gpw #wig20 #mwig40 #rynki",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "GPW",
+      "title": "WIG20 w górę szóstą sesję z rzędu",
+      "big": "+1,60%",
+      "big_label": "WIG20 we wtorek, 4234,61 pkt",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Wtorek w Warszawie",
+      "items": [
+       "WIG20: <b>+1,60%</b>, do 4234,61 pkt",
+       "WIG: +1,64%, mWIG40: +1,79%",
+       "Liderzy: Tauron +3,57%, Orlen +3,46%",
+       "Erste Bank Polska +3,09%"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Rekordy blisko",
+      "items": [
+       "mWIG40: <b>nowy rekord</b> wszech czasów",
+       "WIG: ok. 500 pkt do rekordu",
+       "WIG20: rekord jeszcze nie padł"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Środa to <b>ostatnia sesja 2026 roku</b>. 31 grudnia GPW jest zamknięta, handel wraca w styczniu."
+     }
+    ]
+   },
+   "en": {
+    "tag": "STOCKS",
+    "date": "Dec 30, 2026",
+    "src": "Sources: ISBnews (inwestycje.pl), XYZ, Strefa Biznesu, Strefa Inwestorów",
+    "caption": "Poland's WIG20 rose for a sixth straight session, and the mWIG40 hit a record 📈\n\nOn Tuesday the WIG20 gained 1.60% to close at 4,234.61. Tauron (+3.57%) and Orlen (+3.46%) led, and banks were strong too.\n\nThe mid-cap mWIG40 set a new all-time high. The broad WIG index is about 500 points short of its record.\n\nToday is the last session of the year: the Warsaw Stock Exchange is closed on Dec 31.\n\nWill the WIG20 close the year with a seventh straight gain? 👇\n\nSources: ISBnews (inwestycje.pl), XYZ, Strefa Biznesu, Strefa Inwestorów\nInformation, not financial advice.\n\n#stocks #poland #wig20 #markets #investing",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WARSAW STOCK EXCHANGE",
+      "title": "WIG20 up for a sixth straight session",
+      "big": "+1.60%",
+      "big_label": "WIG20 on Tuesday, 4,234.61",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Tuesday in Warsaw",
+      "items": [
+       "WIG20: <b>+1.60%</b> to 4,234.61",
+       "WIG: +1.64%, mWIG40: +1.79%",
+       "Leaders: Tauron +3.57%, Orlen +3.46%",
+       "Erste Bank Polska +3.09%"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Records in sight",
+      "items": [
+       "mWIG40: <b>new all-time high</b>",
+       "WIG: about 500 points from its record",
+       "WIG20: no record yet"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "Wednesday is <b>the last session of 2026</b>. Warsaw is closed on Dec 31, and trading resumes in January."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "gemini-kod-skopiowany",
+   "time": "12:00",
+   "pl": {
+    "tag": "AI",
+    "date": "30.12.2026",
+    "src": "Źródła: Yahoo Finance, Investing.com, StockTitan, Alphabet (8-K)",
+    "caption": "Ktoś w święta skopiował kod dwóch modeli Gemini 🔓\n\nAlphabet poinformował we wtorek w raporcie dla amerykańskiego regulatora (SEC), że 24 i 25 grudnia ktoś z zewnątrz dostał się do testowego środowiska Google w chmurze. Wykorzystał lukę związaną z danymi logowania pracownika.\n\nSkopiował kod dwóch modeli: Gemini 4 Hydrogen i Gemini 4 Carbon. Google twierdzi, że nie ma dowodów na dostęp do danych klientów, użytkowników ani danych treningowych. Dostęp zablokowano, a firma współpracuje z organami ścigania.\n\nAkcje Alphabet spadły we wtorek o ok. 1,6%.\n\nCo myślisz: poważny problem czy wpadka bez skutków? 👇\n\nŹródła: Yahoo Finance, Investing.com, StockTitan, Alphabet (formularz 8-K)\nInformacja, nie porada inwestycyjna.\n\n#ai #google #gemini #cyberbezpieczenstwo #technologia",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "ALPHABET / GOOGLE",
+      "title": "W święta ktoś skopiował kod dwóch modeli Gemini",
+      "big": "24–25.12",
+      "big_label": "włamanie do środowiska testowego",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "Co się stało",
+      "items": [
+       "Atak na <b>testowe środowisko</b> Google w chmurze",
+       "Luka związana z danymi logowania pracownika",
+       "Skopiowano kod: Gemini 4 Hydrogen i Carbon"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Czego nie ruszono",
+      "items": [
+       "Brak dowodów na dostęp do <b>danych klientów</b>",
+       "Ani do danych użytkowników i treningowych",
+       "Dostęp zablokowany, sprawą zajmują się służby"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Modele AI to dziś jedne z najcenniejszych aktywów firm. Akcje Alphabet spadły we wtorek o <b>ok. 1,6%</b>."
+     }
+    ],
+    "mood": "down"
+   },
+   "en": {
+    "tag": "AI",
+    "date": "Dec 30, 2026",
+    "src": "Sources: Yahoo Finance, Investing.com, StockTitan, Alphabet (8-K)",
+    "caption": "Someone copied code from two Gemini models over Christmas 🔓\n\nAlphabet said in an SEC filing on Tuesday that an outside attacker got into a Google cloud testing environment on Dec 24 and 25, exploiting a vulnerability tied to an employee credential.\n\nThe attacker copied code from two models: Gemini 4 Hydrogen and Gemini 4 Carbon. Google says it found no evidence that customer, user or training data was accessed. Access was blocked, and the company is working with law enforcement.\n\nAlphabet shares fell about 1.6% on Tuesday.\n\nWhat's your take: serious problem or a contained slip? 👇\n\nSources: Yahoo Finance, Investing.com, StockTitan, Alphabet (Form 8-K)\nInformation, not financial advice.\n\n#ai #google #gemini #cybersecurity #tech",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "ALPHABET / GOOGLE",
+      "title": "Code from two Gemini models copied over Christmas",
+      "big": "2 models",
+      "big_label": "Gemini code copied, Dec 24–25",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "What happened",
+      "items": [
+       "Attack on a Google cloud <b>test environment</b>",
+       "Flaw tied to an employee credential",
+       "Code copied: Gemini 4 Hydrogen and Carbon"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "What wasn't touched",
+      "items": [
+       "No evidence of access to <b>customer data</b>",
+       "Or to user and training data",
+       "Access blocked, law enforcement involved"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "AI models are now among companies' most valuable assets. Alphabet shares fell <b>about 1.6%</b> on Tuesday."
+     }
+    ],
+    "mood": "down"
+   }
+  },
+  {
+   "type": "mm_numbers",
+   "slug": "btc-sroda-48k",
+   "time": "15:30",
+   "pl": {
+    "tag": "KRYPTO",
+    "date": "30.12.2026",
+    "kicker": "BITCOIN W ŚRODĘ",
+    "value": "≈48,1&nbsp;tys.&nbsp;$",
+    "value_label": "stan w nocy z 29 na 30.12",
+    "chart": {
+     "points": [
+      87509,
+      47700,
+      48100
+     ],
+     "labels": [
+      "koniec 2025",
+      "dołek 28.12",
+      "dziś"
+     ]
+    },
+    "rows": [
+     [
+      "vs koniec 2025",
+      "ok. −45%",
+      "dn"
+     ],
+     [
+      "ETF-y BTC 28.12",
+      "+147,8 mln $",
+      "upc"
+     ],
+     [
+      "Ethereum",
+      "≈1540 $",
+      ""
+     ]
+    ],
+    "src": "Źródła: FXStreet, Yahoo Finance, crypto.news, CryptoTimes",
+    "caption": "Bitcoin znów zszedł w okolice 48 000 $ 🪙\n\nW nocy z wtorku na środę bitcoin kosztował ok. 48 100 $ (FXStreet). We wtorek handlowano nim w okolicach 48 000–48 200 $ (Yahoo Finance), gdy rosły rentowności obligacji w USA.\n\nDo amerykańskich ETF-ów na bitcoina 28 grudnia napłynęło netto 147,8 mln $ (crypto.news, CryptoTimes). Ethereum: ok. 1540 $.\n\nOd początku roku bitcoin traci ok. 45% (koniec 2025 r.: ok. 87 500 $).\n\nDziś o 20:00 protokół z grudniowego posiedzenia Fed. Ruszy rynek? 👇\n\nŹródła: FXStreet, Yahoo Finance, crypto.news, CryptoTimes\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #krypto #btc #ethereum #kryptowaluty"
+   },
+   "en": {
+    "tag": "CRYPTO",
+    "date": "Dec 30, 2026",
+    "kicker": "BITCOIN ON WEDNESDAY",
+    "value": "≈$48.1K",
+    "value_label": "as of overnight Dec 29–30",
+    "chart": {
+     "points": [
+      87509,
+      47700,
+      48100
+     ],
+     "labels": [
+      "end of 2025",
+      "Dec 28 low",
+      "today"
+     ]
+    },
+    "rows": [
+     [
+      "vs end of 2025",
+      "about −45%",
+      "dn"
+     ],
+     [
+      "BTC ETFs, Dec 28",
+      "+$147.8M",
+      "upc"
+     ],
+     [
+      "Ethereum",
+      "≈$1,540",
+      ""
+     ]
+    ],
+    "src": "Sources: FXStreet, Yahoo Finance, crypto.news, CryptoTimes",
+    "caption": "Bitcoin slipped back to around $48,000 🪙\n\nOvernight into Wednesday, bitcoin traded around $48,100 (FXStreet). On Tuesday it hovered around $48,000–48,200 (Yahoo Finance) as US bond yields climbed.\n\nUS spot bitcoin ETFs took in a net $147.8M on Dec 28 (crypto.news, CryptoTimes). Ethereum: about $1,540.\n\nBitcoin is down about 45% this year (end of 2025: about $87,500).\n\nThe Fed minutes from December's meeting are out today at 2 p.m. ET. Will they move the market? 👇\n\nSources: FXStreet, Yahoo Finance, crypto.news, CryptoTimes\nInformation, not financial advice.\n\n#bitcoin #crypto #btc #ethereum #cryptocurrency"
+   }
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "sp500-krzyz-smierci",
+   "time": "19:30",
+   "pl": {
+    "tag": "GIEŁDA",
+    "date": "30.12.2026",
+    "mood": "down",
+    "src": "Źródła: AP (Yahoo Finance), StockTitan, The Boston Report, KuCoin News",
+    "caption": "Na wykresie S&P 500 pojawił się „krzyż śmierci” 📉\n\nWe wtorek S&P 500 spadł o 0,34%, do 7393 pkt. Średnia z ostatnich 50 sesji zeszła poniżej średniej z 200 sesji. Analitycy nazywają to „krzyżem śmierci”. Pierwszy raz od kwietnia 2025 r.\n\nTo sygnał liczony z przeszłych notowań, więc sam w sobie niczego nie przesądza.\n\nW dół ciągnęły spółki od chipów (Micron −4,5%, Nvidia −1,2%). Rentowność 10-letnich obligacji USA wzrosła do ok. 5,06%, a w trakcie dnia dotknęła 5,10%.\n\nMimo to S&P 500 jest w tym roku ok. 8% na plusie. Dziś o 20:00 Fed publikuje protokół z grudniowego posiedzenia.\n\nPrzejmujesz się takimi sygnałami? 👇\n\nŹródła: AP (Yahoo Finance), StockTitan, The Boston Report, KuCoin News\nInformacja, nie porada inwestycyjna.\n\n#gielda #sp500 #wallstreet #obligacje #rynki",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "S&P 500",
+      "title": "Na wykresie S&P 500 pojawił się „krzyż śmierci”",
+      "big": "−0,34%",
+      "big_label": "we wtorek, do 7393 pkt",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "Co to znaczy",
+      "items": [
+       "Średnia z 50 sesji <b>spadła poniżej</b> średniej z 200",
+       "Pierwszy raz od kwietnia 2025 r.",
+       "Sygnał z przeszłości, a nie pewna prognoza"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Co ciążyło",
+      "items": [
+       "Chipy: Micron <b>−4,5%</b>, Nvidia −1,2%",
+       "10-letnie obligacje USA: ok. 5,06%",
+       "W trakcie dnia rentowność nawet 5,10%"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Mimo spadków S&P 500 jest w tym roku <b>ok. 8% na plusie</b>. Dziś o 20:00 Fed pokaże protokół z grudnia."
+     }
+    ]
+   },
+   "en": {
+    "tag": "STOCKS",
+    "date": "Dec 30, 2026",
+    "mood": "down",
+    "src": "Sources: AP (Yahoo Finance), StockTitan, The Boston Report, KuCoin News",
+    "caption": "A \"death cross\" just showed up on the S&P 500 chart 📉\n\nOn Tuesday the S&P 500 fell 0.34% to 7,393. Its 50-day moving average dropped below its 200-day average, a pattern traders call a \"death cross.\" It's the first one since April 2025.\n\nIt's based on past prices, so on its own it doesn't decide what comes next.\n\nChip stocks led the decline (Micron −4.5%, Nvidia −1.2%). The 10-year Treasury yield rose to about 5.06% and touched 5.10% during the day.\n\nStill, the S&P 500 is up about 8% this year. The Fed releases its December meeting minutes today at 2 p.m. ET.\n\nDo signals like this worry you? 👇\n\nSources: AP (Yahoo Finance), StockTitan, The Boston Report, KuCoin News\nInformation, not financial advice.\n\n#stocks #sp500 #wallstreet #bonds #markets",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "S&P 500",
+      "title": "A “death cross” shows up on the S&P 500",
+      "big": "−0.34%",
+      "big_label": "on Tuesday, to 7,393",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "What it means",
+      "items": [
+       "50-day average <b>fell below</b> the 200-day",
+       "First time since April 2025",
+       "A backward-looking signal, not a forecast"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "What weighed",
+      "items": [
+       "Chips: Micron <b>−4.5%</b>, Nvidia −1.2%",
+       "10-year Treasury yield: about 5.06%",
+       "It touched 5.10% during the day"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "Despite the drop, the S&P 500 is <b>up about 8%</b> this year. The Fed's December minutes are out today at 2 p.m. ET."
+     }
+    ]
+   }
+  },
+  {
+   "type": "bangla_yt",
+   "slug": "van-meegeren-skrot",
+   "time": "18:00",
+   "src": "Wikipedia, Essential Vermeer, History Hit, TheCollector",
+   "caption": "Rok 1945. Holenderska policja aresztuje malarza: sprzedał nazistom „Vermeera”. Jedyna obrona? Udowodnić, że to podróbka 🎨\n\nHan van Meegeren latami podrabiał Vermeera. Do farby dodawał bakelit, gotowe płótna piekł w piekarniku, a w pęknięcia wcierał czarny tusz, żeby wyglądały na stare.\n\nNabrał znawców, muzeum w Rotterdamie i Hermanna Göringa, który za jedną podróbkę oddał ponad sto prawdziwych obrazów (źródła podają 127, 137 albo ok. 200).\n\nPo aresztowaniu przyznał się, a żeby mu uwierzono, namalował nowego „Vermeera” przy świadkach. Ostatecznie skazano go za fałszerstwo i oszustwo na rok więzienia.\n\nCały odcinek: kanał „Nie wiem, ale bangla” na YouTube. Jest w nim kopalnia soli, kawałek bakelitu i sondaż z 1947 roku.\n\nWyślij to komuś, kto zawsze mówi „to nie podróbka, to wersja inspirowana” 👇\n\nŹródła: Wikipedia (Han van Meegeren), Essential Vermeer, History Hit, TheCollector, Messy Nessy Chic\n\nObserwuj @niewiemalebangla i zajrzyj na kanał „Nie wiem, ale bangla” na YouTube.\n\n#historia #ciekawostki #dziwnehistorie #vermeer #niewiemalebangla",
+   "slides": [
+    {
+     "head": "Oszukał Göringa",
+     "sub": "a potem musiał udowodnić, że jest oszustem",
+     "chip": "dziwne historie",
+     "cards": [
+      [
+       "🎨",
+       "fałszywy Vermeer"
+      ],
+      [
+       "🔥",
+       "obraz z piekarnika"
+      ],
+      [
+       "🚔",
+       "areszt, 1945"
+      ]
+     ],
+     "stamp": "serio"
+    },
+    {
+     "head": "Przepis na Vermeera",
+     "chip": "Han van Meegeren",
+     "list": [
+      [
+       "🧪",
+       "Do farby dodawał <b>bakelit</b>, wczesny plastik"
+      ],
+      [
+       "🔥",
+       "Gotowy obraz <b>piekł w piekarniku</b>"
+      ],
+      [
+       "🖤",
+       "W pęknięcia wcierał <b>czarny tusz</b>"
+      ],
+      [
+       "🧐",
+       "Nabrał największego znawcę Vermeera"
+      ]
+     ]
+    },
+    {
+     "head": "Göring też kupił",
+     "chip": "II wojna",
+     "paper_kicker": "„Chrystus i jawnogrzesznica”",
+     "paper": "Za jedną podróbkę oddał <b>ponad 100 prawdziwych obrazów</b>. Źródła podają 127, 137 albo ok. 200."
+    },
+    {
+     "head": "Przyznaję się!",
+     "chip": "1945",
+     "paper_kicker": "zarzut: współpraca z wrogiem",
+     "paper": "Żeby mu uwierzono, namalował nowego „Vermeera” <b>przy świadkach</b>. Wyrok: rok więzienia za fałszerstwo."
+    },
+    {
+     "head": "Cały odcinek",
+     "chip": "youtube",
+     "paper_kicker": "kopalnia soli, bakelit i sondaż z 1947",
+     "paper": "Kanał <b>„Nie wiem, ale bangla”</b> na YouTube."
+    },
+    {
+     "head": "Wyślij to komuś",
+     "cta": "kto mówi „to <b>wersja inspirowana</b>”",
+     "cta_small": "a nie podróbka (chyba)"
+    }
+   ]
+  }
+ ]
+}
