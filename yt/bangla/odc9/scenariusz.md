@@ -36,7 +36,7 @@ Status: **czeka na nagranie** (scenariusz 31.12.2026). 35 fragmentów, 644 słó
 *Plansza:* słownik kredą „STUB = kikut”; strzałka do ogonka kota; naklejka „(chyba)”
 
 ### 3. Przebieg: wybory, których…
-**F07.** I teraz najlepsze. Podobno w tym samym roku w Talkeetnie były wybory. Mieszkańcom nie podobał się żaden kandydat. Więc ludzie dopisywali na kartach własne imię. Stubbs.
+**F07.** I teraz najlepsze. Podobno w tym samym roku w Talkeetnie były wybory. Mieszkańcom nie podobał się żaden kandydat. Więc ludzie dopisywali na kartach zupełnie inne imię. Stubbs.
 *Plansza:* urna, karty z dwoma kreskówkowymi kandydatami (bez twarzy) przekreślonymi; ręka dopisuje długopisem „STUBBS” i łapkę; pieczątka „podobno”
 
 **F08.** I kot wygrywa. Kociak, który nie skończył jeszcze roku, zostaje burmistrzem. Bez programu, bez debat, bez ani jednej obietnicy.
