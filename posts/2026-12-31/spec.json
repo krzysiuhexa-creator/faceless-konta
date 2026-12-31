@@ -1,0 +1,444 @@
+{
+ "date": "2026-12-31",
+ "posts": [
+  {
+   "type": "mm_carousel",
+   "slug": "wall-street-dow-ponizej-50k",
+   "time": "08:30",
+   "pl": {
+    "tag": "GIEŁDA",
+    "date": "31.12.2026",
+    "mood": "down",
+    "src": "Źródła: AP (Toledo Blade, Finance in Time), CEO Economy",
+    "caption": "Dow Jones znów poniżej 50 000 pkt przed ostatnią sesją roku 📉\n\nW środę Wall Street spadała trzeci dzień z rzędu. Dow stracił 493 pkt (−1,0%) i zamknął się na 49 962,51 pkt. S&P 500: −0,84%, do 7331,44 pkt. Nasdaq: −0,83%.\n\nNajmocniej traciły duże spółki technologiczne: Nvidia ok. −2,5%, Meta ok. −2,3%.\n\nMimo to rok jest na plusie: S&P 500 ok. +7,1%, Nasdaq ok. +6,4%, Dow ok. +4%. Dziś w USA ostatnia sesja 2026 roku.\n\nObstawiasz zielony czy czerwony koniec roku? 👇\n\nŹródła: AP (Toledo Blade, Finance in Time), CEO Economy\nInformacja, nie porada inwestycyjna.\n\n#gielda #wallstreet #dowjones #sp500 #rynki",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WALL STREET",
+      "title": "Dow znów poniżej 50&nbsp;000&nbsp;pkt",
+      "big": "−1,0%",
+      "big_label": "Dow w środę, 49 962,51 pkt",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "Trzeci spadek z rzędu",
+      "items": [
+       "S&P 500: <b>−0,84%</b>, do 7331,44 pkt",
+       "Nasdaq: −0,83%",
+       "Dow: −493 pkt",
+       "Nvidia ok. −2,5%, Meta ok. −2,3%"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Cały 2026 rok",
+      "items": [
+       "S&P 500: ok. +7,1%",
+       "Nasdaq: ok. +6,4%",
+       "Dow: ok. +4%"
+      ],
+      "stat": "31.12",
+      "stat_label": "dziś ostatnia sesja roku w USA"
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "<b>Końcówka roku jest słaba</b>, ale bilans 2026 wciąż na plusie. Dziś okaże się, z jakim wynikiem indeksy wejdą w 2027."
+     }
+    ]
+   },
+   "en": {
+    "tag": "STOCKS",
+    "date": "Dec 31, 2026",
+    "mood": "down",
+    "src": "Sources: AP (Toledo Blade, Finance in Time), CEO Economy",
+    "caption": "The Dow slipped back below 50,000 ahead of the year's final session 📉\n\nOn Wednesday Wall Street fell for a third straight day. The Dow lost 493 points (−1.0%) to close at 49,962.51. S&P 500: −0.84% to 7,331.44. Nasdaq: −0.83%.\n\nBig tech led the way down: Nvidia about −2.5%, Meta about −2.3%.\n\nStill, the year is in the green: S&P 500 about +7.1%, Nasdaq about +6.4%, Dow about +4%. Today is the last US session of 2026.\n\nGreen or red finish to the year? 👇\n\nSources: AP (Toledo Blade, Finance in Time), CEO Economy\nInformation, not financial advice.\n\n#stocks #wallstreet #dowjones #sp500 #markets",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WALL STREET",
+      "title": "The Dow is back below 50,000",
+      "big": "−1.0%",
+      "big_label": "Dow on Wednesday, 49,962.51",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "Third straight loss",
+      "items": [
+       "S&P 500: <b>−0.84%</b> to 7,331.44",
+       "Nasdaq: −0.83%",
+       "Dow: −493 points",
+       "Nvidia about −2.5%, Meta about −2.3%"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "All of 2026",
+      "items": [
+       "S&P 500: about +7.1%",
+       "Nasdaq: about +6.4%",
+       "Dow: about +4%"
+      ],
+      "stat": "Dec 31",
+      "stat_label": "today is the last US session of the year"
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "<b>The year is ending on a weak note</b>, but 2026 is still in the green. Today decides the final score heading into 2027."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "gpw-rok-2026-wig-38",
+   "time": "12:00",
+   "pl": {
+    "tag": "GIEŁDA",
+    "date": "31.12.2026",
+    "src": "Źródła: inwestycje.pl, XYZ, PAP Biznes, Comparic, Parkiet",
+    "caption": "WIG kończy 2026 rok ok. 38% wyżej 📈\n\nW środę odbyła się ostatnia sesja roku na GPW. W trakcie dnia WIG ustanowił rekord wszech czasów: 162 855,86 pkt. Na zamknięciu spadł o 0,24%, do 161 660,73 pkt.\n\nCały rok: WIG ok. +38%. W 2025 r. zyskał ok. 47%, więc w dwa lata mniej więcej podwoił wartość.\n\nOstatnia sesja: WIG20 −0,26% (4223,68 pkt), mWIG40 −0,38%. Na plus wyszedł tylko sWIG80 (+0,6%).\n\nDziś GPW jest zamknięta, handel wraca 4 stycznia. Jaki będzie 2027? 👇\n\nŹródła: inwestycje.pl, XYZ, PAP Biznes, Comparic, Parkiet\nInformacja, nie porada inwestycyjna.\n\n#gielda #gpw #wig #wig20 #podsumowanieroku",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "GPW 2026",
+      "title": "WIG kończy rok z rekordem w tle",
+      "big": "≈+38%",
+      "big_label": "WIG w 2026 roku",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Dwa świetne lata",
+      "items": [
+       "2025: WIG ok. +47%",
+       "2026: WIG ok. +38%",
+       "Razem: mniej więcej <b>podwojenie</b> w dwa lata"
+      ],
+      "stat": "161 660,73",
+      "stat_label": "WIG na koniec 2026 roku (pkt)"
+     },
+     {
+      "kind": "bullets",
+      "title": "Ostatnia sesja, 30.12",
+      "items": [
+       "WIG: rekord w trakcie dnia, <b>162 855,86 pkt</b>",
+       "Zamknięcie WIG: 161 660,73 pkt (−0,24%)",
+       "WIG20: 4223,68 pkt (−0,26%)",
+       "Na plusie tylko sWIG80: +0,6%"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Polska giełda miała <b>drugi z rzędu bardzo mocny rok</b>, mimo że dzień przed sylwestrem skończył się lekkim spadkiem."
+     }
+    ]
+   },
+   "en": {
+    "tag": "STOCKS",
+    "date": "Dec 31, 2026",
+    "src": "Sources: inwestycje.pl, XYZ, PAP Biznes, Comparic, Parkiet",
+    "caption": "Poland's WIG index ends 2026 up about 38% 📈\n\nWednesday was the last trading day of the year in Warsaw. During the session the WIG hit an all-time high of 162,855.86. It then closed 0.24% lower at 161,660.73.\n\nFull year: WIG up about 38%. It gained about 47% in 2025, so it has roughly doubled in two years.\n\nLast session: WIG20 −0.26% (4,223.68), mWIG40 −0.38%. Only the small-cap sWIG80 rose (+0.6%).\n\nWarsaw is closed today. What will 2027 bring? 👇\n\nSources: inwestycje.pl, XYZ, PAP Biznes, Comparic, Parkiet\nInformation, not financial advice.\n\n#stocks #poland #wig20 #markets #investing",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WARSAW STOCK EXCHANGE",
+      "title": "Poland's WIG ends 2026 near a record",
+      "big": "≈+38%",
+      "big_label": "WIG index in 2026",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Two strong years",
+      "items": [
+       "2025: WIG up about 47%",
+       "2026: WIG up about 38%",
+       "Together: <b>roughly doubled</b> in two years"
+      ],
+      "stat": "161,660.73",
+      "stat_label": "WIG at the end of 2026"
+     },
+     {
+      "kind": "bullets",
+      "title": "Last session, Dec 30",
+      "items": [
+       "WIG: intraday record, <b>162,855.86</b>",
+       "WIG close: 161,660.73 (−0.24%)",
+       "WIG20: 4,223.68 (−0.26%)",
+       "Only the sWIG80 rose: +0.6%"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "Poland's stock market posted <b>a second very strong year in a row</b>, even though the final session ended slightly lower."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_numbers",
+   "slug": "btc-sylwester-51k",
+   "time": "15:30",
+   "pl": {
+    "tag": "KRYPTO",
+    "date": "31.12.2026",
+    "kicker": "BITCOIN W SYLWESTRA",
+    "value": "≈50,6&nbsp;tys.&nbsp;$",
+    "value_label": "stan 31.12 ok. 3:15",
+    "chart": {
+     "points": [
+      87498,
+      47700,
+      50650
+     ],
+     "labels": [
+      "1.01.2026",
+      "dołek 28.12",
+      "dziś w nocy"
+     ]
+    },
+    "rows": [
+     [
+      "szczyt w nocy",
+      "ponad 51,5 tys. $",
+      "upc"
+     ],
+     [
+      "vs 24 h wcześniej",
+      "ok. +5%",
+      "upc"
+     ],
+     [
+      "vs 1.01.2026",
+      "ok. −42%",
+      "dn"
+     ]
+    ],
+    "src": "Źródła: Cointelegraph, HK MoneyClub, FinScans, TokenPost",
+    "caption": "Bitcoin w nocy przebił 51 000 $ 🪙\n\nW nocy z środy na czwartek bitcoin na chwilę wyszedł ponad 51 500 $ (Cointelegraph, HK MoneyClub). Około 3:15 kosztował ok. 50 650 $, ok. 5% więcej niż dobę wcześniej.\n\nWzrost zlikwidował pozycje grające na spadki: ok. 350 mln $ w ciągu doby (CoinGlass, za Cointelegraph i FinScans).\n\nMimo to rok wygląda słabo: 1 stycznia bitcoin kosztował ok. 87 500 $ (TokenPost), czyli dziś jest ok. 42% niżej.\n\nKoniec roku na plusie czy minusie? 👇\n\nŹródła: Cointelegraph, HK MoneyClub, FinScans, TokenPost\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #krypto #btc #kryptowaluty #sylwester"
+   },
+   "en": {
+    "tag": "CRYPTO",
+    "date": "Dec 31, 2026",
+    "kicker": "BITCOIN ON NEW YEAR'S EVE",
+    "value": "≈$50.6K",
+    "value_label": "as of Dec 31, 2:15 UTC",
+    "chart": {
+     "points": [
+      87498,
+      47700,
+      50650
+     ],
+     "labels": [
+      "Jan 1, 2026",
+      "Dec 28 low",
+      "overnight"
+     ]
+    },
+    "rows": [
+     [
+      "overnight high",
+      "above $51.5K",
+      "upc"
+     ],
+     [
+      "vs 24h earlier",
+      "about +5%",
+      "upc"
+     ],
+     [
+      "vs Jan 1, 2026",
+      "about −42%",
+      "dn"
+     ]
+    ],
+    "src": "Sources: Cointelegraph, HK MoneyClub, FinScans, TokenPost",
+    "caption": "Bitcoin broke above $51,000 overnight 🪙\n\nOvernight into Thursday, bitcoin briefly topped $51,500 (Cointelegraph, HK MoneyClub). Around 2:15 UTC it traded near $50,650, about 5% higher than a day earlier.\n\nThe jump wiped out bearish bets: about $350M in short positions liquidated in 24 hours (CoinGlass, via Cointelegraph and FinScans).\n\nThe year still looks rough: on Jan 1 bitcoin was about $87,500 (TokenPost), so it is about 42% lower now.\n\nWill it finish the year up or down from here? 👇\n\nSources: Cointelegraph, HK MoneyClub, FinScans, TokenPost\nInformation, not financial advice.\n\n#bitcoin #crypto #btc #cryptocurrency #newyearseve"
+   }
+  },
+  {
+   "type": "ukryta_yt",
+   "slug": "zaczne-zamiast-przestane",
+   "time": "19:00",
+   "src": "Oscarsson i in., PLOS ONE (2020)",
+   "caption": "Dlaczego „przestanę” tak często przegrywa z „zacznę”? 🥂\n\nTo nie kwestia słabej woli. Liczy się to, jak brzmi cel. „Przestanę” mówi tylko, czego masz nie robić. „Zacznę” daje coś konkretnego do zrobienia.\n\nBadacze z uniwersytetów w Sztokholmie i Linköping przez rok śledzili postanowienia noworoczne ponad 1000 osób. Wśród tych, którzy chcieli coś zacząć, sukces zgłosiło 59%. Wśród tych, którzy chcieli z czegoś zrezygnować, 47%. Sukces oceniali sami uczestnicy.\n\nZłego nawyku nie da się po prostu skasować. Łatwiej, gdy w jego miejsce wchodzi coś innego.\n\nZapisz, zanim o północy powiesz „od jutra koniec”.\n\nŹródła: Oscarsson, Carlbring, Andersson, Rozental, „A large-scale experiment on New Year’s resolutions: Approach-oriented goals are more successful than avoidance-oriented goals”, PLOS ONE (2020); Uniwersytet Sztokholmski (EurekAlert); World Economic Forum\n\nObserwuj @ukryta.lekcja i zajrzyj na kanał „Ukryta Lekcja” na YouTube.\n\n#ukrytalekcja #psychologia #postanowienianoworoczne #nawyki #nowyrok",
+   "slides": [
+    {
+     "title": "dlaczego <em>„przestanę”</em> przegrywa z „zacznę”?",
+     "lines": [
+      "ponad 1000 postanowień noworocznych.",
+      "rok obserwacji.",
+      "jedna grupa wypadła wyraźnie lepiej."
+     ],
+     "pose": "think"
+    },
+    {
+     "title": "to nie <em>słaba wola.</em>",
+     "lines": [
+      "to sposób, w jaki brzmi cel.",
+      "„przestanę” mówi, czego nie robić.",
+      "„zacznę” mówi, co robić."
+     ],
+     "pose": "point"
+    },
+    {
+     "kicker": "badanie, szwecja, plos one 2020",
+     "title": "postanowienia na nowy rok",
+     "box": {
+      "n": "1066",
+      "l": "osób z postanowieniem"
+     },
+     "lines": [
+      "badacze ze sztokholmu i linköping",
+      "sprawdzali je <em>przez cały rok.</em>"
+     ],
+     "pose": "point"
+    },
+    {
+     "title": "komu się udało?",
+     "bars": {
+      "a": [
+       "„przestanę…”",
+       "47%",
+       47
+      ],
+      "b": [
+       "„zacznę…”",
+       "59%",
+       59
+      ]
+     },
+     "lines": [
+      "sukces oceniali sami uczestnicy.",
+      "różnica: 12 punktów."
+     ],
+     "pose": "wow"
+    },
+    {
+     "title": "nawyku nie da się <em>skasować.</em>",
+     "lines": [
+      "zostaje po nim puste miejsce.",
+      "łatwiej, gdy coś",
+      "wchodzi na jego miejsce."
+     ],
+     "pose": "hips"
+    },
+    {
+     "title": "<em>ukryta lekcja:</em>",
+     "lines": [
+      "nie pisz, czego już nie zrobisz.",
+      "napisz, co zrobisz zamiast.",
+      "„mniej telefonu” → „10 stron przed snem”."
+     ],
+     "pose": "wave"
+    },
+    {
+     "title": "zapisz to",
+     "lines": [
+      "zanim o północy",
+      "powiesz „od jutra koniec”.",
+      "<em>zacznij, zamiast przestać.</em>"
+     ],
+     "pose": "wave"
+    }
+   ]
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "fed-podwyzki-2027",
+   "time": "19:30",
+   "pl": {
+    "tag": "GOSPODARKA",
+    "date": "31.12.2026",
+    "mood": "down",
+    "src": "Źródła: Reuters (WHTC), Seoul Economic Daily, AP (Finance in Time)",
+    "caption": "Fed szykuje kolejne podwyżki stóp w 2027 roku 🏦\n\nW środę Fed opublikował protokół z grudniowego posiedzenia. Większość członków komitetu uważa, że w przyszłym roku potrzebne będą kolejne podwyżki. Prawie wszyscy oceniają ryzyko dla inflacji jako podwyższone.\n\nW grudniu Fed jednogłośnie podniósł stopy o 0,25 pkt proc., do 4,00–4,25%. Kilku członków było gotowych nawet na 0,5 pkt proc., jeśli inflacja nie zacznie wyraźnie spadać.\n\nInflacja bazowa PCE: 3,4% rok do roku w listopadzie, przy celu 2%. Rynek wycenia ok. 85% szans na podwyżkę na posiedzeniu 26–27 stycznia.\n\nCo myślisz: Fed przesadza czy ma rację? 👇\n\nŹródła: Reuters (WHTC), Seoul Economic Daily, AP (Finance in Time)\nInformacja, nie porada inwestycyjna.\n\n#fed #stopyprocentowe #inflacja #gospodarka #rynki",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "FED",
+      "title": "Fed zapowiada kolejne podwyżki w 2027",
+      "big": "4,25%",
+      "big_label": "górna granica stóp w USA (przedział 4,00–4,25%)",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "Co jest w protokole",
+      "items": [
+       "Większość: <b>kolejne podwyżki</b> w 2027",
+       "Ryzyko dla inflacji: podwyższone",
+       "Postęp w walce z inflacją: zatrzymany",
+       "Kilku gotowych na ruch o 0,5 pkt proc."
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Liczby",
+      "items": [
+       "Grudzień: +0,25 pkt proc., jednogłośnie",
+       "Inflacja bazowa PCE: 3,4% r/r (cel 2%)",
+       "Następne posiedzenie: 26–27 stycznia"
+      ],
+      "stat": "≈85%",
+      "stat_label": "szans na podwyżkę w styczniu (rynek)"
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Wyższe stopy w USA to <b>droższy kredyt</b> na całym świecie i mocniejszy dolar. To wpływa też na złotego i polską giełdę."
+     }
+    ]
+   },
+   "en": {
+    "tag": "ECONOMY",
+    "date": "Dec 31, 2026",
+    "mood": "down",
+    "src": "Sources: Reuters (WHTC), Seoul Economic Daily, AP (Finance in Time)",
+    "caption": "The Fed is lining up more rate hikes for 2027 🏦\n\nOn Wednesday the Fed released the minutes of its December meeting. Most officials think further hikes will be needed next year, and almost all see inflation risks as elevated.\n\nIn December the Fed unanimously raised rates by 0.25 points to 4.00–4.25%. A couple of officials were open to half-point moves if inflation doesn't clearly come down.\n\nCore PCE inflation: 3.4% year over year in November, versus a 2% target. Markets price about an 85% chance of a hike at the Jan 26–27 meeting.\n\nYour take: is the Fed overdoing it or getting it right? 👇\n\nSources: Reuters (WHTC), Seoul Economic Daily, AP (Finance in Time)\nInformation, not financial advice.\n\n#fed #interestrates #inflation #economy #markets",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "FEDERAL RESERVE",
+      "title": "The Fed signals more hikes in 2027",
+      "big": "4.25%",
+      "big_label": "top of the US rate range (4.00–4.25%)",
+      "down": true
+     },
+     {
+      "kind": "bullets",
+      "title": "What the minutes say",
+      "items": [
+       "Most see <b>more hikes</b> in 2027",
+       "Inflation risks: elevated",
+       "Progress on inflation: stalled",
+       "A couple open to half-point moves"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "The numbers",
+      "items": [
+       "December: +0.25 pts, unanimous",
+       "Core PCE inflation: 3.4% y/y (target 2%)",
+       "Next meeting: Jan 26–27"
+      ],
+      "stat": "≈85%",
+      "stat_label": "odds of a January hike (markets)"
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "Higher US rates mean <b>pricier borrowing</b> worldwide and a stronger dollar, which ripples into other currencies and stock markets."
+     }
+    ]
+   }
+  }
+ ]
+}
