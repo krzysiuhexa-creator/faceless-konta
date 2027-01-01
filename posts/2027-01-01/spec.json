@@ -1,0 +1,414 @@
+{
+ "date": "2027-01-01",
+ "posts": [
+  {
+   "type": "mm_carousel",
+   "slug": "wall-street-bilans-2026",
+   "time": "08:30",
+   "pl": {
+    "tag": "GIEŁDA",
+    "date": "01.01.2027",
+    "src": "Źródła: AP (Yahoo Finance, Express Gazette), Yahoo Finance, Nacionale",
+    "caption": "S&P 500 zamknął 2026 rok na plusie 6,1% 📈\n\nTo czwarty rok wzrostów z rzędu, ale najsłabszy od 2022. Dow zyskał ok. 3%, Nasdaq ok. 5,4%.\n\nOstatnia sesja roku była spadkowa: S&P 500 −0,9% (7265,61 pkt), Dow −0,9% (49 520,78 pkt), Nasdaq −1,0% (24 493,17 pkt). Dla S&P to czwarty spadek z rzędu.\n\nNvidia zaczynała rok jako najcenniejsza firma w USA, a skończyła na 4. miejscu.\n\nDziś giełdy w USA i w Polsce są zamknięte. Jaki wynik obstawiasz na 2027? 👇\n\nŹródła: AP (Yahoo Finance, Express Gazette), Yahoo Finance, Nacionale\nInformacja, nie porada inwestycyjna.\n\n#gielda #wallstreet #sp500 #nasdaq #podsumowanieroku",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WALL STREET 2026",
+      "title": "S&P 500 kończy rok na plusie",
+      "big": "+6,1%",
+      "big_label": "S&P 500 w całym 2026 roku",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Cały rok",
+      "items": [
+       "S&P 500: <b>+6,1%</b>, najsłabiej od 2022",
+       "Nasdaq: ok. +5,4%",
+       "Dow: ok. +3%",
+       "Nvidia: z 1. na 4. miejsce w USA"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Ostatnia sesja, 31.12",
+      "items": [
+       "S&P 500: −0,9%, 7265,61 pkt",
+       "Dow: −0,9%, 49&nbsp;520,78 pkt",
+       "Nasdaq: −1,0%, 24&nbsp;493,17 pkt"
+      ],
+      "stat": "4",
+      "stat_label": "spadkowe sesje S&P 500 z rzędu"
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "To <b>czwarty rok wzrostów z rzędu</b>, ale najsłabszy od 2022. Rynek studziły wysoka inflacja, podwyżki stóp i droga ropa."
+     }
+    ]
+   },
+   "en": {
+    "tag": "STOCKS",
+    "date": "Jan 1, 2027",
+    "src": "Sources: AP (Yahoo Finance, Express Gazette), Yahoo Finance, Nacionale",
+    "caption": "The S&P 500 finished 2026 up 6.1% 📈\n\nThat's a fourth straight yearly gain, but the weakest since 2022. The Dow rose about 3%, the Nasdaq about 5.4%.\n\nThe last session of the year was red: S&P 500 −0.9% (7,265.61), Dow −0.9% (49,520.78), Nasdaq −1.0% (24,493.17). It was the S&P's fourth straight daily loss.\n\nNvidia started the year as the most valuable US company and ended it in 4th place.\n\nUS and Polish markets are closed today. What's your call for 2027? 👇\n\nSources: AP (Yahoo Finance, Express Gazette), Yahoo Finance, Nacionale\nInformation, not financial advice.\n\n#stocks #wallstreet #sp500 #nasdaq #yearinreview",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "WALL STREET 2026",
+      "title": "The S&P 500 ends the year in the green",
+      "big": "+6.1%",
+      "big_label": "S&P 500 in all of 2026",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "The full year",
+      "items": [
+       "S&P 500: <b>+6.1%</b>, weakest since 2022",
+       "Nasdaq: about +5.4%",
+       "Dow: about +3%",
+       "Nvidia: from No. 1 to No. 4 in the US"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Final session, Dec 31",
+      "items": [
+       "S&P 500: −0.9% to 7,265.61",
+       "Dow: −0.9% to 49,520.78",
+       "Nasdaq: −1.0% to 24,493.17"
+      ],
+      "stat": "4",
+      "stat_label": "straight daily losses for the S&P 500"
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "It's a <b>fourth straight up year</b>, but the weakest since 2022. High inflation, rate hikes and pricey oil kept a lid on stocks."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "miedz-clo-15-proc",
+   "time": "12:00",
+   "review": true,
+   "pl": {
+    "tag": "SUROWCE",
+    "date": "01.01.2027",
+    "src": "Źródła: Yahoo Finance, Seoul Economic Daily, Quartz",
+    "caption": "Od dziś USA nakładają 15% cła na rafinowaną miedź 🟠\n\nProklamację prezydent USA podpisał w środę. Od 2028 r. stawka ma wzrosnąć do 30%. Administracja uzasadnia cło bezpieczeństwem narodowym, a Departament Handlu ma w ciągu kilku tygodni zaproponować kolejne produkty z miedzi.\n\nReakcja rynku: kontrakty na miedź na COMEX w nocy ze środy na czwartek skoczyły nawet o 18%. W czwartek przed południem czasu USA wciąż były ok. 10% wyżej.\n\nMiedź to kable, silniki i elektronika. Kto zapłaci za droższy surowiec? 👇\n\nŹródła: Yahoo Finance, Seoul Economic Daily, Quartz\nInformacja, nie porada inwestycyjna.\n\n#miedz #surowce #cla #gospodarka #rynki",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "MIEDŹ",
+      "title": "USA: 15% cła na miedź od dziś",
+      "big": "+18%",
+      "big_label": "największy skok cen miedzi na COMEX",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Co się stało",
+      "items": [
+       "Cło <b>15%</b> na rafinowaną miedź od 1.01.2027",
+       "Od 2028 r. stawka rośnie do <b>30%</b>",
+       "Powód według USA: bezpieczeństwo narodowe",
+       "Wkrótce lista kolejnych produktów z miedzi"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Reakcja rynku",
+      "items": [
+       "Kontrakty na COMEX: nawet <b>+18%</b> w nocy",
+       "W czwartek przed południem w USA: ok. +10%"
+      ],
+      "stat": "30%",
+      "stat_label": "stawka cła od 2028 roku"
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Miedź trafia do <b>kabli, silników i elektroniki</b>. Droższy surowiec w USA może podnieść koszty firm, które go używają."
+     }
+    ]
+   },
+   "en": {
+    "tag": "COMMODITIES",
+    "date": "Jan 1, 2027",
+    "src": "Sources: Yahoo Finance, Seoul Economic Daily, Quartz",
+    "caption": "Starting today, the US puts a 15% tariff on refined copper 🟠\n\nThe US president signed the proclamation on Wednesday. The rate is set to rise to 30% in 2028. The administration cites national security, and the Commerce Department plans to propose more copper products within weeks.\n\nMarket reaction: COMEX copper futures jumped as much as 18% overnight into Thursday and were still about 10% higher by Thursday mid-morning in the US.\n\nCopper goes into cables, motors and electronics. Who ends up paying for it? 👇\n\nSources: Yahoo Finance, Seoul Economic Daily, Quartz\nInformation, not financial advice.\n\n#copper #commodities #tariffs #economy #markets",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "COPPER",
+      "title": "US: 15% copper tariff starts today",
+      "big": "+18%",
+      "big_label": "biggest jump in COMEX copper",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "What happened",
+      "items": [
+       "<b>15%</b> tariff on refined copper from Jan 1, 2027",
+       "Rate rises to <b>30%</b> in 2028",
+       "Stated reason: national security",
+       "More copper products to be proposed soon"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Market reaction",
+      "items": [
+       "COMEX futures: up as much as <b>18%</b> overnight",
+       "Thursday mid-morning in the US: about +10%"
+      ],
+      "stat": "30%",
+      "stat_label": "tariff rate from 2028"
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "Copper goes into <b>cables, motors and electronics</b>. Pricier copper in the US could raise costs for the companies that use it."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_numbers",
+   "slug": "btc-zamkniecie-2026",
+   "time": "15:30",
+   "pl": {
+    "tag": "KRYPTO",
+    "date": "01.01.2027",
+    "kicker": "BITCOIN: BILANS 2026",
+    "value": "≈49,3&nbsp;tys.&nbsp;$",
+    "value_label": "zamknięcie roku, 31.12 o północy UTC",
+    "chart": {
+     "points": [
+      87498,
+      49310
+     ],
+     "labels": [
+      "koniec 2025",
+      "koniec 2026"
+     ]
+    },
+    "rows": [
+     [
+      "cały 2026",
+      "ok. −44%",
+      "dn"
+     ],
+     [
+      "cały 2025",
+      "−6,3%",
+      "dn"
+     ],
+     [
+      "seria",
+      "pierwszy raz 2 lata strat",
+      "dn"
+     ]
+    ],
+    "src": "Źródła: The Defiant (Coinbase), Yahoo Finance, Stocktwits",
+    "caption": "Bitcoin zamknął 2026 rok ok. 44% niżej 🪙\n\nNa koniec roku (północ UTC) bitcoin kosztował ok. 49 300 $ (The Defiant, dane Coinbase). Rok wcześniej było to ok. 87 500 $.\n\nTo drugi rok strat z rzędu: w 2025 r. bitcoin stracił 6,3%. Dwa spadkowe lata pod rząd to pierwszy taki przypadek w jego historii (Yahoo Finance, Stocktwits).\n\nCo będzie w 2027? 👇\n\nŹródła: The Defiant (Coinbase), Yahoo Finance, Stocktwits\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #krypto #btc #kryptowaluty #podsumowanieroku"
+   },
+   "en": {
+    "tag": "CRYPTO",
+    "date": "Jan 1, 2027",
+    "kicker": "BITCOIN: 2026 IN NUMBERS",
+    "value": "≈$49.3K",
+    "value_label": "year-end close, Dec 31 at midnight UTC",
+    "chart": {
+     "points": [
+      87498,
+      49310
+     ],
+     "labels": [
+      "end of 2025",
+      "end of 2026"
+     ]
+    },
+    "rows": [
+     [
+      "all of 2026",
+      "about −44%",
+      "dn"
+     ],
+     [
+      "all of 2025",
+      "−6.3%",
+      "dn"
+     ],
+     [
+      "streak",
+      "first 2 down years in a row",
+      "dn"
+     ]
+    ],
+    "src": "Sources: The Defiant (Coinbase), Yahoo Finance, Stocktwits",
+    "caption": "Bitcoin closed 2026 about 44% lower 🪙\n\nAt the year-end close (midnight UTC) bitcoin was about $49,300 (The Defiant, Coinbase data). A year earlier it was about $87,500.\n\nThat's a second straight losing year: bitcoin fell 6.3% in 2025. It's the first time it has had two down years in a row (Yahoo Finance, Stocktwits).\n\nWhat's your take for 2027? 👇\n\nSources: The Defiant (Coinbase), Yahoo Finance, Stocktwits\nInformation, not financial advice.\n\n#bitcoin #crypto #btc #cryptocurrency #yearinreview"
+   }
+  },
+  {
+   "type": "bangla_yt",
+   "slug": "12-winogron-o-polnocy",
+   "time": "18:00",
+   "src": "Wikipedia, El Debate, The Olive Press, CBS News",
+   "caption": "W Hiszpanii Nowy Rok wita się z pełną buzią 🍇🔔\n\nO północy 31 grudnia zegar bije 12 razy, a na każde uderzenie zjada się jedno winogrono. Każde ma przynieść szczęście na jeden miesiąc. Najsłynniejszy zegar wisi na placu Puerta del Sol w Madrycie.\n\nSkąd ten zwyczaj? Popularna wersja mówi o 1909 r. i plantatorach z Alicante, którzy mieli za dużo winogron. Ale madryckie gazety opisywały jedzenie winogron na Puerta del Sol już w 1882 r. Wtedy miała to być kpina z bogaczy, którzy po francusku witali rok szampanem i winogronami.\n\nDziś zwyczaj znają też w Ameryce Łacińskiej.\n\nWyślij to komuś, kto wczoraj nie zdążył z toastem 👇\n\nŹródła: Wikipedia („Twelve Grapes”), El Debate, The Olive Press, CBS News\n\nObserwuj @niewiemalebangla i zajrzyj na kanał „Nie wiem, ale bangla” na YouTube.\n\n#ciekawostki #nowyrok #hiszpania #tradycje #niewiemalebangla",
+   "slides": [
+    {
+     "head": "12 winogron o&nbsp;północy",
+     "sub": "hiszpański sposób na Nowy Rok",
+     "chip": "dziwne tradycje",
+     "cards": [
+      [
+       "🍇",
+       "12 winogron"
+      ],
+      [
+       "🔔",
+       "12 uderzeń"
+      ],
+      [
+       "✨",
+       "12 miesięcy"
+      ]
+     ],
+     "stamp": "serio"
+    },
+    {
+     "head": "Jak to działa?",
+     "chip": "zasady",
+     "list": [
+      [
+       "🕛",
+       "O północy zegar bije <b>12 razy</b>"
+      ],
+      [
+       "🍇",
+       "Na każde uderzenie <b>jedno winogrono</b>"
+      ],
+      [
+       "🍀",
+       "Każde to szczęście na jeden miesiąc"
+      ],
+      [
+       "📍",
+       "Najsłynniejszy zegar: <b>Puerta del Sol</b>"
+      ]
+     ]
+    },
+    {
+     "head": "Skąd to się wzięło?",
+     "chip": "wersja 1",
+     "paper_kicker": "popularna historia",
+     "paper": "W 1909 r. plantatorzy z <b>Alicante</b> mieli za dużo winogron i tak je sprzedali."
+    },
+    {
+     "head": "Zwrot akcji",
+     "chip": "wersja 2",
+     "big": "1882",
+     "big_label": "już wtedy pisały o tym gazety",
+     "note": "miała to być kpina z bogaczy, którzy witali rok szampanem i winogronami"
+    },
+    {
+     "head": "Wyślij to komuś",
+     "cta": "kto wczoraj <b>nie zdążył z toastem</b>",
+     "cta_small": "12 winogron na czas to sport olimpijski (chyba)"
+    }
+   ]
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "ropa-brent-2026-plus-48",
+   "time": "19:30",
+   "review": true,
+   "pl": {
+    "tag": "SUROWCE",
+    "date": "01.01.2027",
+    "src": "Źródła: Yahoo Finance, Quartz, Nacionale, Coinpaper",
+    "caption": "Ropa Brent zakończyła 2026 rok ok. 48% wyżej 🛢️\n\nNa koniec roku baryłka kosztowała ok. 90 $. Rok wcześniej ok. 60 $.\n\nCeny w 2026 r. podbijały zakłócenia dostaw z Bliskiego Wschodu. W ostatni dzień roku Brent zdrożał jeszcze o ok. 6% po doniesieniach o możliwych nowych atakach na Iran.\n\nDroższa ropa to zwykle droższe paliwa i transport. Odczuwasz to przy dystrybutorze? 👇\n\nŹródła: Yahoo Finance, Quartz, Nacionale, Coinpaper\nInformacja, nie porada inwestycyjna.\n\n#ropa #surowce #paliwa #gospodarka #rynki",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "ROPA BRENT",
+      "title": "Ropa kończy 2026 rok dużo drożej",
+      "big": "+48%",
+      "big_label": "Brent w całym 2026 roku",
+      "down": false
+     },
+     {
+      "kind": "bars",
+      "title": "Cena baryłki Brent",
+      "a_label": "początek 2026",
+      "a_value": "≈60 $",
+      "a": 60,
+      "b_label": "koniec 2026",
+      "b_value": "≈90 $",
+      "b": 90,
+      "note": "Tylko 31.12 cena wzrosła o ok. 6%."
+     },
+     {
+      "kind": "bullets",
+      "title": "Co podbijało ceny",
+      "items": [
+       "Zakłócenia dostaw z <b>Bliskiego Wschodu</b>",
+       "31.12: doniesienia o możliwych atakach na Iran"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Droższa ropa to zwykle <b>droższe paliwa i transport</b>. Banki centralne pilnie ją obserwują, walcząc z inflacją."
+     }
+    ]
+   },
+   "en": {
+    "tag": "COMMODITIES",
+    "date": "Jan 1, 2027",
+    "src": "Sources: Yahoo Finance, Quartz, Nacionale, Coinpaper",
+    "caption": "Brent crude ended 2026 about 48% higher 🛢️\n\nAt year-end a barrel cost about $90, up from about $60 a year earlier.\n\nSupply disruptions in the Middle East pushed prices up through 2026. On the last day of the year Brent added about 6% more on reports of possible new strikes on Iran.\n\nPricier oil usually means pricier fuel and transport. Feeling it at the pump? 👇\n\nSources: Yahoo Finance, Quartz, Nacionale, Coinpaper\nInformation, not financial advice.\n\n#oil #commodities #brent #economy #markets",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "BRENT CRUDE",
+      "title": "Oil ends 2026 a lot pricier",
+      "big": "+48%",
+      "big_label": "Brent in all of 2026",
+      "down": false
+     },
+     {
+      "kind": "bars",
+      "title": "Brent, price per barrel",
+      "a_label": "start of 2026",
+      "a_value": "≈$60",
+      "a": 60,
+      "b_label": "end of 2026",
+      "b_value": "≈$90",
+      "b": 90,
+      "note": "On Dec 31 alone it rose about 6%."
+     },
+     {
+      "kind": "bullets",
+      "title": "What drove prices",
+      "items": [
+       "Supply disruptions in the <b>Middle East</b>",
+       "Dec 31: reports of possible strikes on Iran"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "Pricier oil usually means <b>pricier fuel and transport</b>. Central banks watch it closely as they fight inflation."
+     }
+    ]
+   }
+  }
+ ]
+}
