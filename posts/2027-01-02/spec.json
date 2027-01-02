@@ -1,0 +1,429 @@
+{
+ "date": "2027-01-02",
+ "posts": [
+  {
+   "type": "mm_carousel",
+   "slug": "korea-eksport-bilion",
+   "time": "08:30",
+   "pl": {
+    "tag": "GOSPODARKA",
+    "date": "02.01.2027",
+    "src": "Źródła: Korea Times (Yonhap), Seoul Economic Daily, VLSI.kr",
+    "caption": "Korea Płd. pierwszy raz w historii wyeksportowała towary za ponad bilion dolarów 🇰🇷\n\nW 2026 r. eksport wyniósł 1,19 bln $, o 68% więcej niż rok wcześniej. Tak podało 1 stycznia koreańskie ministerstwo handlu.\n\nSilnikiem były chipy: 534 mld $ (+208%), prawie 45% całego eksportu. W samym grudniu eksport podwoił się do rekordowych 141,3 mld $.\n\nKorea ma być 4. eksporterem świata, po USA, Chinach i Niemczech. Przesuń 👉\n\nŹródła: Korea Times (Yonhap), Seoul Economic Daily, VLSI.kr\nInformacja, nie porada inwestycyjna.\n\n#gospodarka #korea #chipy #eksport #ai",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "KOREA PŁD.",
+      "title": "Eksport Korei pierwszy raz ponad bilion $",
+      "big": "+68%",
+      "big_label": "eksport w całym 2026 roku",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Rok 2026",
+      "items": [
+       "Eksport: <b>1,19&nbsp;bln&nbsp;$</b>, rekord",
+       "Chipy: 534&nbsp;mld&nbsp;$, +208% r/r",
+       "Chipy to prawie 45% eksportu",
+       "Nadwyżka handlowa: 404,8&nbsp;mld&nbsp;$"
+      ]
+     },
+     {
+      "kind": "bars",
+      "title": "Eksport chipów w roku",
+      "a_label": "2025",
+      "a_value": "173,4 mld $",
+      "a": 173.4,
+      "b_label": "2026",
+      "b_value": "534,2 mld $",
+      "b": 534.2,
+      "note": "W samym grudniu: 74,45 mld $, +258% rok do roku."
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Korea ma być <b>4. eksporterem świata</b>, po USA, Chinach i Niemczech. Napędza ją popyt na chipy do AI."
+     }
+    ]
+   },
+   "en": {
+    "tag": "ECONOMY",
+    "date": "Jan 2, 2027",
+    "src": "Sources: Korea Times (Yonhap), Seoul Economic Daily, VLSI.kr",
+    "caption": "South Korea's exports topped $1 trillion for the first time ever 🇰🇷\n\nExports hit $1.19T in 2026, up 68% from a year earlier, the trade ministry said on Jan 1.\n\nChips did the heavy lifting: $534B (+208%), almost 45% of all exports. In December alone exports doubled to a record $141.3B.\n\nKorea is set to be the world's No. 4 exporter, after the US, China and Germany. Swipe 👉\n\nSources: Korea Times (Yonhap), Seoul Economic Daily, VLSI.kr\nInformation, not financial advice.\n\n#economy #southkorea #chips #exports #ai",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "SOUTH KOREA",
+      "title": "Korea's exports top $1 trillion for the first time",
+      "big": "+68%",
+      "big_label": "exports in all of 2026",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "2026 in numbers",
+      "items": [
+       "Exports: <b>$1.19T</b>, a record",
+       "Chips: $534B, +208% YoY",
+       "Chips: almost 45% of exports",
+       "Trade surplus: $404.8B"
+      ]
+     },
+     {
+      "kind": "bars",
+      "title": "Chip exports per year",
+      "a_label": "2025",
+      "a_value": "$173.4B",
+      "a": 173.4,
+      "b_label": "2026",
+      "b_value": "$534.2B",
+      "b": 534.2,
+      "note": "December alone: $74.45B, up 258% year on year."
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "Korea is set to be the <b>world's No. 4 exporter</b>, after the US, China and Germany. Demand for AI chips is the engine."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "oki-konto-start",
+   "time": "12:00",
+   "pl": {
+    "tag": "FINANSE",
+    "date": "02.01.2027",
+    "src": "Źródła: Business Insider Polska, money.pl, Analizy.pl",
+    "caption": "Od 1 stycznia działa OKI, czyli Osobiste Konto Inwestycyjne 🇵🇱\n\nAktywa do 100 tys. zł (średniej wartości) są zwolnione z podatku Belki. W tym do 25 tys. zł mogą stanowić lokaty, konta oszczędnościowe i obligacje skarbowe.\n\nPieniądze można wypłacić w każdej chwili, bez kar. Konto może założyć każda osoba od 18 lat, także kilka kont, ale limit liczy się łącznie.\n\nPowyżej limitu płaci się roczny podatek od wartości aktywów: 0,85% w 2027 r. Ulga obejmuje głównie aktywa w złotych, np. polskie akcje i obligacje.\n\nZałożysz OKI? 👇\n\nŹródła: Business Insider Polska, money.pl, Analizy.pl\nInformacja, nie porada inwestycyjna.\n\n#oki #finanse #inwestowanie #oszczedzanie #gpw",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "OKI",
+      "title": "Nowe konto inwestycyjne działa od 1 stycznia",
+      "big": "100&nbsp;tys.",
+      "big_label": "zł aktywów bez podatku Belki",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Jak działa",
+      "items": [
+       "Do <b>100&nbsp;tys.&nbsp;zł</b> średniej wartości aktywów",
+       "W tym do 25&nbsp;tys.&nbsp;zł lokat i obligacji",
+       "Wypłaty w każdej chwili, bez kar",
+       "Od 18 lat; kilka kont, limit wspólny"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Powyżej limitu",
+      "items": [
+       "Roczny podatek od wartości aktywów",
+       "Ulga głównie dla aktywów w złotych",
+       "Większość zagranicznych akcji poza ulgą"
+      ],
+      "stat": "0,85%",
+      "stat_label": "stawka podatku w 2027"
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "To nowy sposób na oszczędzanie bez podatku Belki. Ulga obejmuje głównie <b>polskie akcje, obligacje i lokaty</b> w złotych."
+     }
+    ]
+   },
+   "en": {
+    "tag": "FINANCE",
+    "date": "Jan 2, 2027",
+    "src": "Sources: Business Insider Polska, money.pl, Analizy.pl",
+    "caption": "Poland's new Personal Investment Account (OKI) went live on Jan 1 🇵🇱\n\nAssets worth up to PLN 100K (average value) are exempt from the 19% capital gains tax. Up to PLN 25K of that can be deposits, savings accounts and government bonds.\n\nYou can withdraw at any time with no penalty. Any adult can open one, or several, but the limit counts across all of them.\n\nAbove the limit there's an annual tax on asset value: 0.85% in 2027. The break mainly covers zloty assets such as Polish stocks and bonds.\n\nWould you open one? 👇\n\nSources: Business Insider Polska, money.pl, Analizy.pl\nInformation, not financial advice.\n\n#poland #personalfinance #investing #savings #stocks",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "POLAND",
+      "title": "A new tax-free investment account goes live",
+      "big": "PLN&nbsp;100K",
+      "big_label": "of assets free of capital gains tax",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "How it works",
+      "items": [
+       "Up to <b>PLN&nbsp;100K</b> in average asset value",
+       "Up to PLN&nbsp;25K of it in deposits and bonds",
+       "Withdraw any time, no penalty",
+       "Adults only; several accounts, one limit"
+      ]
+     },
+     {
+      "kind": "bullets",
+      "title": "Above the limit",
+      "items": [
+       "An annual tax on asset value",
+       "The break mainly covers zloty assets",
+       "Most foreign stocks are not covered"
+      ],
+      "stat": "0.85%",
+      "stat_label": "tax rate in 2027"
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "It's a new way for Poles to save without the 19% capital gains tax, mainly on <b>Polish stocks, bonds and deposits</b>."
+     }
+    ]
+   }
+  },
+  {
+   "type": "mm_numbers",
+   "slug": "btc-start-2027",
+   "time": "15:30",
+   "pl": {
+    "tag": "KRYPTO",
+    "date": "02.01.2027",
+    "kicker": "BITCOIN NA START 2027",
+    "value": "≈46,9&nbsp;tys.&nbsp;$",
+    "value_label": "stan na 2.01, ok. 2:00",
+    "chart": {
+     "points": [
+      126198,
+      49331,
+      46900
+     ],
+     "labels": [
+      "rekord 10.2025",
+      "31.12.2026",
+      "dziś"
+     ]
+    },
+    "rows": [
+     [
+      "24 godziny",
+      "ok. −4,6%",
+      "dn"
+     ],
+     [
+      "od rekordu z 10.2025",
+      "ok. −63%",
+      "dn"
+     ],
+     [
+      "Ethereum",
+      "≈1540 $",
+      ""
+     ]
+    ],
+    "src": "Źródła: CoinGecko, CoinGlass (Aktualita), Cryptoticker, Yahoo Finance",
+    "caption": "Bitcoin zaczął 2027 rok od spadku 🪙\n\nW sobotę ok. 2:00 czasu polskiego bitcoin kosztował ok. 46 900 $, o ok. 4,6% mniej niż dobę wcześniej (dane CoinGecko i CoinGlass). Na zamknięciu 2026 r. było to ok. 49 300 $.\n\nDo rekordu z 6 października 2025 r. (ok. 126 200 $) brakuje ok. 63%. Ethereum kosztowało ok. 1540 $.\n\nCo dalej z kryptowalutami w 2027? 👇\n\nŹródła: CoinGecko, CoinGlass (Aktualita), Cryptoticker, Yahoo Finance\nInformacja, nie porada inwestycyjna.\n\n#bitcoin #krypto #btc #ethereum #kryptowaluty"
+   },
+   "en": {
+    "tag": "CRYPTO",
+    "date": "Jan 2, 2027",
+    "kicker": "BITCOIN KICKS OFF 2027",
+    "value": "≈$46.9K",
+    "value_label": "as of Jan 2, about 1:00 UTC",
+    "chart": {
+     "points": [
+      126198,
+      49331,
+      46900
+     ],
+     "labels": [
+      "record 10/2025",
+      "Dec 31, 2026",
+      "today"
+     ]
+    },
+    "rows": [
+     [
+      "24 hours",
+      "about −4.6%",
+      "dn"
+     ],
+     [
+      "vs Oct 2025 record",
+      "about −63%",
+      "dn"
+     ],
+     [
+      "Ethereum",
+      "≈$1,540",
+      ""
+     ]
+    ],
+    "src": "Sources: CoinGecko, CoinGlass (Aktualita), Cryptoticker, Yahoo Finance",
+    "caption": "Bitcoin started 2027 in the red 🪙\n\nOn Saturday at about 1:00 UTC bitcoin traded near $46,900, down about 4.6% in 24 hours (CoinGecko and CoinGlass data). At the 2026 close it was about $49,300.\n\nIt's still about 63% below its Oct 6, 2025 record of about $126,200. Ethereum traded near $1,540.\n\nWhat's next for crypto in 2027? 👇\n\nSources: CoinGecko, CoinGlass (Aktualita), Cryptoticker, Yahoo Finance\nInformation, not financial advice.\n\n#bitcoin #crypto #btc #ethereum #cryptocurrency"
+   }
+  },
+  {
+   "type": "ukryta_yt",
+   "slug": "od-jutra-skrot",
+   "time": "19:00",
+   "src": "Pronin i in., PSPB (2008); Hershfield i in., JMR (2011)",
+   "caption": "Dlaczego „od jutra” tak rzadko naprawdę przychodzi? 🗓️\n\nTo nie słaba wola. Tak twoja głowa widzi przyszłego ciebie: trochę jak kogoś obcego. A obcemu łatwo zostawić pudła pod drzwiami.\n\nW badaniu Emily Pronin z Princeton (2008) studenci mieli dla nauki wypić obrzydliwą miksturę z ketchupu i sosu sojowego. Ci, którzy mieli pić od razu, deklarowali ok. 2 łyżki. Ci, którzy mieli pić w następnym semestrze, ok. pół szklanki, mniej więcej tyle, ile zapisywali innym.\n\nW 2011 r. zespół Hala Hershfielda pokazał ludziom w wirtualnej rzeczywistości ich twarz postarzoną do ok. 70 lat. Potem z wyobrażonych 1000 $ odkładali na emeryturę średnio 172 $. Osoby bez postarzonej twarzy: 80 $.\n\nCały odcinek: kanał „Ukryta Lekcja” na YouTube. Są w nim 3 sposoby, żeby zaprzyjaźnić się z jutrzejszym sobą.\n\nWyślij to komuś, kto zaczyna wszystko od jutra.\n\nŹródła: Pronin, Olivola, Kennedy, „Doing unto future selves as you would do unto others”, Personality and Social Psychology Bulletin (2008); Nautilus, „Why We Procrastinate”; Hershfield i in., „Increasing saving behavior through age-progressed renderings of the future self”, Journal of Marketing Research (2011); NPR (2012)\n\nObserwuj @ukryta.lekcja i zajrzyj na kanał „Ukryta Lekcja” na YouTube.\n\n#ukrytalekcja #psychologia #odjutra #prokrastynacja #nawyki",
+   "slides": [
+    {
+     "title": "dlaczego <em>„od jutra”</em> nigdy nie przychodzi?",
+     "lines": [
+      "23:00: „od jutra wstaję wcześniej”.",
+      "7:00: drzemka. druga drzemka.",
+      "i znowu: od jutra."
+     ],
+     "pose": "think"
+    },
+    {
+     "title": "to nie <em>słaba wola.</em>",
+     "lines": [
+      "tak twoja głowa widzi",
+      "przyszłego ciebie:",
+      "trochę jak kogoś obcego."
+     ],
+     "pose": "point"
+    },
+    {
+     "kicker": "badanie, princeton, 2008",
+     "title": "obrzydliwa mikstura",
+     "lines": [
+      "ketchup z sosem sojowym.",
+      "„ile wypijesz dla nauki?”"
+     ],
+     "pose": "wow"
+    },
+    {
+     "title": "ile zadeklarowali?",
+     "lines": [
+      "pić od razu: ok. <em>2 łyżki.</em>",
+      "pić w następnym semestrze:",
+      "ok. pół szklanki.",
+      "tyle, ile zapisywali innym."
+     ],
+     "pose": "shrug"
+    },
+    {
+     "kicker": "eksperyment, 2011",
+     "title": "lustro ze starszym tobą",
+     "box": {
+      "n": "~70 lat",
+      "l": "twarz postarzona w vr"
+     },
+     "lines": [
+      "potem każdy rozdzielał",
+      "w wyobraźni 1000 $."
+     ],
+     "pose": "point"
+    },
+    {
+     "title": "ile na emeryturę?",
+     "bars": {
+      "a": [
+       "zwykła twarz",
+       "80 $",
+       80
+      ],
+      "b": [
+       "starszy ty",
+       "172 $",
+       172
+      ]
+     },
+     "lines": [
+      "ponad <em>2 razy więcej.</em>"
+     ],
+     "pose": "wow"
+    },
+    {
+     "title": "<em>ukryta lekcja:</em>",
+     "lines": [
+      "jutrzejszy ty",
+      "nie przyjdzie silniejszy.",
+      "przyjdzie z tym,",
+      "co mu dziś zostawisz."
+     ],
+     "pose": "wave"
+    },
+    {
+     "title": "cały odcinek:",
+     "lines": [
+      "kanał „ukryta lekcja” na youtube.",
+      "wyślij to komuś, kto",
+      "zaczyna <em>od jutra.</em>"
+     ],
+     "pose": "wave"
+    }
+   ]
+  },
+  {
+   "type": "mm_carousel",
+   "slug": "usa-prawo-chipy-chiny",
+   "time": "19:30",
+   "review": true,
+   "pl": {
+    "tag": "TECH",
+    "date": "02.01.2027",
+    "src": "Źródła: Chip Dispatch, Particle, The Cryptonomist",
+    "caption": "Od 1 stycznia w USA obowiązuje prawo, które zakazuje sprzedaży do Chin najnowszych chipów Nvidia Blackwell 🇺🇸🇨🇳\n\nUstawa Export Controls Modernization Act przeszła w Kongresie jednogłośnie. Prezydent jej nie podpisał ani nie zawetował, więc weszła w życie bez jego podpisu.\n\nEksportowane chipy mają mieć technologię weryfikacji lokalizacji, żeby nie trafiały w niepowołane ręce.\n\nPierwsza sesja na Wall Street pod nowym prawem: poniedziałek, 4 stycznia. Jak zareaguje rynek? 👇\n\nŹródła: Chip Dispatch, Particle, The Cryptonomist\nInformacja, nie porada inwestycyjna.\n\n#nvidia #chipy #ai #technologia #gielda",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "CHIPY AI",
+      "title": "USA blokują sprzedaż chipów Blackwell do Chin",
+      "big": "",
+      "big_label": "",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "Co się zmienia",
+      "items": [
+       "Ustawa: Export Controls Modernization Act",
+       "Zakaz: najnowsze chipy Nvidia Blackwell do Chin",
+       "Chipy z weryfikacją lokalizacji",
+       "Prezydent nie podpisał ani nie zawetował"
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Dlaczego to ważne",
+      "text": "Kongres przyjął ustawę jednogłośnie. Pierwsza sesja na Wall Street pod nowym prawem: <b>poniedziałek, 4 stycznia</b>."
+     }
+    ]
+   },
+   "en": {
+    "tag": "TECH",
+    "date": "Jan 2, 2027",
+    "src": "Sources: Chip Dispatch, Particle, The Cryptonomist",
+    "caption": "Since Jan 1, a US law bars sales of Nvidia's most advanced Blackwell chips to China 🇺🇸🇨🇳\n\nThe Export Controls Modernization Act passed Congress unanimously. The president neither signed nor vetoed it, so it became law without his signature.\n\nExported chips must carry location-verification technology to prevent diversion.\n\nThe first Wall Street session under the new law is Monday, Jan 4. How will the market react? 👇\n\nSources: Chip Dispatch, Particle, The Cryptonomist\nInformation, not financial advice.\n\n#nvidia #chips #ai #tech #stocks",
+    "slides": [
+     {
+      "kind": "cover",
+      "kicker": "AI CHIPS",
+      "title": "US blocks Blackwell chip sales to China",
+      "big": "",
+      "big_label": "",
+      "down": false
+     },
+     {
+      "kind": "bullets",
+      "title": "What changes",
+      "items": [
+       "Law: Export Controls Modernization Act",
+       "Ban: Nvidia's top Blackwell chips to China",
+       "Chips must verify their location",
+       "Signed? No. Vetoed? Also no."
+      ]
+     },
+     {
+      "kind": "why",
+      "title": "Why it matters",
+      "text": "Congress passed it unanimously. The first Wall Street session under the new law is <b>Monday, Jan 4</b>."
+     }
+    ]
+   }
+  }
+ ]
+}
